@@ -6,6 +6,7 @@ const PATHS: Record<string, string> = {
   security: "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4",
   email: "M3 6h18v12H3zM3 7l9 7 9-7",
   seo: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-4-4",
+  social: "M18 5a2 2 0 1 0 .01 0M6 12a2 2 0 1 0 .01 0M18 19a2 2 0 1 0 .01 0M8 11l8-5M8 13l8 5",
   perf: "M13 3L5 14h6l-1 7 8-11h-6z",
   dev: "M8 7l-5 5 5 5M16 7l5 5-5 5",
   writing: "M5 6V4h14v2M12 4v16M9 20h6",

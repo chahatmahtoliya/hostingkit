@@ -3,6 +3,8 @@
 export type Field = { name: string; label: string; placeholder: string; type?: string; value?: string; optional?: boolean; options?: string[] };
 export type Tool = { id: string; cat: string; run: "server" | "local" | "guide"; name: string; inputs: Field[]; what: string; when: string; read: string };
 
+import { packTools } from "./packs";
+
 export const cats: Record<string, string> = {
   "domain": "Domains and DNS",
   "network": "Server and network",
@@ -10,10 +12,11 @@ export const cats: Record<string, string> = {
   "security": "Security",
   "email": "Email",
   "seo": "SEO",
+  "social": "Social media",
   "perf": "Speed and technology",
   "dev": "Developer helpers",
-  "writing": "Writing",
-  "calc": "Planning calculators"
+  "writing": "Writing and text",
+  "calc": "Calculators"
 };
 
 export const tools: Tool[] = [
@@ -2231,7 +2234,8 @@ export const tools: Tool[] = [
     "what": "Writes the file that tells Git what not to save.",
     "when": "At the start of a project, before the first commit.",
     "read": "Check the list against your project and add anything private of your own."
-  }
+  },
+  ...packTools,
 ];
 
 export const toolById = (id: string) => tools.find((t) => t.id === id);

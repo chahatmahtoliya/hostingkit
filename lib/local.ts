@@ -1,6 +1,7 @@
 // Tools that run entirely in the visitor's browser.
 import { result, rows, table, checks, list, pre, links, worst, UserError, type CheckInput, type Result } from "./result";
 import { types } from "./data";
+import { packLocal } from "./packs";
 
 type Input = Record<string, string>;
 const need = (v: string | undefined, what = "some text") => {
@@ -202,6 +203,7 @@ function runRegex(pattern: string, flags: string, text: string): Promise<{ index
 import { explainError, scanSecrets, diff, timestamp, gitignore } from "./devtools";
 
 export const localTools: Record<string, (input: Input) => Result | Promise<Result>> = {
+  ...packLocal,
   "error-explainer": explainError,
   "secret-scanner": scanSecrets,
   "diff-checker": diff,

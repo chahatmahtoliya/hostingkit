@@ -11,10 +11,22 @@ type Check = { id: string; value: string };
 type Match = { kind: string; checks: Check[] };
 type State = { data?: Result; error?: string };
 
+// Typed commands such as "mx: gmail.com", as on MxToolbox.
+const COMMANDS: Record<string, string> = {
+  a: "a-lookup", aaaa: "aaaa-lookup", arin: "ip-block", asn: "asn-lookup", bimi: "bimi", blacklist: "blacklist", blocklist: "blacklist", cname: "cname-check", dkim: "dkim", dmarc: "dmarc", dns: "ns-health",
+  domain: "email-health", http: "status-code", https: "https-check", "mta-sts": "mta-sts", mx: "mx-check", ping: "ping", ptr: "reverse-dns", smtp: "smtp-test", soa: "soa-lookup", spf: "spf", tcp: "port-check",
+  tlsrpt: "tls-rpt", txt: "txt-check", whois: "whois", srv: "srv-lookup", dnskey: "dnskey-lookup", ds: "ds-lookup", loc: "loc-lookup", cert: "cert-lookup", ipseckey: "ipseckey-lookup", rrsig: "rrsig-lookup",
+  nsec: "nsec-lookup", nsec3param: "nsec3param-lookup", llmstxt: "llms-txt", robotsai: "ai-robots",
+};
+
 // Works out what was pasted, so the right checks can run.
 export function recognise(raw: string): Match | null {
   const v = raw.trim();
   if (!v) return null;
+  // Not "https://…", which is a page address rather than a command.
+  const typed = v.match(/^([a-z0-9-]+):(?!\/\/)\s*(\S+)$/i);
+  const command = typed?.[1].toLowerCase();
+  if (typed && command && Object.hasOwn(COMMANDS, command)) return { kind: `the “${command}” command`, checks: [{ id: COMMANDS[command], value: typed[2] }] };
   const all = (ids: string[], value = v): Check[] => ids.map((id) => ({ id, value }));
   if (/^eyJ[\w-]+\.[\w-]+\.[\w-]*$/.test(v)) return { kind: "a login token (JWT)", checks: all(["jwt"]) };
   if (/^[[{]/.test(v)) return { kind: "JSON", checks: all(["json"]) };
@@ -31,7 +43,9 @@ export function recognise(raw: string): Match | null {
 // The tool's first field takes the value; any dropdown keeps its first choice.
 function inputFor({ id, value }: Check) {
   const [first, ...rest] = toolById(id)!.inputs;
-  return Object.fromEntries([[first.name, value], ...rest.map((f) => [f.name, f.options?.[0] ?? f.value ?? ""])]);
+  // "tcp: example.com:443" carries both the host and the port.
+  const port = id === "port-check" ? value.match(/^(.+):(\d{1,5})$/) : null;
+  return Object.fromEntries([[first.name, port ? port[1] : value], ...rest.map((f) => [f.name, port && f.name === "port" ? port[2] : (f.options?.[0] ?? f.value ?? "")])]);
 }
 
 const WORD = { good: "Good", warn: "Look", bad: "Problem", info: "Info" };
@@ -74,7 +88,7 @@ export default function CheckAnything() {
     <>
       <form className="anything" data-clarity-mask="true" onSubmit={(e) => { e.preventDefault(); if (match) checkAll(match); else if (q.trim()) router.push(`/search?q=${encodeURIComponent(q.trim())}`); }}>
         <label htmlFor="anything">Check anything</label>
-        <p>Paste a domain, web address, IP address or email. We&apos;ll run every check that fits and show the results here.</p>
+        <p>Paste a domain, web address, IP address or email and we&apos;ll run every check that fits. Or type one command, such as <b>mx: gmail.com</b>.</p>
         <div className="anything-row">
           <input id="anything" value={q} onChange={(e) => setQ(e.target.value)} placeholder="example.com" autoComplete="off" autoCapitalize="off" spellCheck={false} />
           <button type="submit" className="btn yellow">{match ? "Check all" : "Search"}</button>

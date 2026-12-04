@@ -5,6 +5,14 @@ import { runTool, errorText } from "@/lib/run";
 import type { Result } from "@/lib/result";
 import ResultView from "./ResultView";
 
+// The button says what it will do.
+function buttonLabel(id: string, name: string) {
+  if (id === "uuid" || id.endsWith("-generator") || name.endsWith("Generator")) return "Generate";
+  if (/calculator/i.test(name) || id === "sizer") return "Calculate";
+  if (/converter|formatter|splitter|sorter|cleaner|remover|joiner|builder|to /i.test(name)) return "Convert";
+  return "Run check";
+}
+
 export default function ToolRunner({ id }: { id: string }) {
   const tool = toolById(id)!;
   const [data, setData] = useState<Result | null>(null);
@@ -60,7 +68,7 @@ export default function ToolRunner({ id }: { id: string }) {
             </label>
           ))}
         </div>
-        <button className="btn run" type="submit" disabled={busy}>{busy ? "Working…" : tool.id === "uuid" || tool.id.endsWith("-generator") ? "Generate" : `Run ${tool.name.toLowerCase().includes("calculator") || tool.id === "sizer" ? "calculation" : "check"}`}</button>
+        <button className="btn run" type="submit" disabled={busy}>{busy ? "Working…" : buttonLabel(tool.id, tool.name)}</button>
       </form>
       <div aria-live="polite">
         {busy && <p className="loading">Working. Some checks take up to a minute.</p>}

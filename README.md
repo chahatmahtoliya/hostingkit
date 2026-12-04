@@ -1,6 +1,6 @@
 # HostingKit
 
-Next.js site for hosting, servers and domains: 124 tools with plain-language help, a provider directory, guides and search. Built to run on Cloudflare Workers.
+Next.js site for hosting, servers and domains: 204 tools with plain-language help, a provider directory, guides and search. Built to run on Cloudflare Workers.
 
 ## Run it
 

@@ -1,5 +1,8 @@
 // Why each tool matters, in everyday words: what goes wrong for a real person if this is ignored.
+import { packWhy } from "./packs";
+
 export const why: Record<string, string> = {
+  ...packWhy,
   // Domains and DNS
   "domain-availability": "Your domain is the name people type and remember, and only one owner can have it. Checking first saves you from printing, designing or advertising around a name you can't have.",
   "whois": "This record shows where a domain is registered and when it runs out. If you have forgotten where you bought yours, or a freelancer bought it for you, this is where to start getting control of it.",

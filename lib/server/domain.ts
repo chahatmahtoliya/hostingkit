@@ -136,7 +136,7 @@ export async function dkimFind(domain: string, selector?: string) {
 
 /* ---------- block lists ---------- */
 const LISTS = [["Spamhaus ZEN", "zen.spamhaus.org"], ["SpamCop", "bl.spamcop.net"], ["PSBL", "psbl.surriel.com"], ["UCEPROTECT level 1", "dnsbl-1.uceprotect.net"]];
-async function dnsbl(ip: string): Promise<CheckInput[]> {
+export async function dnsbl(ip: string): Promise<CheckInput[]> {
   const rev = ip.split(".").reverse().join(".");
   const ask = (name: string) => query(name, "A").catch(() => null);
   return Promise.all(LISTS.map(async ([label, zone]): Promise<CheckInput> => {
