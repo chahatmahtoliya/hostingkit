@@ -1,0 +1,23 @@
+import type { NextConfig } from "next";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+
+const nextConfig: NextConfig = {
+  poweredByHeader: false,
+  // Without this, "next dev" blocks 127.0.0.1 and pages opened there never become interactive.
+  allowedDevOrigins: ["127.0.0.1"],
+  turbopack: { root: __dirname },
+  async headers() {
+    return [{ source: "/(.*)", headers: [
+      { key: "X-Content-Type-Options", value: "nosniff" },
+      { key: "X-Frame-Options", value: "DENY" },
+      { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+      { key: "Strict-Transport-Security", value: "max-age=31536000" },
+    ] }];
+  },
+};
+
+export default nextConfig;
+
+// Cloudflare bindings in "next dev" start a second runtime, which costs a lot of memory.
+// Only the screenshot tool needs them: set CF_DEV=1 to turn them on, or use "npm run preview".
+if (process.env.NODE_ENV === "development" && process.env.CF_DEV === "1") initOpenNextCloudflareForDev();
