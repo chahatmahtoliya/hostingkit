@@ -4,7 +4,7 @@ export const brand = "HostingKit";
 export const updated = "2026-12-03";
 
 export type HostType = { id: string; name: string; short: string; color: string; control: string; line: string; for: string; words: string[] };
-export type Provider = { id: string; name: string; url: string; types: string[]; regions: string[]; line: string };
+export type Provider = { id: string; name: string; url: string; types: string[]; regions: string[]; line: string; affiliate?: boolean };
 export type Guide = { id: string; title: string; summary: string; tags: string; body: string[][] };
 
 export const types: HostType[] = [
@@ -179,7 +179,8 @@ export const providers: Provider[] = [
   {
     "id": "hostinger",
     "name": "Hostinger",
-    "url": "https://www.hostinger.com",
+    "url": "https://www.hostinger.com/in?REFERRALCODE=PJFCHAHATM4D",
+    "affiliate": true,
     "types": [
       "shared",
       "wordpress",

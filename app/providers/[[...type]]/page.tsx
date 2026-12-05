@@ -25,7 +25,7 @@ export default async function Page({ params }: Props) {
   return (
     <div className="wrap page">
       <h1>{t ? `${t.name} providers` : "Hosting providers"}</h1>
-      <p className="lede">{t ? `${t.line} Good for: ${t.for}.` : "Filter by what you need and where your visitors are. Listed A to Z, with no paid ranking."}</p>
+      <p className="lede">{t ? `${t.line} Good for: ${t.for}.` : "Filter by what you need and where your visitors are. Featured partners come first and are labelled; the rest are listed A to Z."}</p>
       <ProviderDirectory type={id} key={id} />
     </div>
   );

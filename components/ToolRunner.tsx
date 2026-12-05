@@ -9,6 +9,8 @@ import ResultView from "./ResultView";
 function buttonLabel(id: string, name: string) {
   if (id === "uuid" || id.endsWith("-generator") || name.endsWith("Generator")) return "Generate";
   if (/calculator/i.test(name) || id === "sizer") return "Calculate";
+  if (/validator \/ formatter/i.test(name)) return "Validate and format";
+  if (/validator|checker|tester/i.test(name)) return "Run check";
   if (/converter|formatter|splitter|sorter|cleaner|remover|joiner|builder|to /i.test(name)) return "Convert";
   return "Run check";
 }
@@ -18,6 +20,8 @@ export default function ToolRunner({ id }: { id: string }) {
   const [data, setData] = useState<Result | null>(null);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [missing, setMissing] = useState("");
+  const hasTextarea = tool.inputs.some((f) => f.type === "textarea");
   const run = useRef(0);
   const formRef = useRef<HTMLFormElement>(null);
 
@@ -34,12 +38,14 @@ export default function ToolRunner({ id }: { id: string }) {
   }, [id]);
 
   async function submit(form: HTMLFormElement) {
+    // The button stays clickable while busy, so a second press is ignored here.
+    if (busy) return;
     const input = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, String(v)]));
     const empty = tool.inputs.find((f) => !f.optional && f.type !== "select" && !input[f.name]?.trim());
     setData(null);
     setError("");
+    setMissing(empty?.name ?? "");
     if (empty) {
-      setError(`Fill in “${empty.label}” first.`);
       (form.elements.namedItem(empty.name) as HTMLElement | null)?.focus();
       return;
     }
@@ -57,18 +63,30 @@ export default function ToolRunner({ id }: { id: string }) {
 
   return (
     <div data-clarity-mask="true">
-      <form ref={formRef} className="tool" noValidate onSubmit={(e) => { e.preventDefault(); submit(e.currentTarget); }}>
+      <form ref={formRef} className="tool" noValidate onSubmit={(e) => { e.preventDefault(); submit(e.currentTarget); }}
+        onInput={(e) => { if ((e.target as HTMLInputElement).name === missing) setMissing(""); }}
+        onKeyDown={(e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); e.currentTarget.requestSubmit(); } }}>
         <div className="inputs">
-          {tool.inputs.map((f) => (
-            <label key={f.name} className={`field${f.type === "textarea" ? " wide" : ""}`}>
-              {f.label}
-              {f.type === "textarea" ? <textarea name={f.name} rows={9} placeholder={f.placeholder} spellCheck={false} />
-                : f.type === "select" ? <select name={f.name} defaultValue={f.options![0]}>{f.options!.map((o) => <option key={o}>{o}</option>)}</select>
-                : <input name={f.name} type={f.type || "text"} placeholder={f.placeholder} defaultValue={f.value} autoComplete={f.type === "password" ? "new-password" : "off"} autoCapitalize="off" spellCheck={false} />}
-            </label>
-          ))}
+          {tool.inputs.map((f) => {
+            const invalid = missing === f.name;
+            const aria = invalid ? { "aria-invalid": true, "aria-describedby": `${f.name}-error` } : {};
+            return (
+              <div key={f.name} className={f.type === "textarea" ? "field wide" : undefined}>
+                <label className="field">
+                  {f.label}
+                  {f.type === "textarea" ? <textarea name={f.name} rows={9} placeholder={f.placeholder} spellCheck={false} {...aria} />
+                    : f.type === "select" ? <select name={f.name} defaultValue={f.options![0]}>{f.options!.map((o) => <option key={o}>{o}</option>)}</select>
+                    : <input name={f.name} type={f.type || "text"} placeholder={f.placeholder} defaultValue={f.value} autoComplete={f.type === "password" ? "new-password" : "off"} autoCapitalize="off" spellCheck={false} {...aria} />}
+                </label>
+                {invalid && <p id={`${f.name}-error`} className="field-error" role="alert">Fill in “{f.label}” to continue.</p>}
+              </div>
+            );
+          })}
         </div>
-        <button className="btn run" type="submit" disabled={busy}>{busy ? "Working…" : buttonLabel(tool.id, tool.name)}</button>
+        <div className="run-row">
+          <button className="btn run" type="submit" aria-busy={busy}>{busy ? "Working…" : buttonLabel(tool.id, tool.name)}</button>
+          {hasTextarea && <small>or press <kbd>Ctrl</kbd> <kbd>Enter</kbd></small>}
+        </div>
       </form>
       <div aria-live="polite">
         {busy && <p className="loading">Working. Some checks take up to a minute.</p>}

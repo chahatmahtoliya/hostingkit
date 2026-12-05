@@ -14,7 +14,7 @@ export default function ToolIndex() {
       <label className="field tool-filter">Find a tool<input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Try “email” or “speed”" /></label>
       <p role="status">{shown.length} tools</p>
       <nav className="chips" aria-label="Tool groups">{Object.entries(cats).filter(([k]) => shown.some((t) => t.cat === k)).map(([k, v]) => <a key={k} href={`#${k}`}>{v}</a>)}</nav>
-      {!shown.length && <div className="empty"><h2>No tool matches “{q}”</h2><button type="button" className="btn" onClick={() => setQ("")}>Show all tools</button></div>}
+      {!shown.length && <div className="empty"><h2>No tool matches “{q}”</h2><p>Try a shorter word, such as “dns” or “speed”.</p><button type="button" className="btn" onClick={() => setQ("")}>Show all tools</button></div>}
       {Object.entries(cats).map(([k, v]) => {
         const group = shown.filter((t) => t.cat === k);
         return group.length ? (

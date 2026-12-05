@@ -2,7 +2,7 @@ import Link from "next/link";
 import CheckAnything from "@/components/CheckAnything";
 import Finder from "@/components/Finder";
 import Icon from "@/components/Icon";
-import { brand, types, providers, guides } from "@/lib/data";
+import { types, providers, guides } from "@/lib/data";
 import { tools, toolById, cats } from "@/lib/catalog";
 
 export const metadata = { alternates: { canonical: "/" } };
@@ -13,19 +13,15 @@ export default function Home() {
   return (
     <div className="home">
       <div className="home-main">
-        <p className="kicker">{brand}: free, no sign-up</p>
-        <h1>Everything for your website. <span className="mark">Servers too.</span></h1>
-        <p className="intro">Check a domain, test a server, find hosting and learn what the words mean. <b>No technical background needed.</b></p>
-        <div className="actions">
-          <Link className="btn yellow" href="/tools">See all {tools.length} tools</Link>
-          <Link className="btn light" href="/providers">Find hosting</Link>
-        </div>
-        <CheckAnything />
-        <dl className="stats">
-          <div><dt>Tools</dt><dd>{tools.length}</dd></div>
-          <div><dt>Categories</dt><dd>{Object.keys(cats).length}</dd></div>
-          <div><dt>Providers</dt><dd>{providers.length}</dd></div>
-        </dl>
+        <CheckAnything
+          links={<>
+            <Link href="/tools">See all {tools.length} tools</Link>
+            <Link href="/providers">Compare {providers.length} hosting providers</Link>
+          </>}
+        >
+          <h1>Check your website before your visitors do.</h1>
+          <p>Domains, servers, email and hosting, explained in plain words. Free, with no sign-up.</p>
+        </CheckAnything>
 
         <section className="block">
           <h2>Quick checks</h2>
@@ -59,7 +55,7 @@ export default function Home() {
         <div className="start">
           <h2>New to all this?</h2>
           <p>Domains, hosting and servers explained from the beginning.</p>
-          <Link className="btn dark" href="/guides/start-here">Read the first guide</Link>
+          <Link className="btn" href="/guides/start-here">Read the first guide</Link>
         </div>
         <h2>Guides</h2>
         <ul className="stack">{guides.slice(1, 8).map((g) => <li key={g.id}><Link href={`/guides/${g.id}`}><b>{g.title}</b><span>{g.summary}</span></Link></li>)}</ul>

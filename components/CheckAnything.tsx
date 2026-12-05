@@ -48,15 +48,20 @@ function inputFor({ id, value }: Check) {
   return Object.fromEntries([[first.name, port ? port[1] : value], ...rest.map((f) => [f.name, port && f.name === "port" ? port[2] : (f.options?.[0] ?? f.value ?? "")])]);
 }
 
+// One click fills the box, so a first visit shows what it accepts.
+const EXAMPLES = ["example.com", "8.8.8.8", "mx: gmail.com"];
+
 const WORD = { good: "Good", warn: "Look", bad: "Problem", info: "Info" };
 
-export default function CheckAnything() {
+export default function CheckAnything({ children, links }: { children: React.ReactNode; links: React.ReactNode }) {
   const [q, setQ] = useState("");
   const [report, setReport] = useState<{ value: string; match: Match } | null>(null);
   const [states, setStates] = useState<Record<string, State>>({});
   const router = useRouter();
   const run = useRef(0);
   const match = recognise(q);
+  // Before anything is typed, the panel shows what a domain name would get.
+  const lineup = (match ?? recognise("example.com")!).checks;
 
   async function checkAll(m: Match) {
     const mine = ++run.current;
@@ -86,14 +91,22 @@ export default function CheckAnything() {
 
   return (
     <>
-      <form className="anything" data-clarity-mask="true" onSubmit={(e) => { e.preventDefault(); if (match) checkAll(match); else if (q.trim()) router.push(`/search?q=${encodeURIComponent(q.trim())}`); }}>
-        <label htmlFor="anything">Check anything</label>
-        <p>Paste a domain, web address, IP address or email and we&apos;ll run every check that fits. Or type one command, such as <b>mx: gmail.com</b>.</p>
+      <form className="anything" data-clarity-mask="true" onSubmit={(e) => { e.preventDefault(); if (match) checkAll(match); else if (q.trim()) router.push(`/search?q=${encodeURIComponent(q.trim())}`); else document.getElementById("anything")?.focus(); }}>
+        {children}
+        <label htmlFor="anything">Domain, web address, IP address or email</label>
         <div className="anything-row">
-          <input id="anything" value={q} onChange={(e) => setQ(e.target.value)} placeholder="example.com" autoComplete="off" autoCapitalize="off" spellCheck={false} />
-          <button type="submit" className="btn yellow">{match ? "Check all" : "Search"}</button>
+          <input id="anything" value={q} onChange={(e) => setQ(e.target.value)} placeholder="yourname.com" autoComplete="off" autoCapitalize="off" spellCheck={false} />
+          <button type="submit" className="btn yellow">{match ? (match.checks.length === 1 ? "Run check" : `Run ${match.checks.length} checks`) : q.trim() ? "Search" : "Check"}</button>
         </div>
-        <p className="anything-kind" aria-live="polite">{match ? `That looks like ${match.kind}: ${match.checks.length} ${match.checks.length === 1 ? "check" : "checks"}.` : ""}</p>
+        <div className="anything-under">
+          {!q && <>Try:{EXAMPLES.map((x) => <button type="button" key={x} onClick={() => { setQ(x); document.getElementById("anything")?.focus(); }}>{x}</button>)}</>}
+          <p aria-live="polite">{match ? `That looks like ${match.kind}.` : ""}</p>
+        </div>
+        <div className={match ? "lineup lit" : "lineup"}>
+          <p id="lineup-title">{match ? "Ready to run" : "A domain name gets these checks"}</p>
+          <ul aria-labelledby="lineup-title">{lineup.map(({ id }) => <li key={id}>{toolById(id)!.name}</li>)}</ul>
+        </div>
+        <nav className="anything-links" aria-label="Browse">{links}</nav>
       </form>
 
       {report && (
