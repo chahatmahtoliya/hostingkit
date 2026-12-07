@@ -2,6 +2,7 @@
 import { useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import ResultView from "./ResultView";
+import Icon from "./Icon";
 import { why } from "@/lib/why";
 import { toolById } from "@/lib/catalog";
 import { runTool, errorText } from "@/lib/run";
@@ -95,8 +96,9 @@ export default function CheckAnything({ children, links }: { children: React.Rea
         {children}
         <label htmlFor="anything">Domain, web address, IP address or email</label>
         <div className="anything-row">
+          <Icon name="search" />
           <input id="anything" value={q} onChange={(e) => setQ(e.target.value)} placeholder="yourname.com" autoComplete="off" autoCapitalize="off" spellCheck={false} />
-          <button type="submit" className="btn yellow">{match ? (match.checks.length === 1 ? "Run check" : `Run ${match.checks.length} checks`) : q.trim() ? "Search" : "Check"}</button>
+          <button type="submit" className="btn">{match ? (match.checks.length === 1 ? "Run check" : `Run ${match.checks.length} checks`) : q.trim() ? "Search" : "Check"}</button>
         </div>
         <div className="anything-under">
           {!q && <>Try:{EXAMPLES.map((x) => <button type="button" key={x} onClick={() => { setQ(x); document.getElementById("anything")?.focus(); }}>{x}</button>)}</>}
