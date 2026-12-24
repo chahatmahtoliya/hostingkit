@@ -9,7 +9,7 @@
       "pricingUrl": "https://www.hostinger.com/pricing",
       "plans": 4,
       "offers": 15,
-      "logo": "media/providers/hostinger/logo.avif",
+      "logo": "media/providers/hostinger/logo.svg",
       "screenshots": [
         "media/providers/hostinger/home.jpg",
         "media/providers/hostinger/pricing.jpg"
@@ -23,7 +23,7 @@
       "pricingUrl": "https://www.bluehost.com/hosting/shared",
       "plans": 0,
       "offers": 8,
-      "logo": "media/providers/bluehost/logo.png",
+      "logo": "media/providers/bluehost/logo.svg",
       "screenshots": [
         "media/providers/bluehost/home.jpg",
         "media/providers/bluehost/pricing.jpg"
@@ -55,7 +55,7 @@
       "pricingUrl": "https://www.dreamhost.com/hosting/shared/",
       "plans": 4,
       "offers": 3,
-      "logo": "media/providers/dreamhost/logo.png",
+      "logo": "media/providers/dreamhost/logo.svg",
       "screenshots": [
         "media/providers/dreamhost/home.jpg",
         "media/providers/dreamhost/pricing.jpg"
@@ -85,7 +85,7 @@
       "pricingUrl": "https://kinsta.com/pricing/",
       "plans": 2,
       "offers": 15,
-      "logo": "media/providers/kinsta/logo.svg",
+      "logo": "media/providers/kinsta/logo.png",
       "screenshots": [
         "media/providers/kinsta/home.jpg",
         "media/providers/kinsta/pricing.jpg"
@@ -99,7 +99,7 @@
       "pricingUrl": "https://wpengine.com/plans/",
       "plans": 2,
       "offers": 6,
-      "logo": "media/providers/wpengine/logo.svg",
+      "logo": "media/providers/wpengine/logo.png",
       "screenshots": [
         "media/providers/wpengine/home.jpg",
         "media/providers/wpengine/pricing.jpg"
@@ -144,7 +144,7 @@
       "pricingUrl": "https://www.vultr.com/pricing/",
       "plans": 20,
       "offers": 0,
-      "logo": "media/providers/vultr/logo.webp",
+      "logo": "media/providers/vultr/logo.svg",
       "screenshots": [
         "media/providers/vultr/home.jpg",
         "media/providers/vultr/pricing.jpg"
@@ -160,7 +160,7 @@
       "pricingUrl": "https://www.hetzner.com/cloud/",
       "plans": 0,
       "offers": 4,
-      "logo": "media/providers/hetzner/logo.svg",
+      "logo": "media/providers/hetzner/logo.png",
       "screenshots": [
         "media/providers/hetzner/home.jpg",
         "media/providers/hetzner/pricing.jpg"
@@ -176,7 +176,7 @@
       "pricingUrl": "https://www.ovhcloud.com/en/web-hosting/",
       "plans": 10,
       "offers": 1,
-      "logo": "media/providers/ovhcloud/logo.webp",
+      "logo": "media/providers/ovhcloud/logo.svg",
       "screenshots": [
         "media/providers/ovhcloud/home.jpg",
         "media/providers/ovhcloud/pricing.jpg"
@@ -190,7 +190,7 @@
       "pricingUrl": "https://contabo.com/en/vps/",
       "plans": 6,
       "offers": 2,
-      "logo": "media/providers/contabo/logo.svg",
+      "logo": "media/providers/contabo/logo.png",
       "screenshots": [
         "media/providers/contabo/home.jpg",
         "media/providers/contabo/pricing.jpg"
@@ -204,7 +204,7 @@
       "pricingUrl": "https://www.e2enetworks.com/pricing",
       "plans": 49,
       "offers": 3,
-      "logo": "media/providers/e2e/logo.ico",
+      "logo": "media/providers/e2e/logo.png",
       "screenshots": [
         "media/providers/e2e/home.jpg",
         "media/providers/e2e/pricing.jpg"
@@ -262,7 +262,7 @@
       "pricingUrl": "https://www.equinix.com/solutions/colocation",
       "plans": 0,
       "offers": 0,
-      "logo": "media/providers/equinix/logo.jpg",
+      "logo": "media/providers/equinix/logo.svg",
       "screenshots": [
         "media/providers/equinix/home.jpg",
         "media/providers/equinix/pricing.jpg"
@@ -279,7 +279,7 @@
       "pricingUrl": "https://www.cloudflare.com/plans/",
       "plans": 4,
       "offers": 0,
-      "logo": "media/providers/cloudflare/logo.ico",
+      "logo": "media/providers/cloudflare/logo.png",
       "screenshots": [
         "media/providers/cloudflare/home.jpg",
         "media/providers/cloudflare/pricing.jpg"
@@ -307,7 +307,7 @@
       "pricingUrl": "https://www.netlify.com/pricing/",
       "plans": 3,
       "offers": 2,
-      "logo": "media/providers/netlify/logo.png",
+      "logo": "media/providers/netlify/logo.svg",
       "screenshots": [
         "media/providers/netlify/home.jpg",
         "media/providers/netlify/pricing.jpg"
@@ -321,7 +321,7 @@
       "pricingUrl": "https://github.com/pricing",
       "plans": 0,
       "offers": 0,
-      "logo": "media/providers/github-pages/logo.png",
+      "logo": "media/providers/github-pages/logo.svg",
       "screenshots": [
         "media/providers/github-pages/home.jpg",
         "media/providers/github-pages/pricing.jpg"
@@ -352,7 +352,7 @@
       "pricingUrl": "https://www.namecheap.com/hosting/",
       "plans": 15,
       "offers": 15,
-      "logo": null,
+      "logo": "media/providers/namecheap/logo.svg",
       "screenshots": [
         "media/providers/namecheap/home.jpg",
         "media/providers/namecheap/pricing.jpg"
@@ -369,7 +369,7 @@
       "pricingUrl": "https://www.godaddy.com/hosting/web-hosting",
       "plans": 0,
       "offers": 0,
-      "logo": null,
+      "logo": "media/providers/godaddy/logo.svg",
       "screenshots": [
         "media/providers/godaddy/home.jpg",
         "media/providers/godaddy/pricing.jpg"

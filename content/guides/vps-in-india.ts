@@ -26,6 +26,7 @@ const guide: Guide = {
         "**One business site or app, two years sure:** Hostinger KVM 1 or KVM 2.",
         "**Client wants data kept in India and an Indian invoice:** E2E Networks.",
         "**Already using AWS:** Lightsail, so everything is in one bill.",
+        "**Game server for friends:** few game hosts list Mumbai, [game server hosting](/guides/game-server-hosting) names them.",
         "**Heavy downloads or video:** read the traffic line first, not the CPU line.",
       ] },
       "Hetzner is the name everyone gives on Reddit for cheap servers. Good prices, but its own location list has Germany, Finland, USA and Singapore. No India. For a background worker who cares. For Indian visitors you'll feel it.",

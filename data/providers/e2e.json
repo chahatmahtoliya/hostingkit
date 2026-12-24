@@ -1806,7 +1806,7 @@
   ],
   "media": {
     "homeScreenshot": "media/providers/e2e/home.jpg",
-    "logo": "media/providers/e2e/logo.ico",
+    "logo": "media/providers/e2e/logo.png",
     "ogImage": null,
     "pricingScreenshot": "media/providers/e2e/pricing.jpg"
   },

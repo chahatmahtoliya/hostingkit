@@ -18,6 +18,7 @@ const guide: Guide = {
         ["WooCommerce shop", "4 GB", "2", "60 GB"],
         ["3 to 5 small apps in Docker", "4 GB", "2", "80 GB"],
         ["Hosting panel plus many sites", "4 GB and up", "2 to 4", "100 GB"],
+        ["A game server for friends", "Depends on game", "2 to 4", "See [game server hosting](/guides/game-server-hosting)"],
         ["Self-hosted AI model", "Different world", "GPU", "Don't use a normal VPS"],
       ], caption: "Our starting points for light to medium traffic. Not benchmarks. Measure your own." } },
       { tool: "vps-size-calculator", why: "Gives a starting size from your own list of software and visitors." },

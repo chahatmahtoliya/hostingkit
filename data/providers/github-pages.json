@@ -339,7 +339,7 @@
   ],
   "media": {
     "homeScreenshot": "media/providers/github-pages/home.jpg",
-    "logo": "media/providers/github-pages/logo.png",
+    "logo": "media/providers/github-pages/logo.svg",
     "ogImage": "media/providers/github-pages/og.png",
     "pricingScreenshot": "media/providers/github-pages/pricing.jpg"
   },

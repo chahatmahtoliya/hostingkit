@@ -1,0 +1,96 @@
+import type { Guide } from "../types";
+const guide: Guide = {
+  id: "zap-hosting",
+  topic: "games",
+  title: "ZAP-Hosting: real prices, the lifetime offer and refund rules",
+  seoTitle: "ZAP Hosting: Prices, Lifetime Servers and Refunds",
+  description: "ZAP-Hosting rents game servers by RAM, from €4.49 a month. How the lifetime deal and ZapX Pass add up, the 14-day refund wording, and no India location.",
+  question: "Is ZAP-Hosting good, and what does it cost?",
+  answer: "**ZAP-Hosting is a German game server host, running since 2010, and it suits groups who want to pay by RAM and not by player.** Game servers start at €4.49 for 30 days, a 4 GB VPS at €5.79. Your first order can be refunded in full within 14 days. Skip it if you need a server inside India, and do the sum before buying \"lifetime\".",
+  tags: "zap hosting zap-hosting zaphosting zap hosting review zap hosting lifetime server zapx pass zap hosting refund zap hosting fivem zap hosting minecraft zap hosting vps price",
+  updated: "2026-12-24",
+  sections: [
+    { h: "Make sure you're on the right ZAP", body: [
+      "The game server company is ZAP-Hosting GmbH of Münster, Germany, at `zap-hosting.com`. The name \"Zap Hosting\" is used also by zap.co.uk, a different company selling hosting for competition websites. No use to you if you're here for Minecraft or FiveM.",
+      "This page is made from ZAP-Hosting's published prices and terms, read on 24 December 2026. We haven't rented a server there, so nothing here is about speed.",
+    ] },
+    { h: "What a server costs each month", body: [
+      "ZAP-Hosting charges for memory, location and length, with no slot limit. A bigger group on the same plan costs nothing more, until the RAM is over.",
+      { table: { head: ["What you rent", "Price, 30 days", "Each, 4 friends", "Each, 6 friends"], rows: [
+        ["Cheapest game server", "€4.49", "€1.12", "€0.75"],
+        ["Valheim, from", "€4.99", "€1.25", "€0.83"],
+        ["Minecraft, recommended 4 GB", "€7.49", "€1.87", "€1.25"],
+        ["Abiotic Factor, recommended 6 GB", "€9.99", "€2.50", "€1.67"],
+        ["Palworld, from", "€12.99", "€3.25", "€2.17"],
+        ["VPS, 4 GB and 60 GB disk", "€5.79", "€1.45", "€0.97"],
+        ["VPS, 8 GB and 80 GB disk", "€8.99", "€2.25", "€1.50"],
+      ], caption: "ZAP-Hosting's site, as of December 2026. Frankfurt / Eygelshoven where a location was shown. US locations have different VPS prices. Check tax and card charges at checkout." } },
+      "Longer terms are cheaper: 10% off for 90 days, 17% for 180, 25% for 365. There's a 3-day term also, but it renews every 3 days until you cancel. Good for a weekend. Costly if you forget it.",
+    ] },
+    { h: "Lifetime is not free after you pay", body: [
+      "A ZAP-Hosting lifetime server is one payment for the server **plus** a running subscription called ZapX Pass, from €4.99 per 30 days. Without an active pass the server is locked. This part people miss.",
+      { h3: "One cheap server never pays back" },
+      "Lifetime game server: €49.39 once. The same thing on rent: €4.49. But the pass alone is €4.99, more than the rent. So you pay €49.39 extra to have a higher monthly bill. Even with the pass at €3.74 (365-day term) you save €0.75 a period, and 49.39 / 0.75 is 66 periods. More than five years.",
+      { h3: "Two servers on one pass start to make sense" },
+      "Plus tier runs 2 lifetime servers. Take one game server (€49.39) and one VPS (€63.69), total €113.08. Rent for both is €10.28 per 30 days, the pass is €4.99, so you save €5.29. It pays back after 22 periods, near two years.",
+      { table: { head: ["ZapX Pass", "Per 30 days", "On 365 days", "Lifetime servers active"], rows: [
+        ["Plus", "€4.99", "€3.74", "2"],
+        ["Pro", "€9.99", "€7.49", "8"],
+        ["Max", "€14.99", "€11.24", "Unlimited"],
+      ] } },
+      { warn: "If the pass ends, ZAP-Hosting keeps the locked server's data intact for at least 14 days, then may archive it for at least six months. After that the archive may be deleted, and an unlocked server starts empty. If your pass covers fewer servers than you own, the terms say the ones to lock are picked at random." },
+    ] },
+    { h: "Refund rules, in their own words", body: [
+      "ZAP-Hosting refunds the first withdrawn order in full within 14 days. The terms say: \"on the first withdrawal of a paid order within the withdrawal period, we waive the compensation and refund the full amount you paid.\" Then: \"The guarantee applies once per customer.\"",
+      "Second time you still have the 14-day right to withdraw, but used days are deducted. A €9.99 server returned after 5 started days: 9.99 / 30 × 5 = about €1.67 kept, about €8.32 back.",
+      { list: [
+        "Withdrawal deletes the server and its data **immediately**. Download your world first.",
+        "Extra storage bought alone is not refundable.",
+        "Same card or PayPal on a new account doesn't give you a second full refund.",
+        "Three withdrawn orders in 90 days can get you blocked from new orders.",
+      ] },
+      "It's more generous than most, compare with [other hosts' refund policies](/guides/hosting-refund-policy).",
+    ] },
+    { h: "Cancelling and missed payments", body: [
+      "ZAP-Hosting contracts renew by themselves for the same term. You can cancel any time with no notice period, and the server runs till the end of what you paid. Data is deleted 7 days after the end.",
+      "Card failed? The terms' annex says suspension on day 14 after the first failed renewal and deletion on day 45. For dedicated servers day 30.",
+      "One good point: for normal price rises on an existing contract they must ask you at least four weeks before, and \"silence does not constitute agreement\". Increases for real cost changes, like electricity or licences, have separate rules.",
+    ] },
+    { h: "Locations, and what it means from India", body: [
+      "ZAP-Hosting lists 8 locations: Frankfurt / Eygelshoven, London, Ashburn, Dallas, Los Angeles, Montreal, Singapore and Sydney. No India. Singapore is the nearest one on the map for most Indian players.",
+      "Notice also that Singapore, Sydney, London and Montreal are partner locations with basic DDoS protection. The full filter is at its own sites. For co-op with friends this hardly matters, for a public FiveM server it does.",
+      "Before paying, measure ping from your own home with the \"Measure pings\" button on their game pages. If you want Mumbai, see [which game hosts list it](/guides/game-server-hosting). [Godlike.host](/guides/godlike-hosting) lists India too, at a higher normal price. [Pine Hosting](/guides/pine-hosting) has nothing in Asia.",
+    ] },
+    { h: "Who should buy, who should not", body: [
+      { table: { head: ["You are", "ZAP-Hosting?"], rows: [
+        ["Group with changing number of players", "Yes, no slot fees"],
+        ["In Europe, FiveM or modded Minecraft", "Yes, worth a first order"],
+        ["Only need a server for one weekend", "Yes, 3-day term, then cancel"],
+        ["All players in India, fast PvP game", "No, take a host with Mumbai"],
+        ["Want one small lifetime server to save money", "No, rent it"],
+        ["Need Windows VPS for years", "Careful: its Windows images are evaluation copies with a time-limited trial licence"],
+      ] } },
+      "Backups: one automatic copy per day is included. But restoring it, downloading a full backup or making your own needs the ZapX Pass. You can still copy your world files out by SFTP without it, so do that weekly.",
+    ] },
+  ],
+  faq: [
+    ["Can I switch games on the same server?", "Yes. Games are in price classes, and you can move free within the same or a cheaper class. For a dearer class you pay the difference."],
+    ["Can I pay ZAP-Hosting from India?", "It lists Visa, Mastercard, American Express, PayPal, Google Pay, Apple Pay, Klarna, Amazon Pay and Bitcoin. UPI isn't mentioned. The methods shown at checkout are the final word."],
+    ["Does it host Abiotic Factor?", "Yes, €9.99 for 6 GB. Compare it with per-slot plans and Mumbai options in [hosting for Abiotic Factor](/guides/abiotic-factor-server-hosting)."],
+  ],
+  tools: ["hosting-true-cost", "vps-size-calculator", "ip-location"],
+  related: ["game-server-hosting", "godlike-hosting", "pine-hosting", "abiotic-factor-server-hosting", "hosting-refund-policy"],
+  sources: [
+    { label: "ZAP-Hosting: terms (withdrawal, lifetime, deletion)", url: "https://zap-hosting.com/en/terms" },
+    { label: "ZAP-Hosting: game servers", url: "https://zap-hosting.com/en/gameserver-hosting" },
+    { label: "ZAP-Hosting: Minecraft servers", url: "https://zap-hosting.com/en/minecraft-server-hosting" },
+    { label: "ZAP-Hosting: Abiotic Factor servers", url: "https://zap-hosting.com/en/abiotic-factor-server-hosting/" },
+    { label: "ZAP-Hosting: lifetime servers", url: "https://zap-hosting.com/en/lifetime" },
+    { label: "ZAP-Hosting: ZapX Pass", url: "https://zap-hosting.com/en/zapx-pass" },
+    { label: "ZAP-Hosting: VPS", url: "https://zap-hosting.com/en/vps-hosting" },
+    { label: "ZAP-Hosting: cancel or withdraw", url: "https://zap-hosting.com/en/cancel-contract" },
+    { label: "zap.co.uk: the unrelated Zap Host for competition sites", url: "https://www.zap.co.uk/product/zap-host/" },
+    { label: "ZAP-Hosting: about", url: "https://zap-hosting.com/en/about-us" },
+  ],
+};
+export default guide;

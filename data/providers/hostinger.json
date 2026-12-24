@@ -288,7 +288,7 @@
   ],
   "media": {
     "homeScreenshot": "media/providers/hostinger/home.jpg",
-    "logo": "media/providers/hostinger/logo.avif",
+    "logo": "media/providers/hostinger/logo.svg",
     "ogImage": null,
     "pricingScreenshot": "media/providers/hostinger/pricing.jpg"
   },

@@ -88,7 +88,7 @@
   "specs": [],
   "media": {
     "homeScreenshot": "media/providers/hetzner/home.jpg",
-    "logo": "media/providers/hetzner/logo.svg",
+    "logo": "media/providers/hetzner/logo.png",
     "ogImage": null,
     "pricingScreenshot": "media/providers/hetzner/pricing.jpg"
   },

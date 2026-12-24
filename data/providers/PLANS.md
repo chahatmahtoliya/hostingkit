@@ -105,7 +105,7 @@ Status: **ok** · Pricing page: https://azure.microsoft.com/en-us/pricing/detail
 
 Status: **ok** · Pricing page: https://www.e2enetworks.com/pricing · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/e2e/home.jpg) · [Pricing screenshot](../../public/media/providers/e2e/pricing.jpg) · [Logo](../../public/media/providers/e2e/logo.ico)
+[Home screenshot](../../public/media/providers/e2e/home.jpg) · [Pricing screenshot](../../public/media/providers/e2e/pricing.jpg) · [Logo](../../public/media/providers/e2e/logo.png)
 
 | Plan | Price | Was | Features |
 | --- | --- | --- | --- |
@@ -245,7 +245,7 @@ Status: **ok** · Pricing page: https://aws.amazon.com/lightsail/pricing/ · Cap
 
 Status: **partial** · Pricing page: https://www.vultr.com/pricing/ · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/vultr/home.jpg) · [Pricing screenshot](../../public/media/providers/vultr/pricing.jpg) · [Logo](../../public/media/providers/vultr/logo.webp)
+[Home screenshot](../../public/media/providers/vultr/home.jpg) · [Pricing screenshot](../../public/media/providers/vultr/pricing.jpg) · [Logo](../../public/media/providers/vultr/logo.svg)
 
 Notes: home page returned 403
 
@@ -312,7 +312,7 @@ Notes: pricing page returned 403; fell back to home page; home page returned 403
 
 Status: **ok** · Pricing page: https://www.ovhcloud.com/en/web-hosting/ · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/ovhcloud/home.jpg) · [Pricing screenshot](../../public/media/providers/ovhcloud/pricing.jpg) · [Logo](../../public/media/providers/ovhcloud/logo.webp)
+[Home screenshot](../../public/media/providers/ovhcloud/home.jpg) · [Pricing screenshot](../../public/media/providers/ovhcloud/pricing.jpg) · [Logo](../../public/media/providers/ovhcloud/logo.svg)
 
 | Plan | Price | Was | Features |
 | --- | --- | --- | --- |
@@ -350,7 +350,7 @@ Status: **ok** · Pricing page: https://render.com/pricing · Captured: 2026-12-
 
 Status: **ok** · Pricing page: https://contabo.com/en/vps/ · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/contabo/home.jpg) · [Pricing screenshot](../../public/media/providers/contabo/pricing.jpg) · [Logo](../../public/media/providers/contabo/logo.svg)
+[Home screenshot](../../public/media/providers/contabo/home.jpg) · [Pricing screenshot](../../public/media/providers/contabo/pricing.jpg) · [Logo](../../public/media/providers/contabo/logo.png)
 
 | Plan | Price | Was | Features |
 | --- | --- | --- | --- |
@@ -369,7 +369,7 @@ Status: **ok** · Pricing page: https://contabo.com/en/vps/ · Captured: 2026-12
 
 Status: **ok** · Pricing page: https://www.cloudflare.com/plans/ · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/cloudflare/home.jpg) · [Pricing screenshot](../../public/media/providers/cloudflare/pricing.jpg) · [Logo](../../public/media/providers/cloudflare/logo.ico)
+[Home screenshot](../../public/media/providers/cloudflare/home.jpg) · [Pricing screenshot](../../public/media/providers/cloudflare/pricing.jpg) · [Logo](../../public/media/providers/cloudflare/logo.png)
 
 | Plan | Price | Was | Features |
 | --- | --- | --- | --- |
@@ -382,7 +382,7 @@ Status: **ok** · Pricing page: https://www.cloudflare.com/plans/ · Captured: 2
 
 Status: **ok** · Pricing page: https://www.dreamhost.com/hosting/shared/ · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/dreamhost/home.jpg) · [Pricing screenshot](../../public/media/providers/dreamhost/pricing.jpg) · [Logo](../../public/media/providers/dreamhost/logo.png)
+[Home screenshot](../../public/media/providers/dreamhost/home.jpg) · [Pricing screenshot](../../public/media/providers/dreamhost/pricing.jpg) · [Logo](../../public/media/providers/dreamhost/logo.svg)
 
 | Plan | Price | Was | Features |
 | --- | --- | --- | --- |
@@ -424,7 +424,7 @@ Notes: home page returned 403
 
 Status: **ok** · Pricing page: https://www.hostinger.com/pricing · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/hostinger/home.jpg) · [Pricing screenshot](../../public/media/providers/hostinger/pricing.jpg) · [Logo](../../public/media/providers/hostinger/logo.avif)
+[Home screenshot](../../public/media/providers/hostinger/home.jpg) · [Pricing screenshot](../../public/media/providers/hostinger/pricing.jpg) · [Logo](../../public/media/providers/hostinger/logo.svg)
 
 | Plan | Price | Was | Features |
 | --- | --- | --- | --- |
@@ -447,7 +447,7 @@ Status: **ok** · Pricing page: https://www.hostinger.com/pricing · Captured: 2
 
 Status: **ok** · Pricing page: https://www.netlify.com/pricing/ · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/netlify/home.jpg) · [Pricing screenshot](../../public/media/providers/netlify/pricing.jpg) · [Logo](../../public/media/providers/netlify/logo.png)
+[Home screenshot](../../public/media/providers/netlify/home.jpg) · [Pricing screenshot](../../public/media/providers/netlify/pricing.jpg) · [Logo](../../public/media/providers/netlify/logo.svg)
 
 | Plan | Price | Was | Features |
 | --- | --- | --- | --- |
@@ -481,7 +481,7 @@ Status: **ok** · Pricing page: https://www.siteground.com/web-hosting.htm · Ca
 
 Status: **ok** · Pricing page: https://kinsta.com/pricing/ · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/kinsta/home.jpg) · [Pricing screenshot](../../public/media/providers/kinsta/pricing.jpg) · [Logo](../../public/media/providers/kinsta/logo.svg)
+[Home screenshot](../../public/media/providers/kinsta/home.jpg) · [Pricing screenshot](../../public/media/providers/kinsta/pricing.jpg) · [Logo](../../public/media/providers/kinsta/logo.png)
 
 | Plan | Price | Was | Features |
 | --- | --- | --- | --- |
@@ -513,7 +513,7 @@ Status: **ok** · Pricing page: https://vercel.com/pricing · Captured: 2026-12-
 
 Status: **ok** · Pricing page: https://wpengine.com/plans/ · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/wpengine/home.jpg) · [Pricing screenshot](../../public/media/providers/wpengine/pricing.jpg) · [Logo](../../public/media/providers/wpengine/logo.svg)
+[Home screenshot](../../public/media/providers/wpengine/home.jpg) · [Pricing screenshot](../../public/media/providers/wpengine/pricing.jpg) · [Logo](../../public/media/providers/wpengine/logo.png)
 
 | Plan | Price | Was | Features |
 | --- | --- | --- | --- |
@@ -547,7 +547,7 @@ No clean plan cards; the price lines found on the page:
 
 Status: **error** · Pricing page: https://www.bluehost.com/hosting/shared · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/bluehost/home.jpg) · [Pricing screenshot](../../public/media/providers/bluehost/pricing.jpg) · [Logo](../../public/media/providers/bluehost/logo.png)
+[Home screenshot](../../public/media/providers/bluehost/home.jpg) · [Pricing screenshot](../../public/media/providers/bluehost/pricing.jpg) · [Logo](../../public/media/providers/bluehost/logo.svg)
 
 Notes: pricing page returned 403; fell back to home page; no plan cards detected; pricing may be behind a quote form, a login or a canvas; home page returned 403
 
@@ -582,7 +582,7 @@ No clean plan cards; the price lines found on the page:
 
 Status: **error** · Pricing page: https://www.equinix.com/solutions/colocation · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/equinix/home.jpg) · [Pricing screenshot](../../public/media/providers/equinix/pricing.jpg) · [Logo](../../public/media/providers/equinix/logo.jpg)
+[Home screenshot](../../public/media/providers/equinix/home.jpg) · [Pricing screenshot](../../public/media/providers/equinix/pricing.jpg) · [Logo](../../public/media/providers/equinix/logo.svg)
 
 Notes: pricing page returned 403; fell back to home page; no plan cards detected; pricing may be behind a quote form, a login or a canvas
 
@@ -592,7 +592,7 @@ No plan prices were detected on this page.
 
 Status: **partial** · Pricing page: https://github.com/pricing · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/github-pages/home.jpg) · [Pricing screenshot](../../public/media/providers/github-pages/pricing.jpg) · [Logo](../../public/media/providers/github-pages/logo.png)
+[Home screenshot](../../public/media/providers/github-pages/home.jpg) · [Pricing screenshot](../../public/media/providers/github-pages/pricing.jpg) · [Logo](../../public/media/providers/github-pages/logo.svg)
 
 Notes: GitHub Pages is free for public repositories; github.com/pricing lists GitHub Enterprise, not Pages plans; no plan cards detected; pricing may be behind a quote form, a login or a canvas
 
@@ -646,7 +646,7 @@ No clean plan cards; the price lines found on the page:
 
 Status: **partial** · Pricing page: https://www.hetzner.com/cloud/ · Captured: 2026-12-09
 
-[Home screenshot](../../public/media/providers/hetzner/home.jpg) · [Pricing screenshot](../../public/media/providers/hetzner/pricing.jpg) · [Logo](../../public/media/providers/hetzner/logo.svg)
+[Home screenshot](../../public/media/providers/hetzner/home.jpg) · [Pricing screenshot](../../public/media/providers/hetzner/pricing.jpg) · [Logo](../../public/media/providers/hetzner/logo.png)
 
 Notes: no plan cards detected; pricing may be behind a quote form, a login or a canvas
 

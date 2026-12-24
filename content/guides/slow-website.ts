@@ -52,7 +52,7 @@ const guide: Guide = {
       "Also, don't run after 100 out of 100. A 75 that feels quick on a cheap phone is better than 98 with half the features removed.",
     ] },
     { h: "Only wp-admin is slow", body: [
-      "Admin is never cached, so it shows the true power of your hosting. Shops feel this most, see [WooCommerce hosting](/guides/woocommerce-hosting). Reduce dashboard widgets, remove plugins you don't use, raise the memory limit to 256 MB, and delete old revisions. If it's still over three seconds with ten plugins or less, the plan is weak.",
+      "Admin is never cached, so it shows the true power of your [WordPress hosting](/guides/wordpress-hosting). Shops feel this most, see [WooCommerce hosting](/guides/woocommerce-hosting). Reduce dashboard widgets, remove plugins you don't use, raise the memory limit to 256 MB, and delete old revisions. If it's still over three seconds with ten plugins or less, the plan is weak.",
     ] },
     { h: "When hosting really is the reason", body: [
       "Make a blank test page on same hosting, only one line of text in a `.html` file. If that is also slow to first byte, it's the host. No plugin can repair it. See [how much traffic hosting can take](/guides/hosting-for-traffic), and [how to move](/guides/move-website-no-downtime) without any gap.",

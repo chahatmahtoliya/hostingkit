@@ -52,7 +52,7 @@ const guide: Guide = {
       "Sites that are different for each user, like a [shop with cart](/guides/woocommerce-hosting) or a learning portal, feel the load first. They can't be cached, so size those with [VPS sizing](/guides/choose-a-vps).",
     ] },
     { h: "Signs it's really time to move up", body: [
-      "Caching is on, images are small, and still at busy hours the CPU graph is flat at the top or you get [502 errors](/guides/502-bad-gateway). Then it's time. Compare [shared and VPS](/guides/shared-vs-vps), and check [the small print limits](/guides/unlimited-hosting-limits) of whatever you buy next.",
+      "Caching is on, images are small, and still at busy hours the CPU graph is flat at the top or you get [502 errors](/guides/502-bad-gateway). Then it's time. (Very few sites go as far as [dedicated hosting](/guides/dedicated-hosting).) Compare [shared and VPS](/guides/shared-vs-vps), and check [the small print limits](/guides/unlimited-hosting-limits) of whatever you buy next.",
     ] },
   ],
   faq: [

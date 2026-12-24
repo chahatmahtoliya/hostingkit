@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const newest = [...guides.map((g) => g.updated), ...hosts.map((h) => h.checked)].sort().at(-1) || updated;
   const entry = (path: string, lastModified: string) => ({ url: `${siteUrl}${path}`, lastModified });
   return [
-    ...["/", "/guides", "/providers"].map((p) => entry(p, newest)),
+    ...["/", "/guides", "/providers", "/site-map"].map((p) => entry(p, newest)),
     ...["/tools", ...types.map((t) => `/providers/${t.id}`), ...tools.map((t) => `/tools/${t.id}`)].map((p) => entry(p, updated)),
     ...guides.map((g) => entry(`/guides/${g.id}`, g.updated)),
     ...hosts.map((h) => entry(`/hosts/${h.id}`, h.checked)),

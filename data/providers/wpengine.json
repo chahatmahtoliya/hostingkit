@@ -300,7 +300,7 @@
   "specs": [],
   "media": {
     "homeScreenshot": "media/providers/wpengine/home.jpg",
-    "logo": "media/providers/wpengine/logo.svg",
+    "logo": "media/providers/wpengine/logo.png",
     "ogImage": "media/providers/wpengine/og.webp",
     "pricingScreenshot": "media/providers/wpengine/pricing.jpg"
   },

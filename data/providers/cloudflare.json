@@ -587,7 +587,7 @@
   ],
   "media": {
     "homeScreenshot": "media/providers/cloudflare/home.jpg",
-    "logo": "media/providers/cloudflare/logo.ico",
+    "logo": "media/providers/cloudflare/logo.png",
     "ogImage": "media/providers/cloudflare/og.png",
     "pricingScreenshot": "media/providers/cloudflare/pricing.jpg"
   },

@@ -274,7 +274,7 @@
   "specs": [],
   "media": {
     "homeScreenshot": "media/providers/ovhcloud/home.jpg",
-    "logo": "media/providers/ovhcloud/logo.webp",
+    "logo": "media/providers/ovhcloud/logo.svg",
     "ogImage": null,
     "pricingScreenshot": "media/providers/ovhcloud/pricing.jpg"
   },

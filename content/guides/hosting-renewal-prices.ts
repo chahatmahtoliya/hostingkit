@@ -21,7 +21,7 @@ const guide: Guide = {
     ] },
     { h: "Why the price jumps", body: [
       "Hosting companies pay a lot to win a new customer. The first term is a discount to bring you in. Renewal is the actual price. And moving a site feels scary, so most people just pay.",
-      "It isn't so scary, by the way. [Moving without downtime](/guides/move-website-no-downtime) takes an evening.",
+      "It isn't so scary, by the way. [Moving without downtime](/guides/move-website-no-downtime) takes an evening. Where to go is in [our pick for each situation](/guides/best-web-hosting).",
     ] },
     { h: "What GoDaddy's page shows, and what it doesn't", body: [
       "GoDaddy India lists Starter at ₹89, Economy at ₹219, Deluxe at ₹329 and Ultimate at ₹399 a month, all \"for first 3-yr term\". Beside them are crossed-out prices of ₹299, ₹599, ₹849 and ₹1,099. The page I read does not clearly say that the crossed-out price is the renewal price, so check the cart before paying. (December 2026.)",

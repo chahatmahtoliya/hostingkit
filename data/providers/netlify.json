@@ -548,7 +548,7 @@
   "specs": [],
   "media": {
     "homeScreenshot": "media/providers/netlify/home.jpg",
-    "logo": "media/providers/netlify/logo.png",
+    "logo": "media/providers/netlify/logo.svg",
     "ogImage": "media/providers/netlify/og.png",
     "pricingScreenshot": "media/providers/netlify/pricing.jpg"
   },

@@ -46,7 +46,7 @@ const guide: Guide = {
       { tool: "hosting-true-cost", why: "Try it with your own years. Many people keep a site for two years, and then the sum looks different." },
     ] },
     { h: "When you should pick neither", body: [
-      "Static site or portfolio? [Free hosting](/guides/free-hosting) is enough. A Node or Python app? Look at [app platforms](/guides/free-backend-hosting). A busy shop? A [VPS](/guides/shared-vs-vps) or managed host is better than the biggest shared plan of either.",
+      "The full list by situation is in [best web hosting](/guides/best-web-hosting). Static site or portfolio? [Free hosting](/guides/free-hosting) is enough. A Node or Python app? Look at [app platforms](/guides/free-backend-hosting). A busy shop? A [VPS](/guides/shared-vs-vps) or managed host is better than the biggest shared plan of either.",
     ] },
     { h: "Already on Bluehost and want to shift?", body: [
       "Don't cancel first. Copy the site, test it, change DNS, wait, and then cancel. The [moving guide](/guides/move-website-no-downtime) has the order. Hostinger also advertises free migration, so you could let them do it and only check the result.",

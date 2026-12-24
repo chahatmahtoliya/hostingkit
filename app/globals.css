@@ -376,6 +376,12 @@ thead th, thead td { background: var(--mist); font-size: 13px; line-height: 18px
 .p-head { align-items: end; padding: 12px 8px; background: var(--tint); color: var(--ink); border-radius: 8px; font-size: 13px; line-height: 17px; font-weight: 600; }
 .provider { align-items: center; border-bottom: 1px solid var(--rule); }
 .provider:has(.badge) { background: var(--mist); }
+.p-name { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 14px; align-items: start; }
+/* White box: every logo file is one that reads on white. */
+.p-logo { display: grid; place-items: center; width: 64px; height: 40px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; color: var(--plum); font-size: 18px; line-height: 1; font-weight: 600; }
+.p-logo img { display: block; width: 54px; height: 30px; object-fit: contain; }
+.cmp-table .p-logo { margin-bottom: 6px; }
+.article > .p-logo { margin-bottom: 12px; }
 .provider h3 { display: inline; margin: 0; }
 .provider p { margin: 2px 0 0; color: var(--soft); font-size: 14px; line-height: 20px; }
 .provider .p-types { margin: 0; color: var(--ink); }
@@ -465,6 +471,7 @@ caption span { position: sticky; left: 0; display: inline-block; max-width: calc
   .p-name, .p-types { flex: 1 1 100%; }
   .provider .p-place { display: none; }
   .provider .p-where { display: block; flex: 1 1 100%; margin: 0; }
+  .provider :is(.p-types, .p-where) { padding-left: 78px; }
   .p-act { flex: 1 1 100%; justify-content: space-between; margin-top: 4px; }
   .scale a { grid-template-columns: minmax(0, 1fr) 300px; grid-template-areas: "name bar" "line you"; }
   .scale small { display: none; }
@@ -578,3 +585,11 @@ caption span { position: sticky; left: 0; display: inline-block; max-width: calc
   .stack td::before { content: attr(data-label); color: var(--soft); }
 }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; } .packet { display: none; } .card:hover .up, .card:hover .needle { transform: none; } }
+
+/* Site map */
+.map-cols { columns: 3 260px; column-gap: 32px; margin-top: 16px; }
+.map-group { break-inside: avoid; padding-bottom: 24px; }
+.map-group h3 { margin: 0 0 6px; font-size: 1rem; }
+.map-group ul { list-style: none; margin: 0; padding: 0; }
+.map-group li a { display: block; padding: 5px 0; line-height: 1.4; }
+@media (max-width: 700px) { .map-group li a { padding: 10px 0; } }

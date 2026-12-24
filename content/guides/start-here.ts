@@ -23,13 +23,13 @@ const guide: Guide = {
       { table: { head: ["Type", "Who it's for", "Skip it if"], rows: [
         ["[Static or free](/guides/free-hosting)", "Portfolio, landing page, docs", "You need WordPress or a login area"],
         ["Shared", "Blog, small business, first WordPress", "Your app must run all the time"],
-        ["Managed WordPress", "WordPress that earns money", "You have a hobby blog"],
+        ["[Managed WordPress](/guides/wordpress-hosting)", "WordPress that earns money", "You have a hobby blog"],
         ["App platform", "Node, Python, Next.js from GitHub", "Your site is plain WordPress"],
         ["VPS", "People who can handle a Linux server", "Word \"SSH\" is new to you"],
         ["Cloud", "Apps which grow and shrink", "You want a fixed bill"],
-        ["Dedicated", "Very big or very sensitive work", "Nearly everybody else"],
+        ["[Dedicated](/guides/dedicated-hosting)", "Very big or very sensitive work", "Nearly everybody else"],
       ] } },
-      "Most readers belong in the first two rows. Honestly. Companies will push you upward because upward costs more.",
+      "Most readers belong in the first two rows. Honestly. Names and prices for each case are in [best web hosting](/guides/best-web-hosting). Companies will push you upward because upward costs more.",
       "Confused between second and fifth? [Shared vs VPS](/guides/shared-vs-vps) is just about that.",
     ] },
     { h: "What it costs in India, real example", body: [

@@ -11,4 +11,5 @@ export const topics: { id: Topic; name: string; line: string; types?: string[] }
   { id: "wordpress", name: "WordPress, speed and moving", line: "Repair, speed up, back up and move a site." },
   { id: "vps", name: "Running your own server", line: "Choose, secure and look after a VPS." },
   { id: "deploy", name: "Putting an app online", line: "Next.js, Node, Django and Laravel, from free plans to your own server." },
+  { id: "games", name: "Game servers", line: "Rent or run a server for your game: price, RAM, location and setup." },
 ];

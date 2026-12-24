@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import index from "@/lib/index";
+import ProviderLogo from "./ProviderLogo";
 import { Glyph } from "./State";
 import { providers, types, regions, type Provider } from "@/lib/data";
 
@@ -58,9 +59,12 @@ export default function ProviderList({ list, empty }: { list: Provider[]; empty?
             {ordered.map((p) => (
               <li className="provider" key={p.id}>
                 <div className="p-name">
-                  <h3>{index.hosts.includes(p.id) ? <Link href={`/hosts/${p.id}`} prefetch={false}>{p.name}</Link> : p.name}</h3>
-                  {p.affiliate && <span className="badge">Featured, affiliate link</span>}
-                  <p>{p.line}</p>
+                  <ProviderLogo id={p.id} name={p.name} />
+                  <div>
+                    <h3>{index.hosts.includes(p.id) ? <Link href={`/hosts/${p.id}`} prefetch={false}>{p.name}</Link> : p.name}</h3>
+                    {p.affiliate && <span className="badge">Featured, affiliate link</span>}
+                    <p>{p.line}</p>
+                  </div>
                 </div>
                 <p className="p-types"><span className="sr-only">Sells: </span>{p.types.map((id) => typeById[id].short).join(", ")}</p>
                 {places.map(([r, name]) => (
@@ -92,7 +96,7 @@ export default function ProviderList({ list, empty }: { list: Provider[]; empty?
         <div className="d-head"><h2>Side by side</h2><form method="dialog"><button className="btn light">Close</button></form></div>
         <div className="table-wrap" tabIndex={0} role="region" aria-label="Comparison table">
           <table className="cmp-table">
-            <thead><tr><td />{picks.map((p) => <th scope="col" key={p.id}>{p.name}</th>)}</tr></thead>
+            <thead><tr><td />{picks.map((p) => <th scope="col" key={p.id}><ProviderLogo id={p.id} name={p.name} />{p.name}</th>)}</tr></thead>
             <tbody>
               {row("See plans", (p) => <a href={p.url} target="_blank" rel={relFor(p)}>{p.name}{p.affiliate && " (affiliate link)"}</a>)}
               {picks.some((p) => index.hosts.includes(p.id)) && row("Prices and limits", (p) => index.hosts.includes(p.id) ? <Link href={`/hosts/${p.id}`} prefetch={false}>Read the profile</Link> : "Not checked yet")}

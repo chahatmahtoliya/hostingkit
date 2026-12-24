@@ -759,7 +759,7 @@
   ],
   "media": {
     "homeScreenshot": "media/providers/vultr/home.jpg",
-    "logo": "media/providers/vultr/logo.webp",
+    "logo": "media/providers/vultr/logo.svg",
     "ogImage": null,
     "pricingScreenshot": "media/providers/vultr/pricing.jpg"
   },

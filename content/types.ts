@@ -2,7 +2,7 @@
 // Rules for writing them are in content/README.md. Check with: npm run content
 // Text fields marked "inline" accept **bold**, `code` and [link text](/path or https://...).
 
-export type Topic = "start" | "buying" | "compare" | "domains" | "email" | "errors" | "vps" | "deploy" | "wordpress";
+export type Topic = "start" | "buying" | "compare" | "domains" | "email" | "errors" | "vps" | "deploy" | "wordpress" | "games";
 
 export type Block =
   | string // a paragraph (inline)

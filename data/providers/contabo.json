@@ -395,7 +395,7 @@
   ],
   "media": {
     "homeScreenshot": "media/providers/contabo/home.jpg",
-    "logo": "media/providers/contabo/logo.svg",
+    "logo": "media/providers/contabo/logo.png",
     "ogImage": "media/providers/contabo/og.webp",
     "pricingScreenshot": "media/providers/contabo/pricing.jpg"
   },

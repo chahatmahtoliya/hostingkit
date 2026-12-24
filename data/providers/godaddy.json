@@ -45,7 +45,7 @@
   "specs": [],
   "media": {
     "homeScreenshot": "media/providers/godaddy/home.jpg",
-    "logo": null,
+    "logo": "media/providers/godaddy/logo.svg",
     "ogImage": null,
     "pricingScreenshot": "media/providers/godaddy/pricing.jpg"
   },

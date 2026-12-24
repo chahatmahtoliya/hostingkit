@@ -189,7 +189,7 @@
   ],
   "media": {
     "homeScreenshot": "media/providers/dreamhost/home.jpg",
-    "logo": "media/providers/dreamhost/logo.png",
+    "logo": "media/providers/dreamhost/logo.svg",
     "ogImage": "media/providers/dreamhost/og.jpg",
     "pricingScreenshot": "media/providers/dreamhost/pricing.jpg"
   },

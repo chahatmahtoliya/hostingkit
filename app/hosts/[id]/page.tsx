@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ProviderLogo from "@/components/ProviderLogo";
 import Rows from "@/components/Rows";
 import { Contents, DataTable, Faq, Inline, JsonLd, Sections, Sources } from "@/components/Prose";
 import { articleLd, crumbLd, guideById, guides, hostById, hosts, longDate, pageTitle } from "@/lib/guides";
@@ -33,6 +34,7 @@ export default async function Page({ params }: Props) {
     <div className="wrap page reading">
       <article className="article">
         <nav className="crumbs" aria-label="Breadcrumb"><Link href="/providers">Hosting</Link> / {p.name}</nav>
+        <ProviderLogo id={p.id} name={p.name} />
         <h1>{p.name}: prices, limits and what to check first</h1>
         <p className="checked">Facts checked {longDate(h.checked)}</p>
         <p className="short-answer"><Inline text={h.verdict} /></p>

@@ -20,7 +20,7 @@ const guide: Guide = {
         ["Paid with crypto", "Never", "Check with them"],
         ["Suspended for abuse", "Never", "Check with them"],
       ], caption: "Read from both refund policies in December 2026. Some country domains have their own rules." } },
-      "One useful thing hidden here: Hostinger counts a renewal as a new transaction. So if auto-renew took your money last week and you didn't want it, you still have time.",
+      "Bought from A2 Hosting? Its new owner has different rules for India, see the [A2 Hosting review](/guides/a2-hosting-review). One useful thing hidden here: Hostinger counts a renewal as a new transaction. So if auto-renew took your money last week and you didn't want it, you still have time.",
     ] },
     { h: "Why you may get less than you paid", body: [
       { list: [
@@ -47,7 +47,7 @@ const guide: Guide = {
       "A card dispute with your bank is the last door. Use it only for true wrong charges. Hosts often lock the account when a dispute comes, and your domain can be sitting in there.",
     ] },
     { h: "Before you buy the next one", body: [
-      "Still choosing? [Hostinger vs Bluehost](/guides/hostinger-vs-bluehost) has both priced over five years. Test hard in the first two weeks, not in fourth. Move a copy of your real site, open it from phone, write one question to support at night and see who answers. That tells more than any review. And read what the [renewal price](/guides/hosting-renewal-prices) is, because refund regret is usually about that.",
+      "Still choosing? [Hostinger vs Bluehost](/guides/hostinger-vs-bluehost) has both priced over five years. Test hard in the first two weeks, not in fourth. Move a copy of your real site, open it from phone, write one question to support at night and see who answers. That tells more than most [hosting reviews](/guides/hosting-reviews). And read what the [renewal price](/guides/hosting-renewal-prices) is, because refund regret is usually about that.",
     ] },
   ],
   faq: [

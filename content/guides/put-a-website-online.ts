@@ -29,7 +29,7 @@ const guide: Guide = {
     ] },
     { h: "Path B: WordPress on shared hosting", body: [
       { steps: [
-        "Buy the smallest plan that fits. Check [renewal price](/guides/hosting-renewal-prices) before paying.",
+        "Buy the smallest plan that fits, most sites don't need special [WordPress hosting](/guides/wordpress-hosting). Check [renewal price](/guides/hosting-renewal-prices) before paying.",
         "In the panel open the WordPress installer. Choose your domain, make a long password, and don't use `admin` as username.",
         "[Connect the domain](/guides/connect-domain-to-hosting) if it was bought elsewhere.",
         "Switch on SSL. In WordPress Settings, General both addresses should begin with https.",

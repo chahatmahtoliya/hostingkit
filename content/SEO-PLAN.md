@@ -53,6 +53,28 @@ No paid keyword tool was used. Volumes are monthly searches published by other s
 | free-backend-hosting | Spoke | free backend hosting | AC | without credit card, for students (AC) |
 | vercel-vs-netlify-vs-cloudflare | Spoke | vercel vs netlify | AC | pricing, free tier (AC) |
 
+## Second batch, from the keyword list supplied on 24 December 2026
+
+The list was described as difficulty (KD) under 10. That was not checked with a tool. The last column is from looking at who ranks in US results.
+
+| Page | Main keyword | Also covers | How the results look |
+|---|---|---|---|
+| wordpress-hosting | wordpress hosting | managed wordpress hosting | Very hard, big brands |
+| best-web-hosting | best web hosting | web hosting company | Very hard, big publishers |
+| dedicated-hosting | dedicated hosting | | Hard to medium |
+| woocommerce-hosting (improved) | woocommerce hosting | | Hard to medium |
+| shared-vs-vps (improved) | vps vs shared hosting | | Medium, generic host blogs |
+| a2-hosting-review | a2 hosting review | a2 hosting | Hard |
+| a2-hosting-coupon | a2 hosting coupon | a2 hosting promo code | Medium |
+| hosting-reviews | hosting reviews | uploadblogreview, programgeeks | Easy, low value |
+| game-server-hosting | Main page of the game cluster | | Host blogs |
+| abiotic-factor-server-hosting | hosting for abiotic factor | | Best chance |
+| godlike-hosting | godlike server hosting | | Medium |
+| pine-hosting | pine hosting | | Brand search |
+| zap-hosting | zap hosting | | Hard, brand holds it |
+
+Re-check in January 2027: Godlike, Survival Servers and Nodecraft sale prices, and hosting.com's Starter price in its own cart.
+
 ## What to expect
 
 Short words like "web hosting" are held by very big companies. A new site will not rank for them soon. Longer ones (exact error text, "in india", "x vs y") are the realistic first wins, and they feed links and trust to the pillars.

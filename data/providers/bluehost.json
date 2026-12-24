@@ -144,7 +144,7 @@
   "specs": [],
   "media": {
     "homeScreenshot": "media/providers/bluehost/home.jpg",
-    "logo": "media/providers/bluehost/logo.png",
+    "logo": "media/providers/bluehost/logo.svg",
     "ogImage": null,
     "pricingScreenshot": "media/providers/bluehost/pricing.jpg"
   },

@@ -50,7 +50,7 @@
   "specs": [],
   "media": {
     "homeScreenshot": "media/providers/equinix/home.jpg",
-    "logo": "media/providers/equinix/logo.jpg",
+    "logo": "media/providers/equinix/logo.svg",
     "ogImage": "media/providers/equinix/og.png",
     "pricingScreenshot": "media/providers/equinix/pricing.jpg"
   },

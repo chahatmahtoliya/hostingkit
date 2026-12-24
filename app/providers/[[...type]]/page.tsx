@@ -11,12 +11,12 @@ const READ: Record<string, string[]> = {
   "": ["hosting-types", "hosting-renewal-prices", "hosting-refund-policy", "unlimited-hosting-limits", "website-cost-india", "shared-vs-vps"],
   domain: ["domain-renewal-cost", "in-vs-com-domain", "connect-domain-to-hosting", "transfer-domain"],
   static: ["free-hosting", "vercel-vs-netlify-vs-cloudflare", "react-404-on-refresh", "deploy-nextjs"],
-  shared: ["hosting-renewal-prices", "unlimited-hosting-limits", "hostinger-vs-bluehost", "hostinger-vs-siteground", "hosting-refund-policy", "shared-vs-vps"],
-  wordpress: ["wordpress-hosting-need", "woocommerce-hosting", "kinsta-vs-wp-engine", "slow-website"],
+  shared: ["best-web-hosting", "hosting-renewal-prices", "unlimited-hosting-limits", "hostinger-vs-bluehost", "hostinger-vs-siteground", "hosting-refund-policy", "shared-vs-vps"],
+  wordpress: ["wordpress-hosting", "woocommerce-hosting", "kinsta-vs-wp-engine", "slow-website"],
   platform: ["free-backend-hosting", "deploy-nextjs", "deploy-python-django", "vercel-bill"],
   vps: ["choose-a-vps", "vps-in-india", "hetzner-vs-digitalocean", "contabo-vs-hetzner", "secure-linux-server", "vps-control-panel"],
   cloud: ["digitalocean-vs-vultr-vs-linode", "vps-in-india", "smtp-port-25-blocked", "hosting-for-traffic"],
-  dedicated: ["hosting-for-traffic", "shared-vs-vps", "secure-linux-server"],
+  dedicated: ["dedicated-hosting", "hosting-for-traffic", "shared-vs-vps", "secure-linux-server"],
   colocation: ["hosting-types", "uptime"],
 };
 
