@@ -1,0 +1,75 @@
+{
+  "id": "linode",
+  "name": "Akamai Cloud (Linode)",
+  "url": "https://www.linode.com",
+  "types": [
+    "vps",
+    "cloud",
+    "dedicated"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:36:56.322Z",
+  "status": "error",
+  "notes": [
+    "pricing page returned 403; fell back to home page",
+    "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+  ],
+  "pricingUrl": "https://www.linode.com/pricing/",
+  "finalUrl": "https://www.linode.com/",
+  "homeStatus": 200,
+  "pricingStatus": 403,
+  "httpStatus": 403,
+  "currency": "USD",
+  "meta": {
+    "title": "The World's Most Distributed Cloud Computing Platform | Akamai",
+    "description": "Build and deliver low-latency, edge native applications on Akamai Connected Cloud.",
+    "canonical": "https://www.linode.com/"
+  },
+  "headings": {
+    "h1": [
+      "The World's Most Distributed Cloud Computing Platform"
+    ],
+    "h2": [
+      "Build and deliver low-latency, edge native applications on Akamai Cloud",
+      "The State of Enterprise AI: Gaining Experience and Managing Risks",
+      "What's new",
+      "Learn how we cut our public cloud spend by 40% in one year",
+      "The cloud of the future, today",
+      "Get up to US$5,000 in cloud credits*",
+      "Explore our products",
+      "Cloud Computing Foundations Certification",
+      "Learn more",
+      "Ready to get started or have questions?",
+      "Your cookie choices for this website",
+      "Privacy Preference Center"
+    ]
+  },
+  "plans": [],
+  "priceBlocks": [
+    {
+      "price": "Get up to US$5,000 in cloud credits*",
+      "section": null,
+      "context": "Get up to US$5,000 in cloud credits* See how Akamai’s public cloud can help your business run better. Reduce costs, increase reliability, and drive results. Offer available to new and existing enterprise customers."
+    },
+    {
+      "price": "See if you qualify for up to US$5,000 in cloud credits",
+      "section": null,
+      "context": "See if you qualify for up to US$5,000 in cloud credits"
+    }
+  ],
+  "tables": [],
+  "offers": [],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/linode/home.jpg",
+    "logo": "media/providers/linode/logo.png",
+    "ogImage": "media/providers/linode/og.svg",
+    "pricingScreenshot": "media/providers/linode/pricing.jpg"
+  },
+  "bodySample": "Skip to main content Search Docs Blog Support Sales Log in English Explore Products Solutions Pricing Resources Partners Sign up FEATURED Hero Forge Secure, accessible GPU instances. Unleash millions of adventures. Read story Lower costs Lower latency Cloud portability Global scale Our platform Support experience FEATURED GPU acceleration Power AI and media workloads with on-demand NVIDIA™ GPUs at cost-effective pricing. View product details View all products COMPUTE Essential Compute GPU Accelerated Compute Kubernetes App Platform STORAGE Block Storage Object Storage Backups NETWORKING Cloud Firewall DNS Manager NodeBalancers Private Networking DATABASES Managed Databases SERVICES Linode Managed FEATURED Portability in the cloud Best practices for building SaaS-based applications. Get your copy SOLUTIONS AI inferencing Ecommerce Gaming Managed hosting Media SaaS FEATURED Cloud computing calculator Estimate your cloud costs. Price and configure cloud features to match your needs. Launch calculator PRICING Pricing list Cloud computing calculator FEATURED Developer hub Comprehensive guides, documentation, and endpoints. Everything you need to get started. Visit hub LIBRARY White pape"
+}

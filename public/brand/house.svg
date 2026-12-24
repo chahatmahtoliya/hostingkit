@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330">
+  <style>
+    .win { animation: on .5s ease-out backwards; } .w2 { animation-delay: .5s; } .w3 { animation-delay: .9s; } .w4 { animation-delay: 1.3s; } .w5 { animation-delay: 1.8s; }
+    .star { animation: star 5s ease-in-out infinite alternate; } .s2 { animation-delay: -2s; } .s3 { animation-delay: -3.5s; }
+    .puff { transform-box: fill-box; transform-origin: center; animation: puff 6s linear infinite; } .p2 { animation-delay: -2s; } .p3 { animation-delay: -4s; }
+    .tree { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 5s ease-in-out infinite alternate; } .t2 { animation-delay: -2.500s; }
+    @keyframes on { from { fill: #c9b3d1; } }
+    @keyframes star { from { opacity: .35; } }
+    @keyframes puff { from { transform: none; opacity: 0; } 20% { opacity: .55; } to { transform: translate(16px, -56px) scale(1.5); opacity: 0; } }
+    @keyframes sway { from { transform: rotate(-1.200deg); } to { transform: rotate(1.200deg); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .puff { display: none; } }
+  </style>
+  <circle cx="418" cy="78" r="34" fill="#eadfee"/>
+  <g fill="#eadfee"><circle class="star" cx="70" cy="70" r="2.500"/><circle class="star s2" cx="150" cy="34" r="2"/><circle class="star s3" cx="330" cy="30" r="2.500"/><circle class="star s2" cx="488" cy="140" r="2"/><circle class="star" cx="30" cy="150" r="2"/></g>
+  <path d="M0 330C60 262 130 246 210 262S360 226 430 244s74 50 90 86z" fill="#5c2350"/>
+  <g class="tree"><rect x="87" y="262" width="6" height="68" fill="#26152c"/><rect x="66" y="184" width="48" height="104" rx="24" fill="#8f3a76"/></g>
+  <g class="tree t2"><rect x="127.500" y="286" width="5" height="44" fill="#26152c"/><rect x="113" y="234" width="34" height="70" rx="17" fill="#a94f8e"/></g>
+  <g fill="#eadfee"><circle class="puff" cx="334" cy="92" r="7"/><circle class="puff p2" cx="334" cy="92" r="7"/><circle class="puff p3" cx="334" cy="92" r="7"/></g>
+  <rect x="322" y="100" width="24" height="56" fill="#c9b3d1"/>
+  <path d="M362 226h96v104h-96z" fill="#dccbe2"/><path d="M356 214h110v14H356z" fill="#26152c"/>
+  <path d="M176 178l88-74 88 74v152H176z" fill="#f8f4f9"/>
+  <path d="M160 190L264 102l104 88" fill="none" stroke="#26152c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="win w5" cx="264" cy="168" r="17" fill="#ffc83d"/><path d="M256 168.500l5.500 5.500 10.500-12" fill="none" stroke="#26152c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffc83d"><rect class="win" x="196" y="216" width="36" height="44" rx="3"/><rect class="win w2" x="296" y="216" width="36" height="44" rx="3"/><rect class="win w3" x="382" y="250" width="24" height="34" rx="3"/><rect class="win w4" x="416" y="250" width="24" height="34" rx="3"/></g>
+  <path d="M214 216v44M314 216v44" stroke="#f8f4f9" stroke-width="4"/>
+  <path d="M244 330v-74a20 20 0 0 1 40 0v74z" fill="#6a1b52"/><circle cx="275" cy="292" r="3" fill="#ffc83d"/>
+  <path d="M484 330v-40" stroke="#26152c" stroke-width="5"/><path d="M470 292v-14a10 10 0 0 1 10-10h18a10 10 0 0 1 10 10v14z" fill="#eadfee"/><path d="M500 270v-14h9" fill="none" stroke="#ffc83d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

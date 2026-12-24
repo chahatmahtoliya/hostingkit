@@ -1,0 +1,399 @@
+{
+  "id": "vercel",
+  "name": "Vercel",
+  "url": "https://vercel.com",
+  "types": [
+    "static",
+    "platform",
+    "domain"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:41:48.017Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://vercel.com/pricing",
+  "finalUrl": "https://vercel.com/pricing",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Vercel Pricing: Hobby, Pro, and Enterprise plans",
+    "description": "From early-stage startups to growing enterprises, Vercel has you covered. Find a plan to power your projects.",
+    "canonical": "https://vercel.com/pricing"
+  },
+  "headings": {
+    "h1": [
+      "Scale your app, control your costs"
+    ],
+    "h2": []
+  },
+  "plans": [
+    {
+      "name": "Hobby",
+      "price": "$0",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": "The perfect starting place for your web app.",
+      "features": [
+        "The perfect starting place for your web app.",
+        "Automatic CI/CD",
+        "Web Application Firewall",
+        "Global, automated CDN",
+        "Fluid compute",
+        "DDoS Mitigation",
+        "Traffic & performance insights"
+      ],
+      "cta": {
+        "text": "Start deploying",
+        "href": "https://vercel.com/new"
+      },
+      "rawText": "Hobby $0 /mo. The perfect starting place for your web app. Import your repo, deploy in seconds Automatic CI/CD Web Application Firewall Global, automated CDN Fluid compute DDoS Mitigation Traffic & performance insights Start deploying"
+    },
+    {
+      "name": "Pro",
+      "price": "$20",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": "Everything you need to build and scale your app.",
+      "features": [
+        "Popular",
+        "Everything you need to build and scale your app.",
+        "All Hobby features, plus:",
+        "Flat Rate CDN with traffic spike protection",
+        "Advanced spend management",
+        "Team collaboration & free viewer seats",
+        "Cold start prevention",
+        "Free custom domain"
+      ],
+      "cta": {
+        "text": "Start a free trial",
+        "href": "https://vercel.com/signup?plan=pro&next=/dashboard"
+      },
+      "rawText": "Pro Popular $20 /mo. Everything you need to build and scale your app. All Hobby features, plus: $20 of included usage credit Flat Rate CDN with traffic spike protection Advanced spend management Team collaboration & free viewer seats Cold start prevention Free custom domain Start a free trial"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$0",
+      "section": "Scale your app, control your costs",
+      "context": "Hobby $0 /mo. The perfect starting place for your web app. Import your repo, deploy in seconds Automatic CI/CD Web Application Firewall Global, automated CDN Fluid compute DDoS Mitigation Traffic & performance insights Start deploying"
+    },
+    {
+      "price": "$20",
+      "section": "Scale your app, control your costs",
+      "context": "Pro Popular $20 /mo. Everything you need to build and scale your app. All Hobby features, plus: $20 of included usage credit Flat Rate CDN with traffic spike protection Advanced spend management Team collaboration & free viewer seats Cold start prevention Free"
+    },
+    {
+      "price": "$20 of included usage credit",
+      "section": "Scale your app, control your costs",
+      "context": "All Hobby features, plus: $20 of included usage credit Flat Rate CDN with traffic spike protection Advanced spend management Team collaboration & free viewer seats Cold start prevention Free custom domain"
+    },
+    {
+      "price": "Starting at $0.50 per 1M allowed requests",
+      "section": "Vercel Firewall",
+      "context": "Starting at $0.50 per 1M allowed requests"
+    },
+    {
+      "price": "$1 per 1,000 Deep Analysis checks",
+      "section": "Vercel Firewall",
+      "context": "Bot Management Automated DDoS Mitigation AI Bots (managed ruleset) Bot Protection (managed ruleset) BotID Basic checks included $1 per 1,000 Deep Analysis checks Custom Attack Challenge Mode"
+    },
+    {
+      "price": "$200 / project / month",
+      "section": "Vercel Firewall",
+      "context": "Priority Projects Add-On $200 / project / month Custom Unverified Bot Visibility & Rules — Firewall & Bot Anomaly Alerts — Traffic Sources (managed ruleset & conditions) — Higher Firewall Limits — 100 rules / 100 IPs / 30 bypasses 500 rules / 500 IPs / 200 byp"
+    },
+    {
+      "price": "$2 per 1,000 views",
+      "section": "Vercel Firewall",
+      "context": "Priority Projects Add-On $200 / project / month Custom Unverified Bot Visibility & Rules — Firewall & Bot Anomaly Alerts — Traffic Sources (managed ruleset & conditions) — Higher Firewall Limits — 100 rules / 100 IPs / 30 bypasses 500 rules / 500 IPs / 200 byp"
+    },
+    {
+      "price": "Starting at $0.40 per 1M",
+      "section": "Content, Caching & Optimization",
+      "context": "Incremental Static Regeneration (ISR) ISR Reads 1M / month included Starting at $0.40 per 1M Custom ISR Writes 200k / month included Starting at $4 per 1M Custom"
+    },
+    {
+      "price": "Starting at $4 per 1M",
+      "section": "Content, Caching & Optimization",
+      "context": "Incremental Static Regeneration (ISR) ISR Reads 1M / month included Starting at $0.40 per 1M Custom ISR Writes 200k / month included Starting at $4 per 1M Custom"
+    },
+    {
+      "price": "$50 / month per 25K redirects",
+      "section": "Content, Caching & Optimization",
+      "context": "1K included per project $50 / month per 25K redirects"
+    },
+    {
+      "price": "Starting at $0.023 per GB",
+      "section": "Content, Caching & Optimization",
+      "context": "Blob Blob Storage Size 1 GB / month included Starting at $0.023 per GB Custom Blob Simple Operations 10K / month included Starting at $0.35 per 1M Custom Blob Advanced Operations 2K / month included Starting at $4.50 per 1M Custom Blob Data Transfer 10 GB / mo"
+    },
+    {
+      "price": "Starting at $0.35 per 1M",
+      "section": "Content, Caching & Optimization",
+      "context": "Blob Blob Storage Size 1 GB / month included Starting at $0.023 per GB Custom Blob Simple Operations 10K / month included Starting at $0.35 per 1M Custom Blob Advanced Operations 2K / month included Starting at $4.50 per 1M Custom Blob Data Transfer 10 GB / mo"
+    },
+    {
+      "price": "Starting at $4.50 per 1M",
+      "section": "Content, Caching & Optimization",
+      "context": "Blob Blob Storage Size 1 GB / month included Starting at $0.023 per GB Custom Blob Simple Operations 10K / month included Starting at $0.35 per 1M Custom Blob Advanced Operations 2K / month included Starting at $4.50 per 1M Custom Blob Data Transfer 10 GB / mo"
+    },
+    {
+      "price": "Starting at $0.05 per 1K",
+      "section": "Content, Caching & Optimization",
+      "context": "Image Optimization Image Optimization Transformation 5K / month included Starting at $0.05 per 1K Custom Image Optimization Cache Reads 300K / month included Starting at $0.40 per 1M Custom Image Optimization Cache Writes 100K / month included Starting at $4 p"
+    },
+    {
+      "price": "Starting at $0.40 per 1M",
+      "section": "Content, Caching & Optimization",
+      "context": "Image Optimization Image Optimization Transformation 5K / month included Starting at $0.05 per 1K Custom Image Optimization Cache Reads 300K / month included Starting at $0.40 per 1M Custom Image Optimization Cache Writes 100K / month included Starting at $4 p"
+    },
+    {
+      "price": "Starting at $4 per 1M",
+      "section": "Content, Caching & Optimization",
+      "context": "Image Optimization Image Optimization Transformation 5K / month included Starting at $0.05 per 1K Custom Image Optimization Cache Reads 300K / month included Starting at $0.40 per 1M Custom Image Optimization Cache Writes 100K / month included Starting at $4 p"
+    },
+    {
+      "price": "$3 per 1M reads",
+      "section": "Content, Caching & Optimization",
+      "context": "Global Config Global Config Reads 100K / month included $3 per 1M reads Custom Global Config Writes 100 writes / month included $1 per 100 writes Custom"
+    },
+    {
+      "price": "$1 per 100 writes",
+      "section": "Content, Caching & Optimization",
+      "context": "Global Config Global Config Reads 100K / month included $3 per 1M reads Custom Global Config Writes 100 writes / month included $1 per 100 writes Custom"
+    },
+    {
+      "price": "then $250 per additional project",
+      "section": "No idle, no waste",
+      "context": "2 included projects then $250 per additional project"
+    },
+    {
+      "price": "$2 per 1M routed requests",
+      "section": "No idle, no waste",
+      "context": "Microfrontends Support Microfrontends 2 included projects 2 included projects then $250 per additional project Custom Microfrontends Routing 50K routed requests / month included $2 per 1M routed requests Custom"
+    },
+    {
+      "price": "Starting at $0.128 per hour",
+      "section": "Vercel Compute",
+      "context": "Vercel Functions Fluid Active CPU 4 hours / month included Starting at $0.128 per hour Custom Fluid Provisioned Memory 360 GB-hrs / month included Starting at $0.0106 per GB-hr Custom Function Invocations 1M / month included $0.60 per 1M Custom"
+    },
+    {
+      "price": "Starting at $0.0106 per GB-hr",
+      "section": "Vercel Compute",
+      "context": "Vercel Functions Fluid Active CPU 4 hours / month included Starting at $0.128 per hour Custom Fluid Provisioned Memory 360 GB-hrs / month included Starting at $0.0106 per GB-hr Custom Function Invocations 1M / month included $0.60 per 1M Custom"
+    },
+    {
+      "price": "$0.60 per 1M",
+      "section": "Vercel Compute",
+      "context": "Vercel Functions Fluid Active CPU 4 hours / month included Starting at $0.128 per hour Custom Fluid Provisioned Memory 360 GB-hrs / month included Starting at $0.0106 per GB-hr Custom Function Invocations 1M / month included $0.60 per 1M Custom"
+    },
+    {
+      "price": "Starting at $0.50 per 1M",
+      "section": "Vercel Compute",
+      "context": "Service Requests Beta 1M requests / month included Starting at $0.50 per 1M Custom"
+    },
+    {
+      "price": "Starting at $0.128 per hour",
+      "section": "Vercel Compute",
+      "context": "Vercel Sandbox Sandbox Active CPU 5 hours / month included Starting at $0.128 per hour Custom Sandbox Provisioned Memory 420 GB-hrs / month included Starting at $0.0212 per GB-hr Custom Sandbox Creations 5K / month included $0.60 per 1,000,000 creations Custom"
+    },
+    {
+      "price": "Starting at $0.0212 per GB-hr",
+      "section": "Vercel Compute",
+      "context": "Vercel Sandbox Sandbox Active CPU 5 hours / month included Starting at $0.128 per hour Custom Sandbox Provisioned Memory 420 GB-hrs / month included Starting at $0.0212 per GB-hr Custom Sandbox Creations 5K / month included $0.60 per 1,000,000 creations Custom"
+    },
+    {
+      "price": "$0.60 per 1,000,000 creations",
+      "section": "Vercel Compute",
+      "context": "Vercel Sandbox Sandbox Active CPU 5 hours / month included Starting at $0.128 per hour Custom Sandbox Provisioned Memory 420 GB-hrs / month included Starting at $0.0212 per GB-hr Custom Sandbox Creations 5K / month included $0.60 per 1,000,000 creations Custom"
+    },
+    {
+      "price": "$0.08 per GB-month",
+      "section": "Vercel Compute",
+      "context": "Vercel Sandbox Sandbox Active CPU 5 hours / month included Starting at $0.128 per hour Custom Sandbox Provisioned Memory 420 GB-hrs / month included Starting at $0.0212 per GB-hr Custom Sandbox Creations 5K / month included $0.60 per 1,000,000 creations Custom"
+    },
+    {
+      "price": "Starting at $0.05 per GB-month",
+      "section": "Vercel Compute",
+      "context": "Vercel Drives Drive Storage 15 GB (lifetime) included Starting at $0.05 per GB-month Custom Drive Reads 30 GB / month included Starting at $0.0015 per GB Custom Drive Writes 30 GB / month included Starting at $0.004 per GB Custom"
+    },
+    {
+      "price": "Starting at $0.0015 per GB",
+      "section": "Vercel Compute",
+      "context": "Vercel Drives Drive Storage 15 GB (lifetime) included Starting at $0.05 per GB-month Custom Drive Reads 30 GB / month included Starting at $0.0015 per GB Custom Drive Writes 30 GB / month included Starting at $0.004 per GB Custom"
+    },
+    {
+      "price": "Starting at $0.004 per GB",
+      "section": "Vercel Compute",
+      "context": "Vercel Drives Drive Storage 15 GB (lifetime) included Starting at $0.05 per GB-month Custom Drive Reads 30 GB / month included Starting at $0.0015 per GB Custom Drive Writes 30 GB / month included Starting at $0.004 per GB Custom"
+    },
+    {
+      "price": "Starting at $0.128 per hour",
+      "section": "Vercel Compute",
+      "context": "Vercel Daemons Beta Daemons Active CPU 5 hours / month included Starting at $0.128 per hour Custom Daemons Provisioned Memory 420 GB-hrs / month included Starting at $0.0212 per GB-hr Custom"
+    },
+    {
+      "price": "Starting at $0.0212 per GB-hr",
+      "section": "Vercel Compute",
+      "context": "Vercel Daemons Beta Daemons Active CPU 5 hours / month included Starting at $0.128 per hour Custom Daemons Provisioned Memory 420 GB-hrs / month included Starting at $0.0212 per GB-hr Custom"
+    },
+    {
+      "price": "$0.10 per GB-month",
+      "section": "Vercel Compute",
+      "context": "Vercel Container Registry Image Storage 10 GB / month included $0.10 per GB-month Custom"
+    },
+    {
+      "price": "Starting at $0.06 per GB",
+      "section": "No idle, no waste",
+      "context": "Fast Origin Transfer 10 GB / month included Starting at $0.06 per GB Custom"
+    },
+    {
+      "price": "$20 per 1,000,000 events",
+      "section": "No idle, no waste",
+      "context": "Vercel Workflows Workflow Events 50K events / month included $20 per 1,000,000 events Custom Workflow Storage Writes 1 GB $0.50 per GB Custom Workflow Storage Retention — $0.50 per GB-month Custom"
+    },
+    {
+      "price": "$0.50 per GB",
+      "section": "No idle, no waste",
+      "context": "Vercel Workflows Workflow Events 50K events / month included $20 per 1,000,000 events Custom Workflow Storage Writes 1 GB $0.50 per GB Custom Workflow Storage Retention — $0.50 per GB-month Custom"
+    },
+    {
+      "price": "$0.50 per GB-month",
+      "section": "No idle, no waste",
+      "context": "Vercel Workflows Workflow Events 50K events / month included $20 per 1,000,000 events Custom Workflow Storage Writes 1 GB $0.50 per GB Custom Workflow Storage Retention — $0.50 per GB-month Custom"
+    },
+    {
+      "price": "Starting at $0.60 per 1M",
+      "section": "No idle, no waste",
+      "context": "Vercel Queues Beta API Operations 1M / month included Starting at $0.60 per 1M Custom"
+    },
+    {
+      "price": "$0.25 / million tokens",
+      "section": "AI",
+      "context": "$0.25 / million tokens + pass-through token cost"
+    },
+    {
+      "price": "$3.00 per 1,000 requests",
+      "section": "AI",
+      "context": "Vercel Connect Token Requests 500 requests / month included $3.00 per 1,000 requests Custom Triggers 1,000 triggers / month included $0.95 per 1,000 triggers Custom"
+    },
+    {
+      "price": "$0.95 per 1,000 triggers",
+      "section": "AI",
+      "context": "Vercel Connect Token Requests 500 requests / month included $3.00 per 1,000 requests Custom Triggers 1,000 triggers / month included $0.95 per 1,000 triggers Custom"
+    },
+    {
+      "price": "$0.007 per minute",
+      "section": "Build & Deploy",
+      "context": "Build minutes Basic machines Included $0.007 per minute Custom Standard machines — $0.014 per minute Custom Enhanced machines — $0.028 per minute Custom Turbo machines — $0.105 per minute Custom Elastic machines — $0.0035 per CPU minute Custom"
+    },
+    {
+      "price": "$0.014 per minute",
+      "section": "Build & Deploy",
+      "context": "Build minutes Basic machines Included $0.007 per minute Custom Standard machines — $0.014 per minute Custom Enhanced machines — $0.028 per minute Custom Turbo machines — $0.105 per minute Custom Elastic machines — $0.0035 per CPU minute Custom"
+    },
+    {
+      "price": "$0.028 per minute",
+      "section": "Build & Deploy",
+      "context": "Build minutes Basic machines Included $0.007 per minute Custom Standard machines — $0.014 per minute Custom Enhanced machines — $0.028 per minute Custom Turbo machines — $0.105 per minute Custom Elastic machines — $0.0035 per CPU minute Custom"
+    },
+    {
+      "price": "$0.105 per minute",
+      "section": "Build & Deploy",
+      "context": "Build minutes Basic machines Included $0.007 per minute Custom Standard machines — $0.014 per minute Custom Enhanced machines — $0.028 per minute Custom Turbo machines — $0.105 per minute Custom Elastic machines — $0.0035 per CPU minute Custom"
+    },
+    {
+      "price": "$0.0035 per CPU minute",
+      "section": "Build & Deploy",
+      "context": "Build minutes Basic machines Included $0.007 per minute Custom Standard machines — $0.014 per minute Custom Enhanced machines — $0.028 per minute Custom Turbo machines — $0.105 per minute Custom Elastic machines — $0.0035 per CPU minute Custom"
+    },
+    {
+      "price": "$0.0035 per CPU minute",
+      "section": "Build & Deploy",
+      "context": "Vercel CI Beta 200 CPU minutes / month included $0.0035 per CPU minute Custom"
+    },
+    {
+      "price": "$0.10 per GB-month",
+      "section": "Build & Deploy",
+      "context": "Deployments Unlimited Deployments Environment Variables Instant Rollback Deployment Storage 10 GB included $0.10 per GB-month Custom Multi-tenant support Skew Protection — Rolling Releases — 1 project included Custom Preview Deployment Suffix — $100 / month"
+    },
+    {
+      "price": "$100 / month",
+      "section": "Build & Deploy",
+      "context": "Deployments Unlimited Deployments Environment Variables Instant Rollback Deployment Storage 10 GB included $0.10 per GB-month Custom Multi-tenant support Skew Protection — Rolling Releases — 1 project included Custom Preview Deployment Suffix — $100 / month"
+    },
+    {
+      "price": "$20 / month",
+      "section": "Build & Deploy",
+      "context": "Team Seats Developer seat 1 $20 / month Custom Viewer seat — Unlimited Custom Billing seat — 1 Custom"
+    },
+    {
+      "price": "then $250 for unlimited overrides",
+      "section": "Build & Deploy",
+      "context": "150 overrides / month included then $250 for unlimited overrides"
+    },
+    {
+      "price": "$0.03 per 1K requests",
+      "section": "No idle, no waste",
+      "context": "Flag Requests 10K requests / month included $0.03 per 1K requests Custom"
+    },
+    {
+      "price": "$1.20 per 1M events",
+      "section": "Observability",
+      "context": "Observability Events Add-On $1.20 per 1M events Custom Extended retention — 30 days 30 days Advanced metrics — Query engine — Alerts — Custom Monitors — $0.0035 per GB scanned Custom"
+    },
+    {
+      "price": "$0.0035 per GB scanned",
+      "section": "Observability",
+      "context": "Observability Events Add-On $1.20 per 1M events Custom Extended retention — 30 days 30 days Advanced metrics — Query engine — Alerts — Custom Monitors — $0.0035 per GB scanned Custom"
+    },
+    {
+      "price": "$10 / project / month",
+      "section": "Observability",
+      "context": "$10 / project / month $0.65 per 10K events"
+    },
+    {
+      "price": "$0.65 per 10K events",
+      "section": "Observability",
+      "context": "$10 / project / month $0.65 per 10K events"
+    },
+    {
+      "price": "$3 per 100K events",
+      "section": "Observability",
+      "context": "Web Analytics Events 50K events / month included $3 per 100K events Custom"
+    },
+    {
+      "price": "$10 / month",
+      "section": "No idle, no waste",
+      "context": "Web Analytics Plus Add-On $10 / month Reporting windows Additional 12 months (24 total) 24 months UTM Parameters"
+    },
+    {
+      "price": "$0.50 per 1M span units",
+      "section": "No idle, no waste",
+      "context": "Tracing Spans 1M span units / month included $0.50 per 1M span units Custom"
+    }
+  ],
+  "tables": [],
+  "offers": [],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/vercel/home.jpg",
+    "logo": "media/providers/vercel/logo.png",
+    "ogImage": "media/providers/vercel/og.png",
+    "pricingScreenshot": "media/providers/vercel/pricing.jpg"
+  },
+  "bodySample": "Skip to content Products Resources Enterprise Pricing Get a Demo Log In Sign Up Scale your app, control your costs Hobby $0 /mo. The perfect starting place for your web app. Import your repo, deploy in seconds Automatic CI/CD Web Application Firewall Global, automated CDN Fluid compute DDoS Mitigation Traffic & performance insights Start deploying Pro Popular $20 /mo. Everything you need to build and scale your app. All Hobby features, plus: $20 of included usage credit Flat Rate CDN with traffic spike protection Advanced spend management Team collaboration & free viewer seats Cold start prevention Free custom domain Start a free trial Enterprise Custom Critical security, performance, observability, platform SLAs, and support. All Pro features, plus: Guest & Team access controls SCIM & Directory Sync Managed WAF Rulesets Multi-region compute & failover 99.99% SLA Advanced Support Get a demo All prices shown are in USD and exclude value-added tax (VAT), goods and services tax (GST), and other applicable taxes. Taxes are calculated based on your billing address and added to your invoice where required by law. Learn more about taxes. Learn about Fluid Compute No idle, no waste Only pa"
+}

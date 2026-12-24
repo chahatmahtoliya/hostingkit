@@ -1,9 +1,12 @@
+import PageHead from "@/components/PageHead";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Rows from "@/components/Rows";
 import ToolRunner from "@/components/ToolRunner";
 import { why } from "@/lib/why";
 import { tools, toolById, cats } from "@/lib/catalog";
+import { guideById, guides } from "@/lib/guides";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -23,29 +26,28 @@ const GUIDE_LINKS: Record<string, [string, string][]> = {
 export default async function Page({ params }: Props) {
   const t = toolById((await params).id);
   if (!t) notFound();
-  const more = tools.filter((x) => x.cat === t.cat && x.id !== t.id).slice(0, 8);
+  const more = tools.filter((x) => x.cat === t.cat && x.id !== t.id).slice(0, 6);
+  const help = guides.filter((g) => g.tools.includes(t.id) || g.sections.some((s) => s.body.some((b) => typeof b === "object" && "tool" in b && b.tool === t.id))).slice(0, 6);
   return (
-    <div className="wrap page reading">
+    <>
+      <PageHead art={t.cat} title={t.name} lede={t.what} before={<nav className="crumbs" aria-label="Breadcrumb"><Link href="/tools">All tools</Link> / <Link href={`/tools#${t.cat}`}>{cats[t.cat]}</Link></nav>} />
+      <div className="wrap page reading">
       <div className="tool-main">
-        <nav className="crumbs" aria-label="Breadcrumb"><Link href="/tools">All tools</Link> / <Link href={`/tools#${t.cat}`}>{cats[t.cat]}</Link></nav>
-        <h1>{t.name}</h1>
-        <p className="lede">{t.what}</p>
-        <div className="why"><h2>Why this matters</h2><p>{why[t.id]}</p></div>
         {t.run !== "guide" && <ToolRunner id={t.id} key={t.id} />}
         {GUIDE_LINKS[t.id] && <ul className="items">{GUIDE_LINKS[t.id].map(([label, href]) => <li key={href}><a href={href} target="_blank" rel="noopener noreferrer">{label}</a></li>)}</ul>}
-        <section className="explain">
-          <h2>In plain words</h2>
-          <h3>When would I use this?</h3>
-          <p>{t.when}</p>
-          <h3>{t.run === "guide" ? "What you should know" : "How do I read the result?"}</h3>
-          <p>{t.read}</p>
-          <p><Link href="/guides/start-here">New to websites and servers? Start here</Link></p>
-        </section>
+        <div className="explain">
+          <section><h2>{t.run === "guide" ? "What you should know" : "How to read the result"}</h2><p>{t.read}</p></section>
+          <section><h2>When to use it</h2><p>{t.when}</p></section>
+          <section><h2>Why it matters</h2><p>{why[t.id]}</p></section>
+        </div>
+        {guideById("start-here") && <p><Link href="/guides/start-here">New to websites and servers? Start here</Link></p>}
+        {help.length > 0 && <section className="group"><h2>Fix what you find</h2><Rows items={help.map((g) => ({ href: `/guides/${g.id}`, name: g.title, text: g.description }))} /></section>}
       </div>
-      <aside>
+      <aside className="rail">
         <h2>Related tools</h2>
-        <ul className="links">{more.map((x) => <li key={x.id}><Link href={`/tools/${x.id}`} prefetch={false}><b>{x.name}</b></Link></li>)}</ul>
+        <Rows items={more.map((x) => ({ href: `/tools/${x.id}`, name: x.name }))} />
       </aside>
-    </div>
+      </div>
+    </>
   );
 }

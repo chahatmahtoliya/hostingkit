@@ -63,7 +63,7 @@ export default function ToolRunner({ id }: { id: string }) {
 
   return (
     <div data-clarity-mask="true">
-      <form ref={formRef} className="tool" noValidate onSubmit={(e) => { e.preventDefault(); submit(e.currentTarget); }}
+      <form ref={formRef} className={tool.inputs.length === 1 && !hasTextarea ? "tool one" : "tool"} noValidate onSubmit={(e) => { e.preventDefault(); submit(e.currentTarget); }}
         onInput={(e) => { if ((e.target as HTMLInputElement).name === missing) setMissing(""); }}
         onKeyDown={(e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); e.currentTarget.requestSubmit(); } }}>
         <div className="inputs">
@@ -84,13 +84,13 @@ export default function ToolRunner({ id }: { id: string }) {
           })}
         </div>
         <div className="run-row">
-          <button className="btn run" type="submit" aria-busy={busy}>{busy ? "Working…" : buttonLabel(tool.id, tool.name)}</button>
+          <button className="btn go" type="submit" aria-busy={busy}>{busy ? "Working…" : buttonLabel(tool.id, tool.name)}</button>
           {hasTextarea && <small>or press <kbd>Ctrl</kbd> <kbd>Enter</kbd></small>}
         </div>
       </form>
       <div aria-live="polite">
         {busy && <p className="loading">Working. Some checks take up to a minute.</p>}
-        {error && <p className="verdict bad" role="alert">{error}</p>}
+        {error && <div className="verdict failed" role="alert"><p>{error}</p></div>}
         {data && <ResultView data={data} />}
       </div>
     </div>

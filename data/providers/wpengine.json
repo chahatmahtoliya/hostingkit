@@ -1,0 +1,308 @@
+{
+  "id": "wpengine",
+  "name": "WP Engine",
+  "url": "https://wpengine.com",
+  "types": [
+    "wordpress"
+  ],
+  "regions": [
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:36:18.375Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://wpengine.com/plans/",
+  "finalUrl": "https://wpengine.com/plans/",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "WP Engine Plans & Pricing",
+    "description": "WP Engine® hosting plans power everything from small blogs to enterprise publisher websites. Compare pricing or request a custom quote.",
+    "canonical": "https://wpengine.com/plans/"
+  },
+  "headings": {
+    "h1": [
+      "WP Engine Plans & Pricing"
+    ],
+    "h2": [
+      "Hosting Add-Ons",
+      "Ecosystem Tools",
+      "Built for",
+      "Main navigation",
+      "Hosting Add-Ons",
+      "Ecosystem Tools",
+      "Choose a solution for your WordPress site",
+      "Ecosystem tools",
+      "Managed Hosting Platform",
+      "Cart Summary",
+      "Cart Summary",
+      "Our Company",
+      "Products",
+      "Solutions",
+      "Community & Partners",
+      "Resources",
+      "Our Company",
+      "Products",
+      "Solutions",
+      "Community & Partners",
+      "Resources",
+      "Our Brands"
+    ]
+  },
+  "plans": [
+    {
+      "name": "Essential",
+      "price": "$28.00",
+      "listPrice": "$336.00",
+      "promoPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [
+        "$336.00"
+      ],
+      "badge": "Discounted price",
+      "tagline": "A reliable foundation for your site, with updates, backups, and security handled for you.",
+      "features": [
+        "Daily automated backups",
+        "24/7 chat support",
+        "WP, PHP, & MySQL managed for you",
+        "Free SSL and SSH"
+      ],
+      "cta": null,
+      "rawText": "Essential A reliable foundation for your site, with updates, backups, and security handled for you. Starting at $28.00 USD / per month Billed annually. Pay $336.00 today. Key features: Daily automated backups 24/7 chat support WP, PHP, & MySQL managed for you Free SSL and SSH Build your plan"
+    },
+    {
+      "name": "Business",
+      "price": "$400.00",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": "Discounted price",
+      "tagline": "Peace of mind and expert services to power your growing business.",
+      "features": [
+        "Isolated resources",
+        "24/7 chat & phone support",
+        "Managed site migrations",
+        "99.99% uptime SLA"
+      ],
+      "cta": null,
+      "rawText": "Business Peace of mind and expert services to power your growing business. Starting at $400.00 USD / per month Billed annually. Everything in Essential, plus: Isolated resources 24/7 chat & phone support Managed site migrations 99.99% uptime SLA Get in touch"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$28.00",
+      "section": "Essential",
+      "context": "Starting at $28.00 USD / per month Billed annually. Pay $336.00 today."
+    },
+    {
+      "price": "Billed annually. Pay $336.00 today.",
+      "section": "Essential",
+      "context": "Starting at $28.00 USD / per month Billed annually. Pay $336.00 today."
+    },
+    {
+      "price": "$400.00",
+      "section": "Business",
+      "context": "Starting at $400.00 USD / per month Billed annually."
+    },
+    {
+      "price": "$0.00",
+      "section": "Cart Summary",
+      "context": "Today's total $0.00 billed annually *See offer terms First year pricing and associated coupons are valid for new customers purchasing Essential plans only. Cannot be used with other offers and is not valid for upgrades, renewals or any other product purchase. "
+    },
+    {
+      "price": "-$0.00",
+      "section": "Selected add-ons",
+      "context": "Discount code applied: WPE20YEARONE -$0.00"
+    },
+    {
+      "price": "$0.00",
+      "section": "Selected add-ons",
+      "context": "Today's total $0.00 *Taxes and overages may apply"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Essential",
+        "Business",
+        "Enterprise"
+      ],
+      [
+        "Visits/mo.",
+        "25,000-400,000",
+        "400,000-800,000",
+        "800,000+"
+      ],
+      [
+        "Storage",
+        "10-50 GB",
+        "50 GB-2 TB",
+        "2 TB+"
+      ],
+      [
+        "Bandwidth",
+        "75 GB",
+        "550 GB",
+        "550 GB+"
+      ],
+      [
+        "Auto-renewing SSL and SSH access",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Security patching & plugin risk scans",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Layer 3+4 DDoS Protection",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Premium onboarding & priority support",
+        "Not included",
+        "Included",
+        "Included"
+      ],
+      [
+        "AI powered automatic plugin and theme updates",
+        "Optional add-on",
+        "1 license included",
+        "1 license included"
+      ],
+      [
+        "Site uptime monitoring & alerts",
+        "Optional add-on",
+        "1 license included",
+        "1 license included"
+      ],
+      [
+        "Advanced DDoS & managed WAF",
+        "Optional add-on",
+        "Optional add-on",
+        "Optional add-on"
+      ],
+      [
+        "Pre-launch technical health assessment",
+        "Not included",
+        "Optional add-on",
+        "Optional add-on"
+      ],
+      [
+        "Environment type",
+        "Shared",
+        "Isolated",
+        "Isolated"
+      ],
+      [
+        "Automated WordPress & PHP updates",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Automatic and on-demand backups",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "EverCache®",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Global CDN",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "99.99% SLA",
+        "Not included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Automatic front-end code optimizations",
+        "Optional add-on",
+        "1 license included",
+        "1 license included"
+      ],
+      [
+        "Application performance monitoring",
+        "Not included",
+        "Optional add-on",
+        "Optional add-on"
+      ],
+      [
+        "10 Premium themes",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Genesis Blocks",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "1-Click staging and dev. environments",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Transferable sites",
+        "Included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Git-Based CI/CD workflows",
+        "Not included",
+        "Included",
+        "Included"
+      ],
+      [
+        "Managed Vector Database",
+        "Not included",
+        "Optional after sign-up",
+        "Optional after sign-up"
+      ],
+      [
+        "Build your plan",
+        "Get in touch",
+        "Talk to sales"
+      ]
+    ]
+  ],
+  "offers": [
+    "Code applied! You’re getting off Managed Hosting Platform plans.",
+    "Discounted price",
+    "Save 20%",
+    "Discount code applied:",
+    "Add a discount code",
+    "Discount code"
+  ],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/wpengine/home.jpg",
+    "logo": "media/providers/wpengine/logo.svg",
+    "ogImage": "media/providers/wpengine/og.webp",
+    "pricingScreenshot": "media/providers/wpengine/pricing.jpg"
+  },
+  "bodySample": "Skip to content WP Engine® Products Solutions Resources Pricing Log In Get Started WP Engine Plans & Pricing Choose a solution for your WordPress site From one site to a custom setup, we’ll manage your WordPress® site so you don’t have to.1 Currency USD ($) US Dollar Essential A reliable foundation for your site, with updates, backups, and security handled for you. Starting at $28.00 USD / per month Billed annually. Pay $336.00 today. Key features: Daily automated backups 24/7 chat support WP, PHP, & MySQL managed for you Free SSL and SSH Build your plan Business Peace of mind and expert services to power your growing business. Starting at $400.00 USD / per month Billed annually. Everything in Essential, plus: Isolated resources 24/7 chat & phone support Managed site migrations 99.99% uptime SLA Get in touch Enterprise Work with our team of experts to shape a custom solution for your needs. Always-on options for peak traffic Dedicated account team Pre-launch technical review Priority 24/7 support Hands-on migration & onboarding Quarterly business reviews Managed WAF & DDoS Custom contract terms Talk to sales Compare all features Feature comparison for Managed Hosting Platform acros"
+}

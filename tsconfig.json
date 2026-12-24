@@ -38,7 +38,7 @@
   "exclude": [
     "node_modules",
     "_backup-rankplay",
-    "_backup-static",
+    "_backup-*",
     ".open-next"
   ]
 }

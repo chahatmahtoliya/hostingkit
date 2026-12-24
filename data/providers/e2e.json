@@ -1,0 +1,1814 @@
+{
+  "id": "e2e",
+  "name": "E2E Networks",
+  "url": "https://www.e2enetworks.com",
+  "types": [
+    "cloud",
+    "vps"
+  ],
+  "regions": [
+    "in"
+  ],
+  "scrapedAt": "2026-12-09T11:39:13.394Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://www.e2enetworks.com/pricing",
+  "finalUrl": "https://www.e2enetworks.com/pricing",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "INR",
+  "meta": {
+    "title": "GPU Cloud Pricing | NVIDIA GPUs from ₹30/hr | E2E Networks",
+    "description": "Transparent GPU cloud pricing for AI/ML workloads. NVIDIA GPUs from ₹30/hr. H200, H100 and B200 available now, no waitlist. Pay-as-you-go or committed plans.",
+    "canonical": "https://www.e2enetworks.com/pricing"
+  },
+  "headings": {
+    "h1": [
+      "Simple GPU pricing that scales with your AI ambitions"
+    ],
+    "h2": [
+      "NVIDIA GPU",
+      "FAQs"
+    ]
+  },
+  "plans": [
+    {
+      "name": "C3.8GB",
+      "price": "₹3,422.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 4",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 8",
+        "Disk Space (NVMe SSD): 100 GB",
+        "Hourly/On-Demand: ₹4.70"
+      ],
+      "cta": null,
+      "rawText": "C3.8GB | 4 | ≥ 2.8 GHz | 8 | 100 GB | ₹4.70 | ₹3,422.00",
+      "source": "table"
+    },
+    {
+      "name": "C3.16GB",
+      "price": "₹6,733.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 8",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 16",
+        "Disk Space (NVMe SSD): 150 GB",
+        "Hourly/On-Demand: ₹9.20"
+      ],
+      "cta": null,
+      "rawText": "C3.16GB | 8 | ≥ 2.8 GHz | 16 | 150 GB | ₹9.20 | ₹6,733.00",
+      "source": "table"
+    },
+    {
+      "name": "C3.32GB",
+      "price": "₹13,576.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 16",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 32",
+        "Disk Space (NVMe SSD): 200 GB",
+        "Hourly/On-Demand: ₹18.60"
+      ],
+      "cta": null,
+      "rawText": "C3.32GB | 16 | ≥ 2.8 GHz | 32 | 200 GB | ₹18.60 | ₹13,576.00",
+      "source": "table"
+    },
+    {
+      "name": "C3.64GB",
+      "price": "₹27,042.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 20",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 64",
+        "Disk Space (NVMe SSD): 400 GB",
+        "Hourly/On-Demand: ₹37.00"
+      ],
+      "cta": null,
+      "rawText": "C3.64GB | 20 | ≥ 2.8 GHz | 64 | 400 GB | ₹37.00 | ₹27,042.00",
+      "source": "table"
+    },
+    {
+      "name": "C3.96GB",
+      "price": "₹40,618.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 24",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 96",
+        "Disk Space (NVMe SSD): 600 GB",
+        "Hourly/On-Demand: ₹55.60"
+      ],
+      "cta": null,
+      "rawText": "C3.96GB | 24 | ≥ 2.8 GHz | 96 | 600 GB | ₹55.60 | ₹40,618.00",
+      "source": "table"
+    },
+    {
+      "name": "C3.128GB",
+      "price": "₹54,139.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 32",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 128",
+        "Disk Space (NVMe SSD): 800 GB",
+        "Hourly/On-Demand: ₹74.20"
+      ],
+      "cta": null,
+      "rawText": "C3.128GB | 32 | ≥ 2.8 GHz | 128 | 800 GB | ₹74.20 | ₹54,139.00",
+      "source": "table"
+    },
+    {
+      "name": "C3.192GB",
+      "price": "₹81,126.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 40",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 192",
+        "Disk Space (NVMe SSD): 1000 GB",
+        "Hourly/On-Demand: ₹111.10"
+      ],
+      "cta": null,
+      "rawText": "C3.192GB | 40 | ≥ 2.8 GHz | 192 | 1000 GB | ₹111.10 | ₹81,126.00",
+      "source": "table"
+    },
+    {
+      "name": "C3.250GB",
+      "price": "₹1,08,168.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 48",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 256",
+        "Disk Space (NVMe SSD): 1500 GB",
+        "Hourly/On-Demand: ₹148.20"
+      ],
+      "cta": null,
+      "rawText": "C3.250GB | 48 | ≥ 2.8 GHz | 256 | 1500 GB | ₹148.20 | ₹1,08,168.00",
+      "source": "table"
+    },
+    {
+      "name": "M3.32GB",
+      "price": "₹5,629.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 4",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 32",
+        "Disk Space (NVMe SSD): 100 GB",
+        "Hourly/On-Demand: ₹7.70"
+      ],
+      "cta": null,
+      "rawText": "M3.32GB | 4 | ≥ 2.8 GHz | 32 | 100 GB | ₹7.70 | ₹5,629.00",
+      "source": "table"
+    },
+    {
+      "name": "M3.48GB",
+      "price": "₹11,258.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 8",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 48",
+        "Disk Space (NVMe SSD): 150 GB",
+        "Hourly/On-Demand: ₹15.40"
+      ],
+      "cta": null,
+      "rawText": "M3.48GB | 8 | ≥ 2.8 GHz | 48 | 150 GB | ₹15.40 | ₹11,258.00",
+      "source": "table"
+    },
+    {
+      "name": "M3.96GB",
+      "price": "₹22,517.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 12",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 96",
+        "Disk Space (NVMe SSD): 200 GB",
+        "Hourly/On-Demand: ₹30.80"
+      ],
+      "cta": null,
+      "rawText": "M3.96GB | 12 | ≥ 2.8 GHz | 96 | 200 GB | ₹30.80 | ₹22,517.00",
+      "source": "table"
+    },
+    {
+      "name": "M3.128GB",
+      "price": "₹33,775.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 16",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 128",
+        "Disk Space (NVMe SSD): 300 GB",
+        "Hourly/On-Demand: ₹46.30"
+      ],
+      "cta": null,
+      "rawText": "M3.128GB | 16 | ≥ 2.8 GHz | 128 | 300 GB | ₹46.30 | ₹33,775.00",
+      "source": "table"
+    },
+    {
+      "name": "M3.192GB",
+      "price": "₹45,144.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 24",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 192",
+        "Disk Space (NVMe SSD): 450 GB",
+        "Hourly/On-Demand: ₹61.80"
+      ],
+      "cta": null,
+      "rawText": "M3.192GB | 24 | ≥ 2.8 GHz | 192 | 450 GB | ₹61.80 | ₹45,144.00",
+      "source": "table"
+    },
+    {
+      "name": "M3.256GB",
+      "price": "₹90,177.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 32",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 256",
+        "Disk Space (NVMe SSD): 600 GB",
+        "Hourly/On-Demand: ₹123.50"
+      ],
+      "cta": null,
+      "rawText": "M3.256GB | 32 | ≥ 2.8 GHz | 256 | 600 GB | ₹123.50 | ₹90,177.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-4.30GB",
+      "price": "₹6,954.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 4",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 30",
+        "Disk Space (NVMe SSD): 125 GB",
+        "Hourly/On-Demand: ₹9.50"
+      ],
+      "cta": null,
+      "rawText": "SDC3-4.30GB | 4 | ≥ 2.8 GHz | 30 | 125 GB | ₹9.50 | ₹6,954.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-8.60GB",
+      "price": "₹13,245.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 8",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 60",
+        "Disk Space (NVMe SSD): 250 GB",
+        "Hourly/On-Demand: ₹18.10"
+      ],
+      "cta": null,
+      "rawText": "SDC3-8.60GB | 8 | ≥ 2.8 GHz | 60 | 250 GB | ₹18.10 | ₹13,245.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-12.90GB",
+      "price": "₹19,868.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 12",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 90",
+        "Disk Space (NVMe SSD): 250 GB",
+        "Hourly/On-Demand: ₹27.20"
+      ],
+      "cta": null,
+      "rawText": "SDC3-12.90GB | 12 | ≥ 2.8 GHz | 90 | 250 GB | ₹27.20 | ₹19,868.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-16-120GB",
+      "price": "₹26,490.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 16",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 120",
+        "Disk Space (NVMe SSD): 250 GB",
+        "Hourly/On-Demand: ₹36.30"
+      ],
+      "cta": null,
+      "rawText": "SDC3-16-120GB | 16 | ≥ 2.8 GHz | 120 | 250 GB | ₹36.30 | ₹26,490.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-24.180GB",
+      "price": "₹39,735.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 24",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 180",
+        "Disk Space (NVMe SSD): 250 GB",
+        "Hourly/On-Demand: ₹54.40"
+      ],
+      "cta": null,
+      "rawText": "SDC3-24.180GB | 24 | ≥ 2.8 GHz | 180 | 250 GB | ₹54.40 | ₹39,735.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-32.240GB",
+      "price": "₹52,980.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 32",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 240",
+        "Disk Space (NVMe SSD): 250 GB",
+        "Hourly/On-Demand: ₹72.60"
+      ],
+      "cta": null,
+      "rawText": "SDC3-32.240GB | 32 | ≥ 2.8 GHz | 240 | 250 GB | ₹72.60 | ₹52,980.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-48.360GB",
+      "price": "₹79,471.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 48",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 360",
+        "Disk Space (NVMe SSD): 250 GB",
+        "Hourly/On-Demand: ₹108.90"
+      ],
+      "cta": null,
+      "rawText": "SDC3-48.360GB | 48 | ≥ 2.8 GHz | 360 | 250 GB | ₹108.90 | ₹79,471.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-64.480GB",
+      "price": "₹1,05,961.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 64",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 480",
+        "Disk Space (NVMe SSD): 250 GB",
+        "Hourly/On-Demand: ₹145.20"
+      ],
+      "cta": null,
+      "rawText": "SDC3-64.480GB | 64 | ≥ 2.8 GHz | 480 | 250 GB | ₹145.20 | ₹1,05,961.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-96.720GB",
+      "price": "₹1,58,941.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 96",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 720",
+        "Disk Space (NVMe SSD): 250 GB",
+        "Hourly/On-Demand: ₹217.70"
+      ],
+      "cta": null,
+      "rawText": "SDC3-96.720GB | 96 | ≥ 2.8 GHz | 720 | 250 GB | ₹217.70 | ₹1,58,941.00",
+      "source": "table"
+    },
+    {
+      "name": "SDC3-120.900GB",
+      "price": "₹1,98,677.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Dedicated vCPUs: 120",
+        "CPU Frequency: ≥ 2.8 GHz",
+        "Dedicated RAM, GB: 900",
+        "Disk Space (NVMe SSD): 250 GB",
+        "Hourly/On-Demand: ₹272.20"
+      ],
+      "cta": null,
+      "rawText": "SDC3-120.900GB | 120 | ≥ 2.8 GHz | 900 | 250 GB | ₹272.20 | ₹1,98,677.00",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-2.6GB",
+      "price": "₹894.02",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 2",
+        "RAM, GB: 6",
+        "Hourly/On-Demand: ₹4.48"
+      ],
+      "cta": null,
+      "rawText": "E1LC-2.6GB | 2 | 6 | ₹4.48 | ₹894.02",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-4.12GB",
+      "price": "₹1,788.05",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 4",
+        "RAM, GB: 12",
+        "Hourly/On-Demand: ₹8.94"
+      ],
+      "cta": null,
+      "rawText": "E1LC-4.12GB | 4 | 12 | ₹8.94 | ₹1,788.05",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-6.18GB",
+      "price": "₹2,706.24",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 6",
+        "RAM, GB: 18",
+        "Hourly/On-Demand: ₹13.54"
+      ],
+      "cta": null,
+      "rawText": "E1LC-6.18GB | 6 | 18 | ₹13.54 | ₹2,706.24",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-8.24GB",
+      "price": "₹3,576.10",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 8",
+        "RAM, GB: 24",
+        "Hourly/On-Demand: ₹17.88"
+      ],
+      "cta": null,
+      "rawText": "E1LC-8.24GB | 8 | 24 | ₹17.88 | ₹3,576.10",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-16.48GB",
+      "price": "₹7,152.19",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 16",
+        "RAM, GB: 48",
+        "Hourly/On-Demand: ₹35.76"
+      ],
+      "cta": null,
+      "rawText": "E1LC-16.48GB | 16 | 48 | ₹35.76 | ₹7,152.19",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-24.72GB",
+      "price": "₹11,125.64",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 24",
+        "RAM, GB: 72",
+        "Hourly/On-Demand: ₹55.63"
+      ],
+      "cta": null,
+      "rawText": "E1LC-24.72GB | 24 | 72 | ₹55.63 | ₹11,125.64",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-32.96GB",
+      "price": "₹14,304.40",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 32",
+        "RAM, GB: 96",
+        "Hourly/On-Demand: ₹71.52"
+      ],
+      "cta": null,
+      "rawText": "E1LC-32.96GB | 32 | 96 | ₹71.52 | ₹14,304.40",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-48.144GB",
+      "price": "₹21,464.26",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 48",
+        "RAM, GB: 144",
+        "Hourly/On-Demand: ₹107.32"
+      ],
+      "cta": null,
+      "rawText": "E1LC-48.144GB | 48 | 144 | ₹107.32 | ₹21,464.26",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-64.192GB",
+      "price": "₹28,608.79",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 64",
+        "RAM, GB: 192",
+        "Hourly/On-Demand: ₹143.04"
+      ],
+      "cta": null,
+      "rawText": "E1LC-64.192GB | 64 | 192 | ₹143.04 | ₹28,608.79",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-96.288GB",
+      "price": "₹42,974.58",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 96",
+        "RAM, GB: 288",
+        "Hourly/On-Demand: ₹214.87"
+      ],
+      "cta": null,
+      "rawText": "E1LC-96.288GB | 96 | 288 | ₹214.87 | ₹42,974.58",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-128.384GB",
+      "price": "₹57,217.58",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 128",
+        "RAM, GB: 384",
+        "Hourly/On-Demand: ₹286.09"
+      ],
+      "cta": null,
+      "rawText": "E1LC-128.384GB | 128 | 384 | ₹286.09 | ₹57,217.58",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-160.480GB",
+      "price": "₹71,521.98",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 160",
+        "RAM, GB: 480",
+        "Hourly/On-Demand: ₹357.61"
+      ],
+      "cta": null,
+      "rawText": "E1LC-160.480GB | 160 | 480 | ₹357.61 | ₹71,521.98",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-192.576GB",
+      "price": "₹87,070.24",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 192",
+        "RAM, GB: 576",
+        "Hourly/On-Demand: ₹435.35"
+      ],
+      "cta": null,
+      "rawText": "E1LC-192.576GB | 192 | 576 | ₹435.35 | ₹87,070.24",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-224.672GB",
+      "price": "₹1,00,130.77",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 224",
+        "RAM, GB: 672",
+        "Hourly/On-Demand: ₹500.65"
+      ],
+      "cta": null,
+      "rawText": "E1LC-224.672GB | 224 | 672 | ₹500.65 | ₹1,00,130.77",
+      "source": "table"
+    },
+    {
+      "name": "E1LC-256.768GB",
+      "price": "₹1,14,435.17",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 256",
+        "RAM, GB: 768",
+        "Hourly/On-Demand: ₹572.17"
+      ],
+      "cta": null,
+      "rawText": "E1LC-256.768GB | 256 | 768 | ₹572.17 | ₹1,14,435.17",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-2.8GB",
+      "price": "₹6,951.04",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 2",
+        "RAM, GB: 8",
+        "Hourly/On-Demand: ₹34.75"
+      ],
+      "cta": null,
+      "rawText": "E1WC-2.8GB | 2 | 8 | ₹34.75 | ₹6,951.04",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-4.16GB",
+      "price": "₹13,902.07",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 4",
+        "RAM, GB: 16",
+        "Hourly/On-Demand: ₹69.52"
+      ],
+      "cta": null,
+      "rawText": "E1WC-4.16GB | 4 | 16 | ₹69.52 | ₹13,902.07",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-6.24GB",
+      "price": "₹20,853.11",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 6",
+        "RAM, GB: 24",
+        "Hourly/On-Demand: ₹104.27"
+      ],
+      "cta": null,
+      "rawText": "E1WC-6.24GB | 6 | 24 | ₹104.27 | ₹20,853.11",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-8.32GB",
+      "price": "₹27,804.14",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 8",
+        "RAM, GB: 32",
+        "Hourly/On-Demand: ₹139.02"
+      ],
+      "cta": null,
+      "rawText": "E1WC-8.32GB | 8 | 32 | ₹139.02 | ₹27,804.14",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-16.64GB",
+      "price": "₹55,608.30",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 16",
+        "RAM, GB: 64",
+        "Hourly/On-Demand: ₹278.04"
+      ],
+      "cta": null,
+      "rawText": "E1WC-16.64GB | 16 | 64 | ₹278.04 | ₹55,608.30",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-24.96GB",
+      "price": "₹83,412.44",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 24",
+        "RAM, GB: 96",
+        "Hourly/On-Demand: ₹417.06"
+      ],
+      "cta": null,
+      "rawText": "E1WC-24.96GB | 24 | 96 | ₹417.06 | ₹83,412.44",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-32.128GB",
+      "price": "₹1,11,216.60",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 32",
+        "RAM, GB: 128",
+        "Hourly/On-Demand: ₹556.08"
+      ],
+      "cta": null,
+      "rawText": "E1WC-32.128GB | 32 | 128 | ₹556.08 | ₹1,11,216.60",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-48.192GB",
+      "price": "₹1,66,824.90",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 48",
+        "RAM, GB: 192",
+        "Hourly/On-Demand: ₹834.12"
+      ],
+      "cta": null,
+      "rawText": "E1WC-48.192GB | 48 | 192 | ₹834.12 | ₹1,66,824.90",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-64.256GB",
+      "price": "₹2,22,433.20",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 64",
+        "RAM, GB: 256",
+        "Hourly/On-Demand: ₹1,112.16"
+      ],
+      "cta": null,
+      "rawText": "E1WC-64.256GB | 64 | 256 | ₹1,112.16 | ₹2,22,433.20",
+      "source": "table"
+    },
+    {
+      "name": "E1WC-96.384GB",
+      "price": "₹3,33,649.79",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 96",
+        "RAM, GB: 384",
+        "Hourly/On-Demand: ₹1,668.25"
+      ],
+      "cta": null,
+      "rawText": "E1WC-96.384GB | 96 | 384 | ₹1,668.25 | ₹3,33,649.79",
+      "source": "table"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "₹759.05",
+      "section": null,
+      "context": "Currency: ₹ INR . Switch currency, currently showing Indian Rupee MeitY Empaneled B200 from ₹759.05/hr Simple GPU pricing that scales with your AI ambitions Access B200 GPUs from ₹759.05/hr with transparent, per-minute billing. No hidden fees, no complex contr"
+    },
+    {
+      "price": "$7.99",
+      "section": null,
+      "context": "Currency: ₹ INR . Switch currency, currently showing Indian Rupee MeitY Empaneled B200 from ₹759.05/hr Simple GPU pricing that scales with your AI ambitions Access B200 GPUs from ₹759.05/hr with transparent, per-minute billing. No hidden fees, no complex contr"
+    },
+    {
+      "price": "₹759.05",
+      "section": "Simple GPU pricing that scales with your AI ambitions",
+      "context": "Access B200 GPUs from ₹759.05/hr with transparent, per-minute billing. No hidden fees, no complex contracts."
+    },
+    {
+      "price": "$7.99",
+      "section": "Simple GPU pricing that scales with your AI ambitions",
+      "context": "Access B200 GPUs from ₹759.05/hr with transparent, per-minute billing. No hidden fees, no complex contracts."
+    },
+    {
+      "price": "₹759.05",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA B200 180 32 400 ₹759.05 Contact Sales"
+    },
+    {
+      "price": "$7.99",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA B200 180 32 400 ₹759.05 Contact Sales"
+    },
+    {
+      "price": "₹502.55",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA H200 141 30 375 ₹502.55 Contact Sales"
+    },
+    {
+      "price": "$5.29",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA H200 141 30 375 ₹502.55 Contact Sales"
+    },
+    {
+      "price": "₹379.05",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA H100 80 26 250 ₹379.05 Contact Sales"
+    },
+    {
+      "price": "$3.99",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA H100 80 26 250 ₹379.05 Contact Sales"
+    },
+    {
+      "price": "₹236.55",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA RTX PRO 6000 96 32 170 ₹236.55 Contact Sales"
+    },
+    {
+      "price": "$2.49",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA RTX PRO 6000 96 32 170 ₹236.55 Contact Sales"
+    },
+    {
+      "price": "₹189.00",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA A100 80 16 115 ₹189.00 Contact Sales"
+    },
+    {
+      "price": "$2.10",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA A100 80 16 115 ₹189.00 Contact Sales"
+    },
+    {
+      "price": "₹179.00",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA A100 40 16 115 ₹179.00 Contact Sales"
+    },
+    {
+      "price": "$1.98",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA A100 40 16 115 ₹179.00 Contact Sales"
+    },
+    {
+      "price": "₹96.00",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA A40 48 16 100 ₹96.00 Contact Sales"
+    },
+    {
+      "price": "$1.44",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA A40 48 16 100 ₹96.00 Contact Sales"
+    },
+    {
+      "price": "₹102.00",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA L40S 48 60 220 ₹102.00 Contact Sales"
+    },
+    {
+      "price": "$1.20",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA L40S 48 60 220 ₹102.00 Contact Sales"
+    },
+    {
+      "price": "₹100.00",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA V100 32 8 120 ₹100.00 Contact Sales"
+    },
+    {
+      "price": "$1.50",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA V100 32 8 120 ₹100.00 Contact Sales"
+    },
+    {
+      "price": "₹90.00",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA A30 24 16 90 ₹90.00 Contact Sales"
+    },
+    {
+      "price": "$1.35",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA A30 24 16 90 ₹90.00 Contact Sales"
+    },
+    {
+      "price": "₹49.00",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA L4 24 25 110 ₹49.00 Contact Sales"
+    },
+    {
+      "price": "$0.57",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA L4 24 25 110 ₹49.00 Contact Sales"
+    },
+    {
+      "price": "₹30.00",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA B200 180 32 400 ₹759.05 Contact Sales NVIDIA H200 141 30 375 ₹502.55 Contact Sales NVIDIA H100 80 26 250 ₹379.05 Contact Sales NVIDIA RTX PRO 6000 96 32 170 ₹236.55 Contact Sales NVIDIA A100 80 16 115 ₹189.00 Contact Sales NVIDIA A100 40 16 115 ₹179.00 "
+    },
+    {
+      "price": "$0.45",
+      "section": "NVIDIA GPU",
+      "context": "NVIDIA B200 180 32 400 ₹759.05 Contact Sales NVIDIA H200 141 30 375 ₹502.55 Contact Sales NVIDIA H100 80 26 250 ₹379.05 Contact Sales NVIDIA RTX PRO 6000 96 32 170 ₹236.55 Contact Sales NVIDIA A100 80 16 115 ₹189.00 Contact Sales NVIDIA A100 40 16 115 ₹179.00 "
+    },
+    {
+      "price": "₹4.70",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.8GB 4 ≥ 2.8 GHz 8 100 GB ₹4.70 ₹3,422.00"
+    },
+    {
+      "price": "$0.049",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.8GB 4 ≥ 2.8 GHz 8 100 GB ₹4.70 ₹3,422.00"
+    },
+    {
+      "price": "₹3,422.00",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.8GB 4 ≥ 2.8 GHz 8 100 GB ₹4.70 ₹3,422.00"
+    },
+    {
+      "price": "$35.64",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.8GB 4 ≥ 2.8 GHz 8 100 GB ₹4.70 ₹3,422.00"
+    },
+    {
+      "price": "₹9.20",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.16GB 8 ≥ 2.8 GHz 16 150 GB ₹9.20 ₹6,733.00"
+    },
+    {
+      "price": "$0.096",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.16GB 8 ≥ 2.8 GHz 16 150 GB ₹9.20 ₹6,733.00"
+    },
+    {
+      "price": "₹6,733.00",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.16GB 8 ≥ 2.8 GHz 16 150 GB ₹9.20 ₹6,733.00"
+    },
+    {
+      "price": "$70.13",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.16GB 8 ≥ 2.8 GHz 16 150 GB ₹9.20 ₹6,733.00"
+    },
+    {
+      "price": "₹18.60",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.32GB 16 ≥ 2.8 GHz 32 200 GB ₹18.60 ₹13,576.00"
+    },
+    {
+      "price": "$0.194",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.32GB 16 ≥ 2.8 GHz 32 200 GB ₹18.60 ₹13,576.00"
+    },
+    {
+      "price": "₹13,576.00",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.32GB 16 ≥ 2.8 GHz 32 200 GB ₹18.60 ₹13,576.00"
+    },
+    {
+      "price": "$141.42",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.32GB 16 ≥ 2.8 GHz 32 200 GB ₹18.60 ₹13,576.00"
+    },
+    {
+      "price": "₹37.00",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.64GB 20 ≥ 2.8 GHz 64 400 GB ₹37.00 ₹27,042.00"
+    },
+    {
+      "price": "$0.386",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.64GB 20 ≥ 2.8 GHz 64 400 GB ₹37.00 ₹27,042.00"
+    },
+    {
+      "price": "₹27,042.00",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.64GB 20 ≥ 2.8 GHz 64 400 GB ₹37.00 ₹27,042.00"
+    },
+    {
+      "price": "$281.69",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.64GB 20 ≥ 2.8 GHz 64 400 GB ₹37.00 ₹27,042.00"
+    },
+    {
+      "price": "₹55.60",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.96GB 24 ≥ 2.8 GHz 96 600 GB ₹55.60 ₹40,618.00"
+    },
+    {
+      "price": "$0.58",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.96GB 24 ≥ 2.8 GHz 96 600 GB ₹55.60 ₹40,618.00"
+    },
+    {
+      "price": "₹40,618.00",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.96GB 24 ≥ 2.8 GHz 96 600 GB ₹55.60 ₹40,618.00"
+    },
+    {
+      "price": "$423.11",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.96GB 24 ≥ 2.8 GHz 96 600 GB ₹55.60 ₹40,618.00"
+    },
+    {
+      "price": "₹74.20",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.128GB 32 ≥ 2.8 GHz 128 800 GB ₹74.20 ₹54,139.00"
+    },
+    {
+      "price": "$0.773",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.128GB 32 ≥ 2.8 GHz 128 800 GB ₹74.20 ₹54,139.00"
+    },
+    {
+      "price": "₹54,139.00",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.128GB 32 ≥ 2.8 GHz 128 800 GB ₹74.20 ₹54,139.00"
+    },
+    {
+      "price": "$563.95",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.128GB 32 ≥ 2.8 GHz 128 800 GB ₹74.20 ₹54,139.00"
+    },
+    {
+      "price": "₹111.10",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.192GB 40 ≥ 2.8 GHz 192 1000 GB ₹111.10 ₹81,126.00"
+    },
+    {
+      "price": "$1.16",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.192GB 40 ≥ 2.8 GHz 192 1000 GB ₹111.10 ₹81,126.00"
+    },
+    {
+      "price": "₹81,126.00",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.192GB 40 ≥ 2.8 GHz 192 1000 GB ₹111.10 ₹81,126.00"
+    },
+    {
+      "price": "$845.07",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.192GB 40 ≥ 2.8 GHz 192 1000 GB ₹111.10 ₹81,126.00"
+    },
+    {
+      "price": "₹148.20",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.250GB 48 ≥ 2.8 GHz 256 1500 GB ₹148.20 ₹1,08,168.00"
+    },
+    {
+      "price": "$1.54",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.250GB 48 ≥ 2.8 GHz 256 1500 GB ₹148.20 ₹1,08,168.00"
+    },
+    {
+      "price": "₹1,08,168.00",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.250GB 48 ≥ 2.8 GHz 256 1500 GB ₹148.20 ₹1,08,168.00"
+    },
+    {
+      "price": "$1,126.75",
+      "section": "High-Performance Computing SSD Series C3",
+      "context": "C3.250GB 48 ≥ 2.8 GHz 256 1500 GB ₹148.20 ₹1,08,168.00"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "GPU",
+        "vRAM",
+        "vCPUs",
+        "RAM, GB",
+        "Hourly/On-Demand",
+        "Monthly/Annual"
+      ],
+      [
+        "NVIDIA B200",
+        "180",
+        "32",
+        "400",
+        "₹759.05",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA H200",
+        "141",
+        "30",
+        "375",
+        "₹502.55",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA H100",
+        "80",
+        "26",
+        "250",
+        "₹379.05",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA RTX PRO 6000",
+        "96",
+        "32",
+        "170",
+        "₹236.55",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA A100",
+        "80",
+        "16",
+        "115",
+        "₹189.00",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA A100",
+        "40",
+        "16",
+        "115",
+        "₹179.00",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA A40",
+        "48",
+        "16",
+        "100",
+        "₹96.00",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA L40S",
+        "48",
+        "60",
+        "220",
+        "₹102.00",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA V100",
+        "32",
+        "8",
+        "120",
+        "₹100.00",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA A30",
+        "24",
+        "16",
+        "90",
+        "₹90.00",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA L4",
+        "24",
+        "25",
+        "110",
+        "₹49.00",
+        "Contact Sales"
+      ],
+      [
+        "NVIDIA T4",
+        "16",
+        "12",
+        "50",
+        "₹30.00",
+        "Contact Sales"
+      ]
+    ],
+    [
+      [
+        "Plan",
+        "vCPUs",
+        "CPU Frequency",
+        "Dedicated RAM, GB",
+        "Disk Space (NVMe SSD)",
+        "Hourly/On-Demand",
+        "Monthly"
+      ],
+      [
+        "C3.8GB",
+        "4",
+        "≥ 2.8 GHz",
+        "8",
+        "100 GB",
+        "₹4.70",
+        "₹3,422.00"
+      ],
+      [
+        "C3.16GB",
+        "8",
+        "≥ 2.8 GHz",
+        "16",
+        "150 GB",
+        "₹9.20",
+        "₹6,733.00"
+      ],
+      [
+        "C3.32GB",
+        "16",
+        "≥ 2.8 GHz",
+        "32",
+        "200 GB",
+        "₹18.60",
+        "₹13,576.00"
+      ],
+      [
+        "C3.64GB",
+        "20",
+        "≥ 2.8 GHz",
+        "64",
+        "400 GB",
+        "₹37.00",
+        "₹27,042.00"
+      ],
+      [
+        "C3.96GB",
+        "24",
+        "≥ 2.8 GHz",
+        "96",
+        "600 GB",
+        "₹55.60",
+        "₹40,618.00"
+      ],
+      [
+        "C3.128GB",
+        "32",
+        "≥ 2.8 GHz",
+        "128",
+        "800 GB",
+        "₹74.20",
+        "₹54,139.00"
+      ],
+      [
+        "C3.192GB",
+        "40",
+        "≥ 2.8 GHz",
+        "192",
+        "1000 GB",
+        "₹111.10",
+        "₹81,126.00"
+      ],
+      [
+        "C3.250GB",
+        "48",
+        "≥ 2.8 GHz",
+        "256",
+        "1500 GB",
+        "₹148.20",
+        "₹1,08,168.00"
+      ]
+    ],
+    [
+      [
+        "Plan",
+        "vCPUs",
+        "CPU Frequency",
+        "Dedicated RAM, GB",
+        "Disk Space (NVMe SSD)",
+        "Hourly/On-Demand",
+        "Monthly"
+      ],
+      [
+        "M3.32GB",
+        "4",
+        "≥ 2.8 GHz",
+        "32",
+        "100 GB",
+        "₹7.70",
+        "₹5,629.00"
+      ],
+      [
+        "M3.48GB",
+        "8",
+        "≥ 2.8 GHz",
+        "48",
+        "150 GB",
+        "₹15.40",
+        "₹11,258.00"
+      ],
+      [
+        "M3.96GB",
+        "12",
+        "≥ 2.8 GHz",
+        "96",
+        "200 GB",
+        "₹30.80",
+        "₹22,517.00"
+      ],
+      [
+        "M3.128GB",
+        "16",
+        "≥ 2.8 GHz",
+        "128",
+        "300 GB",
+        "₹46.30",
+        "₹33,775.00"
+      ],
+      [
+        "M3.192GB",
+        "24",
+        "≥ 2.8 GHz",
+        "192",
+        "450 GB",
+        "₹61.80",
+        "₹45,144.00"
+      ],
+      [
+        "M3.256GB",
+        "32",
+        "≥ 2.8 GHz",
+        "256",
+        "600 GB",
+        "₹123.50",
+        "₹90,177.00"
+      ]
+    ],
+    [
+      [
+        "Plan",
+        "Dedicated vCPUs",
+        "CPU Frequency",
+        "Dedicated RAM, GB",
+        "Disk Space (NVMe SSD)",
+        "Hourly/On-Demand",
+        "Monthly"
+      ],
+      [
+        "SDC3-4.30GB",
+        "4",
+        "≥ 2.8 GHz",
+        "30",
+        "125 GB",
+        "₹9.50",
+        "₹6,954.00"
+      ],
+      [
+        "SDC3-8.60GB",
+        "8",
+        "≥ 2.8 GHz",
+        "60",
+        "250 GB",
+        "₹18.10",
+        "₹13,245.00"
+      ],
+      [
+        "SDC3-12.90GB",
+        "12",
+        "≥ 2.8 GHz",
+        "90",
+        "250 GB",
+        "₹27.20",
+        "₹19,868.00"
+      ],
+      [
+        "SDC3-16-120GB",
+        "16",
+        "≥ 2.8 GHz",
+        "120",
+        "250 GB",
+        "₹36.30",
+        "₹26,490.00"
+      ],
+      [
+        "SDC3-24.180GB",
+        "24",
+        "≥ 2.8 GHz",
+        "180",
+        "250 GB",
+        "₹54.40",
+        "₹39,735.00"
+      ],
+      [
+        "SDC3-32.240GB",
+        "32",
+        "≥ 2.8 GHz",
+        "240",
+        "250 GB",
+        "₹72.60",
+        "₹52,980.00"
+      ],
+      [
+        "SDC3-48.360GB",
+        "48",
+        "≥ 2.8 GHz",
+        "360",
+        "250 GB",
+        "₹108.90",
+        "₹79,471.00"
+      ],
+      [
+        "SDC3-64.480GB",
+        "64",
+        "≥ 2.8 GHz",
+        "480",
+        "250 GB",
+        "₹145.20",
+        "₹1,05,961.00"
+      ],
+      [
+        "SDC3-96.720GB",
+        "96",
+        "≥ 2.8 GHz",
+        "720",
+        "250 GB",
+        "₹217.70",
+        "₹1,58,941.00"
+      ],
+      [
+        "SDC3-120.900GB",
+        "120",
+        "≥ 2.8 GHz",
+        "900",
+        "250 GB",
+        "₹272.20",
+        "₹1,98,677.00"
+      ]
+    ],
+    [
+      [
+        "Plan",
+        "vCPUs",
+        "RAM, GB",
+        "Hourly/On-Demand",
+        "Monthly"
+      ],
+      [
+        "E1LC-2.6GB",
+        "2",
+        "6",
+        "₹4.48",
+        "₹894.02"
+      ],
+      [
+        "E1LC-4.12GB",
+        "4",
+        "12",
+        "₹8.94",
+        "₹1,788.05"
+      ],
+      [
+        "E1LC-6.18GB",
+        "6",
+        "18",
+        "₹13.54",
+        "₹2,706.24"
+      ],
+      [
+        "E1LC-8.24GB",
+        "8",
+        "24",
+        "₹17.88",
+        "₹3,576.10"
+      ],
+      [
+        "E1LC-16.48GB",
+        "16",
+        "48",
+        "₹35.76",
+        "₹7,152.19"
+      ],
+      [
+        "E1LC-24.72GB",
+        "24",
+        "72",
+        "₹55.63",
+        "₹11,125.64"
+      ],
+      [
+        "E1LC-32.96GB",
+        "32",
+        "96",
+        "₹71.52",
+        "₹14,304.40"
+      ],
+      [
+        "E1LC-48.144GB",
+        "48",
+        "144",
+        "₹107.32",
+        "₹21,464.26"
+      ],
+      [
+        "E1LC-64.192GB",
+        "64",
+        "192",
+        "₹143.04",
+        "₹28,608.79"
+      ],
+      [
+        "E1LC-96.288GB",
+        "96",
+        "288",
+        "₹214.87",
+        "₹42,974.58"
+      ],
+      [
+        "E1LC-128.384GB",
+        "128",
+        "384",
+        "₹286.09",
+        "₹57,217.58"
+      ],
+      [
+        "E1LC-160.480GB",
+        "160",
+        "480",
+        "₹357.61",
+        "₹71,521.98"
+      ],
+      [
+        "E1LC-192.576GB",
+        "192",
+        "576",
+        "₹435.35",
+        "₹87,070.24"
+      ],
+      [
+        "E1LC-224.672GB",
+        "224",
+        "672",
+        "₹500.65",
+        "₹1,00,130.77"
+      ],
+      [
+        "E1LC-256.768GB",
+        "256",
+        "768",
+        "₹572.17",
+        "₹1,14,435.17"
+      ]
+    ],
+    [
+      [
+        "Plan",
+        "vCPUs",
+        "RAM, GB",
+        "Hourly/On-Demand",
+        "Monthly"
+      ],
+      [
+        "E1WC-2.8GB",
+        "2",
+        "8",
+        "₹34.75",
+        "₹6,951.04"
+      ],
+      [
+        "E1WC-4.16GB",
+        "4",
+        "16",
+        "₹69.52",
+        "₹13,902.07"
+      ],
+      [
+        "E1WC-6.24GB",
+        "6",
+        "24",
+        "₹104.27",
+        "₹20,853.11"
+      ],
+      [
+        "E1WC-8.32GB",
+        "8",
+        "32",
+        "₹139.02",
+        "₹27,804.14"
+      ],
+      [
+        "E1WC-16.64GB",
+        "16",
+        "64",
+        "₹278.04",
+        "₹55,608.30"
+      ],
+      [
+        "E1WC-24.96GB",
+        "24",
+        "96",
+        "₹417.06",
+        "₹83,412.44"
+      ],
+      [
+        "E1WC-32.128GB",
+        "32",
+        "128",
+        "₹556.08",
+        "₹1,11,216.60"
+      ],
+      [
+        "E1WC-48.192GB",
+        "48",
+        "192",
+        "₹834.12",
+        "₹1,66,824.90"
+      ],
+      [
+        "E1WC-64.256GB",
+        "64",
+        "256",
+        "₹1,112.16",
+        "₹2,22,433.20"
+      ],
+      [
+        "E1WC-96.384GB",
+        "96",
+        "384",
+        "₹1,668.25",
+        "₹3,33,649.79"
+      ]
+    ]
+  ],
+  "offers": [
+    "Saved Image",
+    "Saved Image Storage",
+    "Do you offer any discounts for long-term commitments?"
+  ],
+  "specs": [
+    {
+      "label": "vCPU",
+      "values": [
+        "4",
+        "8",
+        "12",
+        "24",
+        "6",
+        "16",
+        "32",
+        "2"
+      ]
+    },
+    {
+      "label": "Storage",
+      "values": [
+        "10 GB",
+        "200 GB",
+        "300 GB",
+        "600 GB",
+        "900 GB",
+        "1200 GB",
+        "1500 GB",
+        "2000 GB",
+        "4000 GB",
+        "6000 GB",
+        "8000 GB",
+        "10000 GB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/e2e/home.jpg",
+    "logo": "media/providers/e2e/logo.ico",
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/e2e/pricing.jpg"
+  },
+  "bodySample": "NVIDIA B300 is coming soon. Pre-book now for the mid-January 2027 launch. Pre-Book B300 / B200 E2E Networks Products Pricing Company Investors Resources Sign In Get Started ON THIS PAGE GPU Instances CPU Instances C3 Series M3 Series SDC3 Series E1 Series E1 Series Windows Storage Solutions E2E Object Storage E2E Volumes E2E CDP Backup E2E Scalable File System Ultra HPFS Saved Image Persistent Volumes Snapshots Cloud Solutions Load Balancer Cloud Firewall Virtual Private Cloud CDN Service DBaaS E2E Kubernetes Service E2E Auto Scaling E2E API Reserved IP DNS SSL Certificate Licenses Pricing Security Compliance Calculator FAQs Backups Billing & Accounts Sales Progress 0% Currency: ₹ INR . Switch currency, currently showing Indian Rupee MeitY Empaneled B200 from ₹759.05/hr Simple GPU pricing that scales with your AI ambitions Access B200 GPUs from ₹759.05/hr with transparent, per-minute billing. No hidden fees, no complex contracts. Getting Started Contact Sales NVIDIA GPU Transparent per-hour pricing for all NVIDIA GPU configurations 1x 2x 4x 8x GPU vRAM vCPUs RAM, GB Hourly/On-Demand Monthly/Annual NVIDIA B200 180 32 400 ₹759.05 Contact Sales NVIDIA H200 141 30 375 ₹502.55 Contact S"
+}

@@ -1,0 +1,1559 @@
+{
+  "id": "kinsta",
+  "name": "Kinsta",
+  "url": "https://kinsta.com",
+  "types": [
+    "wordpress",
+    "platform",
+    "static"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:35:52.242Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://kinsta.com/pricing/",
+  "finalUrl": "https://kinsta.com/pricing/",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Hosting for WordPress plans - Kinsta®",
+    "description": "Kinsta's hosting for WordPress plans start at $30/month, with free migrations, 24/7 expert support and the first month free on select plans.",
+    "canonical": "https://kinsta.com/pricing/"
+  },
+  "headings": {
+    "h1": [
+      "Hosting plans that scale with you"
+    ],
+    "h2": [
+      "Business",
+      "Business",
+      "Agency",
+      "Enterprise",
+      "$300+ value included in all plans",
+      "What you get, at a glance",
+      "Customize your sites anytime in MyKinsta",
+      "What 230,000+ clients love the most about Kinsta",
+      "FAQs",
+      "Ready to get started?"
+    ]
+  },
+  "plans": [
+    {
+      "name": "SINGLE 20GB",
+      "price": "$30",
+      "listPrice": null,
+      "promoPrice": "$0",
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$0",
+        "$70",
+        "$20"
+      ],
+      "badge": "Save $70 by paying annually",
+      "tagline": "USD for the first month",
+      "features": [
+        "USD for the first month",
+        "Number of sites",
+        "One",
+        "Multiple",
+        "Billing based on",
+        "Bandwidth",
+        "Visits",
+        "Resources",
+        "WordPress installs",
+        "WordPress install",
+        "Server bandwidth",
+        "20GB",
+        "bandwidth / month",
+        "Storage space",
+        "10GB",
+        "storage",
+        "CDN bandwidth",
+        "125GB",
+        "CDN Bandwidth / month",
+        "Backup Retention"
+      ],
+      "cta": {
+        "text": "Start for free",
+        "href": "https://kinsta.com/signup/wp/?plan=single-20gb&plan_type=single-site&interval=year&boundary=bandwidth"
+      },
+      "rawText": "SINGLE 20GB $0 $30 USD for the first month $0 $30 Save $70 by paying annually CONFIGURE YOUR PLAN Number of sites One Multiple Billing based on Bandwidth Visits Resources WordPress installs 1 WordPress install Server bandwidth 20GB bandwidth / month Storage space 10GB storage CDN bandwidth 125GB CDN Bandwidth / month Backup Retention 14 days backup retention Unlimited migrations Unlimited free migrations Expert support 24/7 human support in 8 languages Additional site(s) + 1 additional site / $30 USD / month – + Additional disk space + 20GB / $20 USD / month – + Pay $0 today, $350 after the fi"
+    },
+    {
+      "name": "Launch",
+      "price": "$30",
+      "listPrice": null,
+      "promoPrice": "$0",
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$0",
+        "$70",
+        "$20"
+      ],
+      "badge": "Save $70 by paying annually",
+      "tagline": null,
+      "features": [
+        "15 GB SSD",
+        "15 GB transfer"
+      ],
+      "cta": {
+        "text": "Start for free",
+        "href": "https://kinsta.com/signup/wp/?plan=launch&plan_type=regular&interval=year&boundary=unified"
+      },
+      "rawText": "Launch$0$30USD for the first month$0$30USD for the first month$0 $30Save $70 by paying annuallyResourcesWordPress installs1WordPress installServer bandwidth15GBbandwidth / monthEstimated monthly visits75,000visits / monthStorage space15GBstorageCDN bandwidth125GBCDN Bandwidth / monthBackup Retention14 daysbackup retentionUnlimited migrationsUnlimitedfree migrationsExpert support24/7 human supportin 8 languagesAdditional site(s)+ 1 additional site / $30 USD / month–+Additional disk space+ 20GB / $20 USD / month–+Pay $0 today, $350 after the first monthStart for freeCompare features"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$0",
+      "section": "SINGLE 20GB",
+      "context": "$0 $30 USD for the first month $0 $30"
+    },
+    {
+      "price": "$30",
+      "section": "SINGLE 20GB",
+      "context": "$0 $30 USD for the first month $0 $30"
+    },
+    {
+      "price": "$0",
+      "section": "SINGLE 20GB",
+      "context": "$0 $30 USD for the first month $0 $30 Save $70 by paying annually"
+    },
+    {
+      "price": "$30",
+      "section": "SINGLE 20GB",
+      "context": "$0 $30 USD for the first month $0 $30 Save $70 by paying annually"
+    },
+    {
+      "price": "Save $70 by paying annually",
+      "section": "SINGLE 20GB",
+      "context": "$0 $30 USD for the first month $0 $30 Save $70 by paying annually"
+    },
+    {
+      "price": "+ 1 additional site / $30 USD / month",
+      "section": "Business",
+      "context": "Additional site(s) + 1 additional site / $30 USD / month"
+    },
+    {
+      "price": "+ 20GB / $20 USD / month",
+      "section": "Business",
+      "context": "Additional disk space + 20GB / $20 USD / month"
+    },
+    {
+      "price": "Pay $0 today, $350 after the first month",
+      "section": "Business",
+      "context": "Pay $0 today, $350 after the first month Start for free"
+    },
+    {
+      "price": "$0",
+      "section": "Launch",
+      "context": "$0$30USD for the first month$0$30USD for the first month"
+    },
+    {
+      "price": "$30",
+      "section": "Launch",
+      "context": "$0$30USD for the first month$0$30USD for the first month"
+    },
+    {
+      "price": "$0",
+      "section": "Launch",
+      "context": "$0$30USD for the first month$0$30USD for the first month$0 $30"
+    },
+    {
+      "price": "$30",
+      "section": "Launch",
+      "context": "$0$30USD for the first month$0$30USD for the first month$0 $30"
+    },
+    {
+      "price": "Save $70 by paying annually",
+      "section": "Launch",
+      "context": "$0$30USD for the first month$0$30USD for the first month$0 $30Save $70 by paying annually"
+    },
+    {
+      "price": "+ 1 additional site / $30 USD / month",
+      "section": "Launch",
+      "context": "Additional site(s)+ 1 additional site / $30 USD / month"
+    },
+    {
+      "price": "+ 20GB / $20 USD / month",
+      "section": "Launch",
+      "context": "Additional disk space+ 20GB / $20 USD / month"
+    },
+    {
+      "price": "Pay $0 today, $350 after the first month",
+      "section": "Launch",
+      "context": "Pay $0 today, $350 after the first monthStart for free"
+    },
+    {
+      "price": "$340",
+      "section": "STARTING AT",
+      "context": "$340 USD month $340 $284 USD month $284"
+    },
+    {
+      "price": "$340",
+      "section": "STARTING AT",
+      "context": "$340 USD month $340 $284 USD month $284 Save more by paying annually!"
+    },
+    {
+      "price": "$284",
+      "section": "STARTING AT",
+      "context": "$340 USD month $340 $284 USD month $284"
+    },
+    {
+      "price": "$284",
+      "section": "STARTING AT",
+      "context": "$340 USD month $340 $284 USD month $284 Save more by paying annually!"
+    },
+    {
+      "price": "Up to $10,000 in hosting credits for eligible agencies",
+      "section": "AGENCY EXCLUSIVE BENEFITS",
+      "context": "Examples of the agency-exclusive benefits: Up to $10,000 in hosting credits for eligible agencies"
+    },
+    {
+      "price": "$500",
+      "section": "STARTING AT",
+      "context": "$500 USD month $500 $500 USD month $500"
+    },
+    {
+      "price": "$300+ value included in all plans",
+      "section": "Business",
+      "context": "$300+ value included in all plans Talk to sales"
+    },
+    {
+      "price": "$35",
+      "section": null,
+      "context": "$35 USD month $30 USD month $350 billed annually 1st month free + Save $70"
+    },
+    {
+      "price": "$30",
+      "section": null,
+      "context": "$35 USD month $30 USD month $350 billed annually 1st month free + Save $70"
+    },
+    {
+      "price": "$350 billed annually",
+      "section": null,
+      "context": "$35 USD month $30 USD month $350 billed annually 1st month free + Save $70"
+    },
+    {
+      "price": "1st month free + Save $70",
+      "section": null,
+      "context": "$35 USD month $30 USD month $350 billed annually 1st month free + Save $70"
+    },
+    {
+      "price": "$50",
+      "section": null,
+      "context": "$50 USD month $42 USD month $500 billed annually Save $100"
+    },
+    {
+      "price": "$42",
+      "section": null,
+      "context": "$50 USD month $42 USD month $500 billed annually Save $100"
+    },
+    {
+      "price": "$500 billed annually",
+      "section": null,
+      "context": "$50 USD month $42 USD month $500 billed annually Save $100"
+    },
+    {
+      "price": "Save $100",
+      "section": null,
+      "context": "$50 USD month $42 USD month $500 billed annually Save $100"
+    },
+    {
+      "price": "$90",
+      "section": null,
+      "context": "$90 USD month $75 USD month $900 billed annually Save $180"
+    },
+    {
+      "price": "$75",
+      "section": null,
+      "context": "$90 USD month $75 USD month $900 billed annually Save $180"
+    },
+    {
+      "price": "$900 billed annually",
+      "section": null,
+      "context": "$90 USD month $75 USD month $900 billed annually Save $180"
+    },
+    {
+      "price": "Save $180",
+      "section": null,
+      "context": "$90 USD month $75 USD month $900 billed annually Save $180"
+    },
+    {
+      "price": "$170",
+      "section": null,
+      "context": "$170 USD month $142 USD month $1,700 billed annually Save $340"
+    },
+    {
+      "price": "$142",
+      "section": null,
+      "context": "$170 USD month $142 USD month $1,700 billed annually Save $340"
+    },
+    {
+      "price": "$1,700 billed annually",
+      "section": null,
+      "context": "$170 USD month $142 USD month $1,700 billed annually Save $340"
+    },
+    {
+      "price": "Save $340",
+      "section": null,
+      "context": "$170 USD month $142 USD month $1,700 billed annually Save $340"
+    },
+    {
+      "price": "$290",
+      "section": null,
+      "context": "$290 USD month $242 USD month $2,900 billed annually Save $580"
+    },
+    {
+      "price": "$242",
+      "section": null,
+      "context": "$290 USD month $242 USD month $2,900 billed annually Save $580"
+    },
+    {
+      "price": "$2,900 billed annually",
+      "section": null,
+      "context": "$290 USD month $242 USD month $2,900 billed annually Save $580"
+    },
+    {
+      "price": "Save $580",
+      "section": null,
+      "context": "$290 USD month $242 USD month $2,900 billed annually Save $580"
+    },
+    {
+      "price": "$375",
+      "section": null,
+      "context": "$375 USD month $313 USD month $3,750 billed annually Save $750"
+    },
+    {
+      "price": "$313",
+      "section": null,
+      "context": "$375 USD month $313 USD month $3,750 billed annually Save $750"
+    },
+    {
+      "price": "$3,750 billed annually",
+      "section": null,
+      "context": "$375 USD month $313 USD month $3,750 billed annually Save $750"
+    },
+    {
+      "price": "Save $750",
+      "section": null,
+      "context": "$375 USD month $313 USD month $3,750 billed annually Save $750"
+    },
+    {
+      "price": "$70",
+      "section": null,
+      "context": "$70 USD month $59 USD month $700 billed annually"
+    },
+    {
+      "price": "$59",
+      "section": null,
+      "context": "$70 USD month $59 USD month $700 billed annually"
+    },
+    {
+      "price": "$700 billed annually",
+      "section": null,
+      "context": "$70 USD month $59 USD month $700 billed annually"
+    },
+    {
+      "price": "1st month free + Save $140",
+      "section": null,
+      "context": "$70 USD month $59 USD month $700 billed annually"
+    },
+    {
+      "price": "$70",
+      "section": null,
+      "context": "$70 USD month $59 USD month $700 billed annually 1st month free + Save $140"
+    },
+    {
+      "price": "$59",
+      "section": null,
+      "context": "$70 USD month $59 USD month $700 billed annually 1st month free + Save $140"
+    },
+    {
+      "price": "$700 billed annually",
+      "section": null,
+      "context": "$70 USD month $59 USD month $700 billed annually 1st month free + Save $140"
+    },
+    {
+      "price": "1st month free + Save $140",
+      "section": null,
+      "context": "$70 USD month $59 USD month $700 billed annually 1st month free + Save $140"
+    },
+    {
+      "price": "$115",
+      "section": null,
+      "context": "$115 USD month $96 USD month $1,150 billed annually"
+    },
+    {
+      "price": "$96",
+      "section": null,
+      "context": "$115 USD month $96 USD month $1,150 billed annually"
+    },
+    {
+      "price": "$1,150 billed annually",
+      "section": null,
+      "context": "$115 USD month $96 USD month $1,150 billed annually"
+    },
+    {
+      "price": "Save $230",
+      "section": null,
+      "context": "$115 USD month $96 USD month $1,150 billed annually"
+    },
+    {
+      "price": "$115",
+      "section": null,
+      "context": "$115 USD month $96 USD month $1,150 billed annually Save $230"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "BUSINESS PLANS",
+        "First month free Single 20GB",
+        "First month free Single 35k",
+        "Single 40GB",
+        "Single 65k",
+        "Single 65GB",
+        "Single 125k",
+        "Single 125GB",
+        "Single 315k",
+        "Single 250GB",
+        "Single 500k",
+        "Single 500GB",
+        "Single 750k",
+        "FIRST MONTH FREE WP 2",
+        "First month free WP 2",
+        "WP 5",
+        "WP 5",
+        "WP 10",
+        "WP 10",
+        "WP 20",
+        "WP 20",
+        "WP 40",
+        "WP 40"
+      ],
+      [
+        "PRICE",
+        "$35 USD month $30 USD month $350 billed annually 1st month free + Save $70",
+        "$35 USD month $30 USD month $350 billed annually 1st month free + Save $70",
+        "$50 USD month $42 USD month $500 billed annually Save $100",
+        "$50 USD month $42 USD month $500 billed annually Save $100",
+        "$90 USD month $75 USD month $900 billed annually Save $180",
+        "$90 USD month $75 USD month $900 billed annually Save $180",
+        "$170 USD month $142 USD month $1,700 billed annually Save $340",
+        "$170 USD month $142 USD month $1,700 billed annually Save $340",
+        "$290 USD month $242 USD month $2,900 billed annually Save $580",
+        "$290 USD month $242 USD month $2,900 billed annually Save $580",
+        "$375 USD month $313 USD month $3,750 billed annually Save $750",
+        "$375 USD month $313 USD month $3,750 billed annually Save $750",
+        "$70 USD month $59 USD month $700 billed annually",
+        "$70 USD month $59 USD month $700 billed annually 1st month free + Save $140",
+        "$115 USD month $96 USD month $1,150 billed annually",
+        "$115 USD month $96 USD month $1,150 billed annually Save $230",
+        "$225 USD month $188 USD month $2,250 billed annually",
+        "$225 USD month $188 USD month $2,250 billed annually Save $450",
+        "$340 USD month $284 USD month $3,400 billed annually",
+        "$340 USD month $284 USD month $3,400 billed annually Save $680",
+        "$450 USD month $375 USD month $4,500 billed annually",
+        "$450 USD month $375 USD month $4,500 billed annually Save $900"
+      ],
+      [
+        "Start for free",
+        "Start for free",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Start for free",
+        "Start for free",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup"
+      ],
+      [
+        "Resources WordPress installs 2 5 10 20 40 Monthly visits No No No No No Server bandwidth 40GB 65GB 125GB 250GB 500GB Storage space 20GB 30GB 40GB 50GB 60GB CDN bandwidth 250GB 500GB 750GB 1,000GB 1,500GB Recommended for ecommerce / membership sites No Yes Yes Yes Yes Yes Yes Yes Yes",
+        "WordPress installs",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "2",
+        "5",
+        "5",
+        "10",
+        "10",
+        "20",
+        "20",
+        "40",
+        "40",
+        "Monthly visits",
+        "No",
+        "35,000",
+        "No",
+        "65,000",
+        "No",
+        "125,000",
+        "No",
+        "315,000",
+        "No",
+        "500,000",
+        "No",
+        "750,000",
+        "No",
+        "70,000",
+        "No",
+        "125,000",
+        "No",
+        "315,000",
+        "No",
+        "500,000",
+        "No",
+        "750,000",
+        "Server bandwidth",
+        "20GB",
+        "No",
+        "40GB",
+        "No",
+        "65GB",
+        "No",
+        "125GB",
+        "No",
+        "250GB",
+        "No",
+        "500GB",
+        "No",
+        "40GB",
+        "No",
+        "65GB",
+        "No",
+        "125GB",
+        "No",
+        "250GB",
+        "No",
+        "500GB",
+        "No",
+        "Storage space",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "15GB",
+        "15GB",
+        "15GB",
+        "15GB",
+        "20GB",
+        "20GB",
+        "30GB",
+        "30GB",
+        "40GB",
+        "40GB",
+        "50GB",
+        "50GB",
+        "60GB",
+        "60GB",
+        "CDN bandwidth",
+        "125GB",
+        "125GB",
+        "250GB",
+        "250GB",
+        "500GB",
+        "500GB",
+        "750GB",
+        "750GB",
+        "1,000GB",
+        "1,000GB",
+        "1,500GB",
+        "1,500GB",
+        "250GB",
+        "250GB",
+        "500GB",
+        "500GB",
+        "750GB",
+        "750GB",
+        "1,000GB",
+        "1,000GB",
+        "1,500GB",
+        "1,500GB",
+        "Recommended for ecommerce / membership sites",
+        "No",
+        "No",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "No",
+        "No",
+        "Yes Yes",
+        "YesYes",
+        "Yes Yes",
+        "YesYes",
+        "Yes Yes",
+        "YesYes",
+        "Yes Yes",
+        "YesYes"
+      ],
+      [
+        "WordPress installs",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "2",
+        "5",
+        "5",
+        "10",
+        "10",
+        "20",
+        "20",
+        "40",
+        "40"
+      ],
+      [
+        "Monthly visits",
+        "No",
+        "35,000",
+        "No",
+        "65,000",
+        "No",
+        "125,000",
+        "No",
+        "315,000",
+        "No",
+        "500,000",
+        "No",
+        "750,000",
+        "No",
+        "70,000",
+        "No",
+        "125,000",
+        "No",
+        "315,000",
+        "No",
+        "500,000",
+        "No",
+        "750,000"
+      ],
+      [
+        "Server bandwidth",
+        "20GB",
+        "No",
+        "40GB",
+        "No",
+        "65GB",
+        "No",
+        "125GB",
+        "No",
+        "250GB",
+        "No",
+        "500GB",
+        "No",
+        "40GB",
+        "No",
+        "65GB",
+        "No",
+        "125GB",
+        "No",
+        "250GB",
+        "No",
+        "500GB",
+        "No"
+      ],
+      [
+        "Storage space",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "15GB",
+        "15GB",
+        "15GB",
+        "15GB",
+        "20GB",
+        "20GB",
+        "30GB",
+        "30GB",
+        "40GB",
+        "40GB",
+        "50GB",
+        "50GB",
+        "60GB",
+        "60GB"
+      ],
+      [
+        "CDN bandwidth",
+        "125GB",
+        "125GB",
+        "250GB",
+        "250GB",
+        "500GB",
+        "500GB",
+        "750GB",
+        "750GB",
+        "1,000GB",
+        "1,000GB",
+        "1,500GB",
+        "1,500GB",
+        "250GB",
+        "250GB",
+        "500GB",
+        "500GB",
+        "750GB",
+        "750GB",
+        "1,000GB",
+        "1,000GB",
+        "1,500GB",
+        "1,500GB"
+      ],
+      [
+        "Recommended for ecommerce / membership sites",
+        "No",
+        "No",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "No",
+        "No",
+        "Yes Yes",
+        "YesYes",
+        "Yes Yes",
+        "YesYes",
+        "Yes Yes",
+        "YesYes",
+        "Yes Yes",
+        "YesYes"
+      ]
+    ],
+    [
+      [
+        "WordPress installs",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "2",
+        "5",
+        "5",
+        "10",
+        "10",
+        "20",
+        "20",
+        "40",
+        "40"
+      ],
+      [
+        "Monthly visits",
+        "No",
+        "35,000",
+        "No",
+        "65,000",
+        "No",
+        "125,000",
+        "No",
+        "315,000",
+        "No",
+        "500,000",
+        "No",
+        "750,000",
+        "No",
+        "70,000",
+        "No",
+        "125,000",
+        "No",
+        "315,000",
+        "No",
+        "500,000",
+        "No",
+        "750,000"
+      ],
+      [
+        "Server bandwidth",
+        "20GB",
+        "No",
+        "40GB",
+        "No",
+        "65GB",
+        "No",
+        "125GB",
+        "No",
+        "250GB",
+        "No",
+        "500GB",
+        "No",
+        "40GB",
+        "No",
+        "65GB",
+        "No",
+        "125GB",
+        "No",
+        "250GB",
+        "No",
+        "500GB",
+        "No"
+      ],
+      [
+        "Storage space",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "10GB",
+        "15GB",
+        "15GB",
+        "15GB",
+        "15GB",
+        "20GB",
+        "20GB",
+        "30GB",
+        "30GB",
+        "40GB",
+        "40GB",
+        "50GB",
+        "50GB",
+        "60GB",
+        "60GB"
+      ],
+      [
+        "CDN bandwidth",
+        "125GB",
+        "125GB",
+        "250GB",
+        "250GB",
+        "500GB",
+        "500GB",
+        "750GB",
+        "750GB",
+        "1,000GB",
+        "1,000GB",
+        "1,500GB",
+        "1,500GB",
+        "250GB",
+        "250GB",
+        "500GB",
+        "500GB",
+        "750GB",
+        "750GB",
+        "1,000GB",
+        "1,000GB",
+        "1,500GB",
+        "1,500GB"
+      ],
+      [
+        "Recommended for ecommerce / membership sites",
+        "No",
+        "No",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "No",
+        "No",
+        "Yes Yes",
+        "YesYes",
+        "Yes Yes",
+        "YesYes",
+        "Yes Yes",
+        "YesYes",
+        "Yes Yes",
+        "YesYes"
+      ]
+    ],
+    [
+      [
+        "Business plans",
+        "First month free Launch",
+        "Launch Plus",
+        "Build",
+        "Expand",
+        "Scale",
+        "Lead"
+      ],
+      [
+        "Price",
+        "$35 USD month $30 USD month $350 billed annually 1st month free + Save $70",
+        "$59 USD month $50 USD month $590 billed annually Save $118",
+        "$69 USD month $58 USD month $690 billed annually Save $138",
+        "$99 USD month $83 USD month $990 billed annually Save $198",
+        "$169 USD month $141 USD month $1,690 billed annually Save $338",
+        "$299 USD month $250 USD month $2,990 billed annually Save $598"
+      ],
+      [
+        "Start for free",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup",
+        "Signup"
+      ],
+      [
+        "Resources WordPress installs 1 1 2 5 10 20 Estimated monthly visits 75,000 125,000 200,000 350,000 650,000 1,500,000 Server bandwidth 15GB 25GB 40GB 65GB 125GB 275GB Storage space 15GB 25GB 30GB 40GB 50GB 60GB CDN bandwidth 125GB 250GB 250GB 500GB 750GB 1,000GB Recommended for ecommerce / membership sites YesYes YesYes YesYes YesYes YesYes YesYes",
+        "WordPress installs",
+        "1",
+        "1",
+        "2",
+        "5",
+        "10",
+        "20",
+        "Estimated monthly visits",
+        "75,000",
+        "125,000",
+        "200,000",
+        "350,000",
+        "650,000",
+        "1,500,000",
+        "Server bandwidth",
+        "15GB",
+        "25GB",
+        "40GB",
+        "65GB",
+        "125GB",
+        "275GB",
+        "Storage space",
+        "15GB",
+        "25GB",
+        "30GB",
+        "40GB",
+        "50GB",
+        "60GB",
+        "CDN bandwidth",
+        "125GB",
+        "250GB",
+        "250GB",
+        "500GB",
+        "750GB",
+        "1,000GB",
+        "Recommended for ecommerce / membership sites",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "WordPress installs",
+        "1",
+        "1",
+        "2",
+        "5",
+        "10",
+        "20"
+      ],
+      [
+        "Estimated monthly visits",
+        "75,000",
+        "125,000",
+        "200,000",
+        "350,000",
+        "650,000",
+        "1,500,000"
+      ],
+      [
+        "Server bandwidth",
+        "15GB",
+        "25GB",
+        "40GB",
+        "65GB",
+        "125GB",
+        "275GB"
+      ],
+      [
+        "Storage space",
+        "15GB",
+        "25GB",
+        "30GB",
+        "40GB",
+        "50GB",
+        "60GB"
+      ],
+      [
+        "CDN bandwidth",
+        "125GB",
+        "250GB",
+        "250GB",
+        "500GB",
+        "750GB",
+        "1,000GB"
+      ],
+      [
+        "Recommended for ecommerce / membership sites",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Performance 99.9% uptime guaranteed YesYes YesYes YesYes YesYes YesYes YesYes Continuous MySQL database optimization YesYes YesYes YesYes YesYes YesYes YesYes Built-in APM Tool YesYes YesYes YesYes YesYes YesYes YesYes",
+        "99.9% uptime guaranteed",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Continuous MySQL database optimization",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Built-in APM Tool",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "99.9% uptime guaranteed",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Continuous MySQL database optimization",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Built-in APM Tool",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Security Bot Protection YesYes YesYes YesYes YesYes YesYes YesYes Vulnerability Protection YesYes YesYes YesYes YesYes YesYes YesYes Free SSL certificates with wildcard support YesYes YesYes YesYes YesYes YesYes YesYes Fully managed WAF with DDoS protection YesYes YesYes YesYes YesYes YesYes YesYes Free malware removal YesYes YesYes YesYes YesYes YesYes YesYes SAML SSO and Just-in-Time Provisioning YesYes YesYes YesYes YesYes YesYes YesYes",
+        "Bot Protection",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Vulnerability Protection",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Free SSL certificates with wildcard support",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Fully managed WAF with DDoS protection",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Free malware removal",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "SAML SSO and Just-in-Time Provisioning",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Bot Protection",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Vulnerability Protection",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Free SSL certificates with wildcard support",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Fully managed WAF with DDoS protection",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Free malware removal",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "SAML SSO and Just-in-Time Provisioning",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Site setup and tools Unlimited migrations YesYes YesYes YesYes YesYes YesYes YesYes Free one-click staging environments YesYes YesYes YesYes YesYes YesYes YesYes Multisite support No YesYes YesYes YesYes YesYes YesYes Kinsta API YesYes YesYes YesYes YesYes YesYes YesYes Site cloning No No YesYes YesYes YesYes YesYes Backup Retention 14 days 14 days 14 days 14 days 14 days 14 days Easy site transfer No No YesYes YesYes YesYes YesYes",
+        "Unlimited migrations",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Free one-click staging environments",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Multisite support",
+        "No",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Kinsta API",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Site cloning",
+        "No",
+        "No",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Backup Retention",
+        "14 days",
+        "14 days",
+        "14 days",
+        "14 days",
+        "14 days",
+        "14 days",
+        "Easy site transfer",
+        "No",
+        "No",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Unlimited migrations",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Free one-click staging environments",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Multisite support",
+        "No",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Kinsta API",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Site cloning",
+        "No",
+        "No",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Backup Retention",
+        "14 days",
+        "14 days",
+        "14 days",
+        "14 days",
+        "14 days",
+        "14 days"
+      ],
+      [
+        "Easy site transfer",
+        "No",
+        "No",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Support Account managers No No No No YesYes YesYes Unlimited users and flexible access management YesYes YesYes YesYes YesYes YesYes YesYes Expert support YesYes YesYes YesYes YesYes YesYes YesYes",
+        "Account managers",
+        "No",
+        "No",
+        "No",
+        "No",
+        "YesYes",
+        "YesYes",
+        "Unlimited users and flexible access management",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "Expert support",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Account managers",
+        "No",
+        "No",
+        "No",
+        "No",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Unlimited users and flexible access management",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Expert support",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ]
+    ],
+    [
+      [
+        "WordPress installs",
+        "1",
+        "1",
+        "2",
+        "5",
+        "10",
+        "20"
+      ],
+      [
+        "Estimated monthly visits",
+        "75,000",
+        "125,000",
+        "200,000",
+        "350,000",
+        "650,000",
+        "1,500,000"
+      ],
+      [
+        "Server bandwidth",
+        "15GB",
+        "25GB",
+        "40GB",
+        "65GB",
+        "125GB",
+        "275GB"
+      ],
+      [
+        "Storage space",
+        "15GB",
+        "25GB",
+        "30GB",
+        "40GB",
+        "50GB",
+        "60GB"
+      ],
+      [
+        "CDN bandwidth",
+        "125GB",
+        "250GB",
+        "250GB",
+        "500GB",
+        "750GB",
+        "1,000GB"
+      ],
+      [
+        "Recommended for ecommerce / membership sites",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ]
+    ],
+    [
+      [
+        "99.9% uptime guaranteed",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Continuous MySQL database optimization",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Built-in APM Tool",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ]
+    ],
+    [
+      [
+        "Bot Protection",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Vulnerability Protection",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Free SSL certificates with wildcard support",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Fully managed WAF with DDoS protection",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "Free malware removal",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ],
+      [
+        "SAML SSO and Just-in-Time Provisioning",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes",
+        "YesYes"
+      ]
+    ]
+  ],
+  "offers": [
+    "Save $70 by paying annually",
+    "Save more by paying annually!",
+    "1st month free + Save $70",
+    "Save $100",
+    "Save $180",
+    "Save $340",
+    "Save $580",
+    "Save $750",
+    "1st month free + Save $140",
+    "Save $230",
+    "Save $450",
+    "Save $680",
+    "Save $900",
+    "Save $118",
+    "Save $138"
+  ],
+  "specs": [
+    {
+      "label": "Storage",
+      "values": [
+        "10 GB",
+        "500 GB"
+      ]
+    },
+    {
+      "label": "Transfer",
+      "values": [
+        "20 GB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/kinsta/home.jpg",
+    "logo": "media/providers/kinsta/logo.svg",
+    "ogImage": "media/providers/kinsta/og.jpg",
+    "pricingScreenshot": "media/providers/kinsta/pricing.jpg"
+  },
+  "bodySample": "Skip to content Kinsta® Platform Solutions Pricing Resources Contact Search Login Try for free Hosting plans that scale with you Select the plan interval to view Monthly Annual 2 months free Business SINGLE 20GB $0 $30 USD for the first month $0 $30 Save $70 by paying annually CONFIGURE YOUR PLAN Number of sites One Multiple Billing based on Bandwidth Visits Resources WordPress installs 1 WordPress install Server bandwidth 20GB bandwidth / month Storage space 10GB storage CDN bandwidth 125GB CDN Bandwidth / month Backup Retention 14 days backup retention Unlimited migrations Unlimited free migrations Expert support 24/7 human support in 8 languages Additional site(s) + 1 additional site / $30 USD / month – + Additional disk space + 20GB / $20 USD / month – + Pay $0 today, $350 after the first month Start for free Compare features Agency STARTING AT $340 USD month $340 $284 USD month $284 Save more by paying annually! AGENCY EXCLUSIVE BENEFITS Examples of the agency-exclusive benefits: Up to $10,000 in hosting credits for eligible agencies Free hosting for your agency site Listing in our Agency Directory Unbranded WordPress admin experience Access to account management Designed for "
+}

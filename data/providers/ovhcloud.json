@@ -1,0 +1,282 @@
+{
+  "id": "ovhcloud",
+  "name": "OVHcloud",
+  "url": "https://www.ovhcloud.com",
+  "types": [
+    "shared",
+    "vps",
+    "cloud",
+    "dedicated",
+    "domain"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:37:56.840Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://www.ovhcloud.com/en/web-hosting/",
+  "finalUrl": "https://www.ovhcloud.com/en/web-hosting/",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Web Hosting + Free Domain Name 1 Year! | OVHcloud Worldwide",
+    "description": "Host your website, online store or blog at the best price with OVHcloud. 500 GB space・4 databases・Email + Domain name included",
+    "canonical": "https://www.ovhcloud.com/en/web-hosting/"
+  },
+  "headings": {
+    "h1": [
+      "Web hosting"
+    ],
+    "h2": [
+      "Comprehensive packs adapted to all your web projects",
+      "Single hosting with multiple options",
+      "Quick loading websites every time",
+      "Security at every level",
+      "Set up multiple websites on a single web hosting plan",
+      "Create a WordPress blog or website",
+      "Launch an online shop with PrestaShop",
+      "Set up multiple websites on a single web hosting plan",
+      "Create a WordPress blog or website",
+      "Launch an online shop with PrestaShop",
+      "Your entire online presence in one place",
+      "Your questions answered"
+    ]
+  },
+  "plans": [
+    {
+      "name": "Starter",
+      "price": "$1.89",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Websites 1",
+        "Email addresses 2",
+        "Disk space (SSD) 1 GB",
+        "Databases 1"
+      ],
+      "cta": null,
+      "rawText": "Starter Your website with WordPress pre-installed. $1.89 ex. taxes/month Order $22.68 ex. taxes for 12 months, then $37.08/year ex. taxes at renewal. Websites 1 Email addresses 2 Disk space (SSD) 1 GB Databases 1 × 250 MB 1-click modules WordPress Domain name ",
+      "source": "price-block"
+    },
+    {
+      "name": "Personal",
+      "price": "$3.59",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Websites 15",
+        "Email addresses 10",
+        "Disk space (SSD) 100 GB",
+        "Databases 5"
+      ],
+      "cta": null,
+      "rawText": "Personal Recommended Host several personal websites. $3.59 ex. taxes/month Order $43.08 ex. taxes for 12 months, then $85.08/year ex. taxes at renewal. Websites 15 Email addresses 10 Disk space (SSD) 100 GB Databases 5 × 1 GB 1-click modules WordPress, Joomla!",
+      "source": "price-block"
+    },
+    {
+      "name": "Startup",
+      "price": "$3.59",
+      "listPrice": null,
+      "billingPeriod": "yr",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Disk space (SSD)100 GB"
+      ],
+      "cta": null,
+      "rawText": "StartupSet up a professional business website.$3.59ex. taxes/monthOrder$43.08 ex. taxes for 12 months, then $85.08/year ex. taxes at renewal.Websites15Email addresses10Disk space (SSD)100 GBvCoresUp to 1RAMUp to 1 GBDatabases5 × 1 GBSSH and multi-FTP—Not inclu",
+      "source": "price-block"
+    },
+    {
+      "name": "Pro",
+      "price": "$2.39",
+      "listPrice": null,
+      "billingPeriod": "yr",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Disk space (SSD)250 GB"
+      ],
+      "cta": null,
+      "rawText": "ProRecommendedHost your professional websites with developer access.$2.39ex. taxes/monthOrder$28.68 ex. taxes for 12 months, then $141.48/year ex. taxes at renewal.Websites100Email addresses100Disk space (SSD)250 GBvCores1RAM2 GBDatabases10 × 2 GBSSH and multi",
+      "source": "price-block"
+    },
+    {
+      "name": "Performance plans",
+      "price": "$8.29",
+      "listPrice": null,
+      "billingPeriod": "yr",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Disk space (SSD)500 GB"
+      ],
+      "cta": null,
+      "rawText": "Performance plansBoost your high-traffic websites and online shops.$8.29ex. taxes/monthOrder$99.48 ex. taxes for 12 months, then $283.08/year ex. taxes at renewal.Websites150Email addresses1,000Disk space (SSD)500 GBvCores2RAM4 GBDatabases20 × 2 GBSSH and mult",
+      "source": "price-block"
+    },
+    {
+      "name": "Performance plans",
+      "price": "$2.79/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Disk space (SSD)500 GB"
+      ],
+      "cta": null,
+      "rawText": "Websites150Email addresses1,000Disk space (SSD)500 GBvCores2RAM4 GBDatabases20 × 2 GBSSH and multi-FTPIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Cloud Database$7.69/monthIncluded",
+      "source": "price-block"
+    },
+    {
+      "name": "Performance plans",
+      "price": "$7.69/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Disk space (SSD)500 GB"
+      ],
+      "cta": null,
+      "rawText": "Websites150Email addresses1,000Disk space (SSD)500 GBvCores2RAM4 GBDatabases20 × 2 GBSSH and multi-FTPIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Cloud Database$7.69/monthIncluded",
+      "source": "price-block"
+    },
+    {
+      "name": "Agency",
+      "price": "$15.39",
+      "listPrice": null,
+      "billingPeriod": "yr",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": null,
+      "rawText": "12 months24 months48 months$15.39ex. taxes/monthOrder$184.68 ex. taxes for 12 months, then $553.08/year ex. taxes at renewal.WebsitesUnlimitedEmail addresses1,000SSLUnlimitedAutomatic backupsIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Clo",
+      "source": "price-block"
+    },
+    {
+      "name": "Agency",
+      "price": "$2.79/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": null,
+      "rawText": "WebsitesUnlimitedEmail addresses1,000SSLUnlimitedAutomatic backupsIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Cloud Database$7.69/monthIncluded",
+      "source": "price-block"
+    },
+    {
+      "name": "Agency",
+      "price": "$7.69/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": null,
+      "rawText": "WebsitesUnlimitedEmail addresses1,000SSLUnlimitedAutomatic backupsIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Cloud Database$7.69/monthIncluded",
+      "source": "price-block"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$1.89",
+      "section": "Starter",
+      "context": "Starter Your website with WordPress pre-installed. $1.89 ex. taxes/month Order $22.68 ex. taxes for 12 months, then $37.08/year ex. taxes at renewal. Websites 1 Email addresses 2 Disk space (SSD) 1 GB Databases 1 × 250 MB 1-click modules WordPress Domain name "
+    },
+    {
+      "price": "$22.68 ex. taxes for 12 months, then $37.08/year ex. taxes at renewal.",
+      "section": "Starter",
+      "context": "Starter Your website with WordPress pre-installed. $1.89 ex. taxes/month Order $22.68 ex. taxes for 12 months, then $37.08/year ex. taxes at renewal. Websites 1 Email addresses 2 Disk space (SSD) 1 GB Databases 1 × 250 MB 1-click modules WordPress Domain name "
+    },
+    {
+      "price": "$3.59",
+      "section": "Personal",
+      "context": "Personal Recommended Host several personal websites. $3.59 ex. taxes/month Order $43.08 ex. taxes for 12 months, then $85.08/year ex. taxes at renewal. Websites 15 Email addresses 10 Disk space (SSD) 100 GB Databases 5 × 1 GB 1-click modules WordPress, Joomla!"
+    },
+    {
+      "price": "$43.08 ex. taxes for 12 months, then $85.08/year ex. taxes at renewal.",
+      "section": "Personal",
+      "context": "Personal Recommended Host several personal websites. $3.59 ex. taxes/month Order $43.08 ex. taxes for 12 months, then $85.08/year ex. taxes at renewal. Websites 15 Email addresses 10 Disk space (SSD) 100 GB Databases 5 × 1 GB 1-click modules WordPress, Joomla!"
+    },
+    {
+      "price": "$3.59",
+      "section": "Startup",
+      "context": "StartupSet up a professional business website.$3.59ex. taxes/monthOrder$43.08 ex. taxes for 12 months, then $85.08/year ex. taxes at renewal.Websites15Email addresses10Disk space (SSD)100 GBvCoresUp to 1RAMUp to 1 GBDatabases5 × 1 GBSSH and multi-FTP—Not inclu"
+    },
+    {
+      "price": "$43.08 ex. taxes for 12 months, then $85.08/year ex. taxes at renewal.",
+      "section": "Startup",
+      "context": "StartupSet up a professional business website.$3.59ex. taxes/monthOrder$43.08 ex. taxes for 12 months, then $85.08/year ex. taxes at renewal.Websites15Email addresses10Disk space (SSD)100 GBvCoresUp to 1RAMUp to 1 GBDatabases5 × 1 GBSSH and multi-FTP—Not inclu"
+    },
+    {
+      "price": "$2.39",
+      "section": "Pro",
+      "context": "ProRecommendedHost your professional websites with developer access.$2.39ex. taxes/monthOrder$28.68 ex. taxes for 12 months, then $141.48/year ex. taxes at renewal.Websites100Email addresses100Disk space (SSD)250 GBvCores1RAM2 GBDatabases10 × 2 GBSSH and multi"
+    },
+    {
+      "price": "$8.29",
+      "section": "Performance plans",
+      "context": "Performance plansBoost your high-traffic websites and online shops.$8.29ex. taxes/monthOrder$99.48 ex. taxes for 12 months, then $283.08/year ex. taxes at renewal.Websites150Email addresses1,000Disk space (SSD)500 GBvCores2RAM4 GBDatabases20 × 2 GBSSH and mult"
+    },
+    {
+      "price": "$2.79/month",
+      "section": "Performance plans",
+      "context": "Websites150Email addresses1,000Disk space (SSD)500 GBvCores2RAM4 GBDatabases20 × 2 GBSSH and multi-FTPIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Cloud Database$7.69/monthIncluded"
+    },
+    {
+      "price": "$7.69/month",
+      "section": "Performance plans",
+      "context": "Websites150Email addresses1,000Disk space (SSD)500 GBvCores2RAM4 GBDatabases20 × 2 GBSSH and multi-FTPIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Cloud Database$7.69/monthIncluded"
+    },
+    {
+      "price": "$15.39",
+      "section": "Agency",
+      "context": "12 months24 months48 months$15.39ex. taxes/monthOrder$184.68 ex. taxes for 12 months, then $553.08/year ex. taxes at renewal.WebsitesUnlimitedEmail addresses1,000SSLUnlimitedAutomatic backupsIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Clo"
+    },
+    {
+      "price": "$2.79/month",
+      "section": "Agency",
+      "context": "WebsitesUnlimitedEmail addresses1,000SSLUnlimitedAutomatic backupsIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Cloud Database$7.69/monthIncluded"
+    },
+    {
+      "price": "$7.69/month",
+      "section": "Agency",
+      "context": "WebsitesUnlimitedEmail addresses1,000SSLUnlimitedAutomatic backupsIncludedService continuityIncludedCDN Basic$2.79/monthIncludedWeb Cloud Database$7.69/monthIncluded"
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "save time and money"
+  ],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/ovhcloud/home.jpg",
+    "logo": "media/providers/ovhcloud/logo.webp",
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/ovhcloud/pricing.jpg"
+  },
+  "bodySample": "OVHcloud Webmail My customer account Contact Sales Support Home Domain name Web hosting Emails & collaborative solutions Web hosting Comprehensive packs adapted to all your web projects Search ​ Web hosting Eco , Personal projects Business - , Professional websites Web Agencies , Your clients' websites 12 months 24 months 48 months Starter Your website with WordPress pre-installed. $1.89 ex. taxes/month Order $22.68 ex. taxes for 12 months, then $37.08/year ex. taxes at renewal. Websites 1 Email addresses 2 Disk space (SSD) 1 GB Databases 1 × 250 MB 1-click modules WordPress Domain name free the first year[1] Included Git Included Personal Recommended Host several personal websites. $3.59 ex. taxes/month Order $43.08 ex. taxes for 12 months, then $85.08/year ex. taxes at renewal. Websites 15 Email addresses 10 Disk space (SSD) 100 GB Databases 5 × 1 GB 1-click modules WordPress, Joomla! Domain name free the first year[1] Included Git Included Included in every plan Unlimited traffic Automatic backups End-to-end security Unlimited SSL certificates Antivirus and antispam for your emails FTP access 99.9% observed availability Support by chat, email and telephone Single hosting with mu"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gcp",
+  "name": "Google Cloud",
+  "url": "https://cloud.google.com",
+  "types": [
+    "cloud",
+    "vps",
+    "platform",
+    "static"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:39:59.277Z",
+  "status": "partial",
+  "notes": [
+    "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+  ],
+  "pricingUrl": "https://cloud.google.com/pricing",
+  "finalUrl": "https://cloud.google.com/pricing",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Pricing Overview | Google Cloud",
+    "description": "With Google Cloud’s pay-as-you-go pricing, you only pay for the services you use. No upfront costs. No termination fees.",
+    "canonical": "https://cloud.google.com/pricing"
+  },
+  "headings": {
+    "h1": [
+      "Google Cloud pricing"
+    ],
+    "h2": []
+  },
+  "plans": [],
+  "priceBlocks": [
+    {
+      "price": "$300 in free credits",
+      "section": "Start running workloads for free",
+      "context": "Create an account to evaluate how Google Cloud products perform in real-world scenarios. New customers get $300 in free credits to run, test, and deploy workloads, including Google-recommended, pre-built solutions. All customers can use 20+ products for free, "
+    },
+    {
+      "price": "$300",
+      "section": "Start running workloads for free",
+      "context": "Start running workloads for free Create an account to evaluate how Google Cloud products perform in real-world scenarios. New customers get $300 in free credits to run, test, and deploy workloads, including Google-recommended, pre-built solutions. All customer"
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "Save up to 57% on workloads",
+    "save up to 57%",
+    "Save money with our transparent approach to pricing"
+  ],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/gcp/home.jpg",
+    "logo": "media/providers/gcp/logo.png",
+    "ogImage": "media/providers/gcp/og.png",
+    "pricingScreenshot": "media/providers/gcp/pricing.jpg"
+  },
+  "bodySample": "Google Cloud pricing Save money with Google Cloud’s transparent and innovative approach to pricing. Estimate your costs with our pricing calculator or contact us to get a quote for your organization. Request a quote Get started for free Start running workloads for free Create an account to evaluate how Google Cloud products perform in real-world scenarios. New customers get $300 in free credits to run, test, and deploy workloads, including Google-recommended, pre-built solutions. All customers can use 20+ products for free, up to monthly usage limits. $300 in free credits 20+ free products Only pay for what you use With Google Cloud’s pay-as-you-go pricing structure, you only pay for the services you use. No up-front fees. No termination charges. Pricing varies by product and usage—view detailed price list. Save up to 57% on workloads Google Cloud saves you money over other providers through automatic savings based on monthly usage and by pre-paying for resources at discounted rates. For example, save up to 57% with committed use discounts on Compute Engine resources like machine types or GPUs. 2:48 Gain visibility into current cost trends and forecasts Stay in control of your spen"
+}

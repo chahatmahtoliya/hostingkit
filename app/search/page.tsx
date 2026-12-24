@@ -1,49 +1,60 @@
+import PageHead from "@/components/PageHead";
 import Link from "next/link";
 import SearchBox from "@/components/SearchBox";
+import CheckLink from "@/components/CheckLink";
 import ProviderList from "@/components/Providers";
+import Rows, { type Row } from "@/components/Rows";
 import { search } from "@/lib/search";
 import { regions, types } from "@/lib/data";
+import { cats } from "@/lib/catalog";
 
 export const metadata = { title: "Search", robots: { index: false, follow: true } };
 
-function Links({ title, items }: { title: string; items: [string, string, string][] }) {
-  if (!items.length) return null;
-  return <section><h2>{title}</h2><ul className="links">{items.map(([name, summary, href]) => <li key={href}><Link href={href} prefetch={false}><b>{name}</b><span>{summary}</span></Link></li>)}</ul></section>;
-}
+const FEW = 5;
 
-export default async function Page({ searchParams }: { searchParams: Promise<{ q?: string | string[] }> }) {
-  const raw = (await searchParams).q;
-  const q = String((Array.isArray(raw) ? raw[0] : raw) || "").trim().slice(0, 200);
+export default async function Page({ searchParams }: { searchParams: Promise<{ q?: string | string[]; all?: string }> }) {
+  const params = await searchParams;
+  const q = String((Array.isArray(params.q) ? params.q[0] : params.q) || "").trim().slice(0, 200);
   const r = q ? search(q) : null;
   const total = r ? r.providers.length + r.guides.length + r.tools.length + r.terms.length + r.types.length : 0;
-  const understood = r ? [...r.types.map((t) => t.short), ...(r.region ? [`Location: ${regions[r.region]}`] : [])] : [];
-  const providers = r && r.providers.length > 0;
-  const side = r && r.types.length + r.terms.length + r.guides.length + r.tools.length > 0;
+  const understood = r ? [...r.types.map((t) => t.name), ...(r.region ? [`servers in ${regions[r.region]}`] : [])] : [];
+  // Buying words, a hosting type or a place mean hosting first; anything else means tools first.
+  const buying = !!r && r.providers.length > 0 && (r.buying || r.types.length > 0 || !!r.region || !r.tools.length);
+  const links = (title: string, items: Row[]) => items.length > 0 && <section key={title}><h2>{title}</h2><Rows two items={items} /></section>;
+
+  const hosting = r && r.providers.length > 0 && (
+    <section key="hosting">
+      <h2>Hosting</h2>
+      {r.types.map((t) => <p key={t.id}><Link href={`/providers/${t.id}`}>{t.name}</Link>: {t.line} Good for: {t.for}.</p>)}
+      <ProviderList list={params.all ? r.providers : [...r.providers].sort((a, b) => Number(!!b.affiliate) - Number(!!a.affiliate)).slice(0, FEW)} />
+      {!params.all && r.providers.length > FEW && <p className="more"><Link className="btn light" href={`/search?q=${encodeURIComponent(q)}&all=1`} scroll={false}>Show all {r.providers.length} providers</Link></p>}
+    </section>
+  );
+  const tools = r && links("Tools", r.tools.slice(0, 8).map((t) => ({ href: `/tools/${t.id}`, name: t.name, text: t.what })));
 
   return (
-    <div data-clarity-mask="true" className="wrap page">
-      <div className="results-top"><SearchBox big initial={q} /></div>
-      {!r ? (<><h1>Search the hub</h1><p>Type what you want to check, buy or understand, such as “SSL check”, “VPS in India” or “what is DNS”.</p></>)
-        : !total ? (<><h1>No results for “{q}”</h1><p>Check the spelling, or try a hosting type:</p><div className="chips">{types.map((t) => <Link key={t.id} href={`/providers/${t.id}`}>{t.short}</Link>)}</div></>)
-        : (<>
-          <h1>Results for “{q}”</h1>
-          {understood.length > 0 && <p className="understood">Showing {understood.map((u) => <b key={u}>{u}</b>)}</p>}
-          <div className={`split${providers && side ? "" : " one"}`}>
-            {providers && <section><h2>{r.buying ? "Where to buy" : "Providers"} <small>{r.providers.length}</small></h2><ProviderList list={r.providers} /></section>}
-            {side && (
-              <div className="side">
-                <Links title="Tools" items={r.tools.slice(0, 6).map((t) => [t.name, t.what, `/tools/${t.id}`])} />
-                {(r.types.length > 0 || r.terms.length > 0) && (
-                  <ul className="answers">
-                    {r.types.map((t) => <li key={t.id} className="answer" style={{ "--c": t.color } as React.CSSProperties}><h3>{t.name}</h3><p>{t.line} Good for: {t.for}.</p><Link href={`/providers/${t.id}`}>Browse {t.short} providers</Link></li>)}
-                    {r.terms.map(([term, def]) => <li key={term} className="answer"><h3>{term}</h3><p>{def}</p></li>)}
-                  </ul>
-                )}
-                <Links title="Guides" items={r.guides.slice(0, 4).map((g) => [g.title, g.summary, `/guides/${g.id}`])} />
-              </div>
-            )}
-          </div>
-        </>)}
+    <div data-clarity-mask="true">
+      <PageHead art="seo" title={q ? <>Results for “{q}”</> : "Search"}><SearchBox big initial={q} /></PageHead>
+      <div className="wrap page results">
+      {q && <CheckLink value={q} />}
+      {!r && <p>Type what you want to check, buy or understand, such as “SSL check”, “VPS in India” or “latency”.</p>}
+      {understood.length > 0 && <p>Understood as: {understood.join(", ")}.</p>}
+      {r && total > 0 && (
+        <>
+          {buying ? hosting : tools}
+          {links("Guides", r.guides.slice(0, 8).map((g) => ({ href: `/guides/${g.id}`, name: g.title, text: g.summary })))}
+          {r.terms.length > 0 && <section><h2>In plain words</h2><dl className="glossary">{r.terms.map(([term, def]) => <div key={term}><dt>{term}</dt><dd>{def}</dd></div>)}</dl></section>}
+          {buying ? tools : hosting}
+        </>
+      )}
+      {!total && (
+        <>
+          {q && <p>Nothing here matches that. Check the spelling, or browse:</p>}
+          <section><h2>Tools by subject</h2><Rows two items={Object.entries(cats).map(([k, v]) => ({ href: `/tools#${k}`, name: v }))} /></section>
+          <section><h2>Hosting by type</h2><Rows two items={types.map((t) => ({ href: `/providers/${t.id}`, name: t.name, text: t.line }))} /></section>
+        </>
+      )}
+      </div>
     </div>
   );
 }

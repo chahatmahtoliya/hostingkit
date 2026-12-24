@@ -1,0 +1,96 @@
+{
+  "id": "hetzner",
+  "name": "Hetzner",
+  "url": "https://www.hetzner.com",
+  "types": [
+    "vps",
+    "cloud",
+    "dedicated",
+    "colocation",
+    "shared",
+    "domain"
+  ],
+  "regions": [
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:37:41.491Z",
+  "status": "partial",
+  "notes": [
+    "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+  ],
+  "pricingUrl": "https://www.hetzner.com/cloud/",
+  "finalUrl": "https://www.hetzner.com/cloud/",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Cloud-hosting provider for developers & teams",
+    "description": "Cloud-hosting provider for developers & teams. Scalable cloud hosting services – join 1,000,000+ customers ✓ GDPR-compliant",
+    "canonical": "https://www.hetzner.com/cloud/"
+  },
+  "headings": {
+    "h1": [
+      "Affordable Cloud Hosting Services"
+    ],
+    "h2": [
+      "WHICH HETZNER CLOUD SERVER IS RIGHT FOR YOU?",
+      "THE COST CHECK FOR YOUR CLOUD SERVER",
+      "Everything you need, included.",
+      "IT'S SO EASY TO GET STARTED",
+      "Save time with one-click apps",
+      "DATA TRAFFIC IN PRICE COMPARISON: HOW TO SAVE ON TRAFFIC",
+      "LOCATIONS WORLDWIDE"
+    ]
+  },
+  "plans": [],
+  "priceBlocks": [
+    {
+      "price": "€ 5.99 per month, excl. VAT",
+      "section": null,
+      "context": "starting from max/mo."
+    },
+    {
+      "price": "€ 5.49 per month, excl. VAT",
+      "section": null,
+      "context": "starting from max/mo."
+    },
+    {
+      "price": "€ 36.99 per month, excl. VAT",
+      "section": null,
+      "context": "starting from max/mo."
+    },
+    {
+      "price": "€ 5.99 per month, excl. VAT",
+      "section": null,
+      "context": "starting from max/mo. € 5.99 per month, excl. VAT"
+    },
+    {
+      "price": "€ 5.49 per month, excl. VAT",
+      "section": null,
+      "context": "starting from max/mo. € 5.49 per month, excl. VAT"
+    },
+    {
+      "price": "€ 36.99 per month, excl. VAT",
+      "section": null,
+      "context": "starting from max/mo. € 36.99 per month, excl. VAT"
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "Save settings",
+    "Save money and do good for the planet with refurbished servers",
+    "Save time with one-click apps",
+    "Data traffic in price comparison: how to save on traffic"
+  ],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/hetzner/home.jpg",
+    "logo": "media/providers/hetzner/logo.svg",
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/hetzner/pricing.jpg"
+  },
+  "bodySample": "THIS WEBSITE USES COOKIES We want you to have the best possible user experience on our website. We use cookies to analyze how visitors like you use our website, so we can make improvements. And we use cookies to make sure that the website functions normally. For more info, see our privacy policy. You can edit your cookie settings there at any time. Allow all cookies Allow necessary cookies Ask AI AI Dedicated Cloud Storage Managed Services Resources We noticed you're browsing from a different part of the world. Switch to settings tailored to your location? yes no Cloud Affordable Cloud Hosting Services The cheap simple cloud solution that your demanding projects deserve. Easy to use, flexible, and secure. Create cloud instance Benefits of the Hetzner Cloud Price calculator Calculate cloud costs Made in Germany GDPR-compliant Features Networks, API etc. Simple to use Intuitive one-click apps WHICH HETZNER CLOUD SERVER IS RIGHT FOR YOU? Shared Resources Currently not available Perfect for test environments Cost-Optimized Extremely cost-effective Low CPU usage Medium traffic applications starting from max/mo. Explore this plan Best price-performance ratio Regular Performance Inexpensi"
+}

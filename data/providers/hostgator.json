@@ -1,0 +1,377 @@
+{
+  "id": "hostgator",
+  "name": "HostGator",
+  "url": "https://www.hostgator.com",
+  "types": [
+    "shared",
+    "wordpress",
+    "vps",
+    "dedicated",
+    "domain"
+  ],
+  "regions": [
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:35:31.080Z",
+  "status": "partial",
+  "notes": [
+    "home page returned 403"
+  ],
+  "pricingUrl": "https://www.hostgator.com/pricing",
+  "finalUrl": "https://www.hostgator.com/pricing",
+  "homeStatus": 403,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Hostgator Pricing | View the Cost of All Hosting Plans",
+    "description": "Compare hosting plans to see which is best for you. Learn about our VPS, Dedicated, Cloud, and WordPress Hosting plans.",
+    "canonical": "https://www.hostgator.com/pricing"
+  },
+  "headings": {
+    "h1": [
+      "Web hosting made easy."
+    ],
+    "h2": [
+      "Pricing Reflects A Discount On The First Invoice Only",
+      "Pricing Reflects A Discount On The First Invoice Only",
+      "Pricing Reflects A Discount On The First Invoice Only",
+      "Pricing Reflects A Discount On The First Invoice Only",
+      "Pricing Reflects A Discount On The First Invoice Only",
+      "Pricing Reflects A Discount On The First Invoice Only",
+      "Pricing Reflects A Discount On The First Invoice Only",
+      "24/7 support",
+      "Got questions? Well, we've got answers.",
+      "About Cookies"
+    ]
+  },
+  "plans": [
+    {
+      "name": "Hatchling Plan",
+      "price": "$3.75",
+      "listPrice": "$12.79",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$12.79"
+      ],
+      "badge": "Now % off!",
+      "tagline": "When you just need one site.",
+      "features": [
+        "Websites & Hosting",
+        "10 Websites",
+        "10 GB SSD Storage",
+        "Ideal for 40K visits/mo",
+        "30-day Money-Back Guarantee info_outline",
+        "Free Site Migration Tool info_outline",
+        "Free CDN - Cloudflare with Argo Routing",
+        "Managed WordPress Updates",
+        "24/7 Chat Support",
+        "Security",
+        "Free SSL- Let's Encrypt",
+        "Free Malware Scanning",
+        "Malware Detection & Removal",
+        "Web Application Firewall",
+        "DDoS Protection Included",
+        "Marketing",
+        "Yoast SEO - Free Plugin",
+        "Creative Mail - Email Marketing",
+        "Advanced",
+        "Static Content Caching"
+      ],
+      "cta": {
+        "text": "Choose Plan",
+        "href": "https://www.hostgator.com/checkout/web-hosting/domain-search?packageName=webHatchling&term=3y"
+      },
+      "rawText": "Hatchling Plan When you just need one site. Now 71% off! $3.75/mo* for Hatchling Plan For 36 month term Renews at $12.79/mo Choose Plan Websites & Hosting 10 Websites 10 GB SSD Storage Ideal for 40K visits/mo 30-day Money-Back Guarantee info_outline Free Domain 1st Year info_outline Free Site Migration Tool info_outline Free CDN - Cloudflare with Argo Routing Managed WordPress Updates 24/7 Chat Support Security Free SSL- Let's Encrypt Free Malware Scanning Malware Detection & Removal Web Application Firewall DDoS Protection Included Marketing Yoast SEO - Free Plugin Pro Email - Free Trial info"
+    },
+    {
+      "name": "Baby Plan",
+      "price": "$4.50",
+      "listPrice": "$18.89",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$18.89"
+      ],
+      "badge": "Now % off!",
+      "tagline": "Perfect for multiple sites.",
+      "features": [
+        "Websites & Hosting",
+        "20 Websites",
+        "20 GB SSD Storage",
+        "Ideal for 50K visits/mo",
+        "30-day Money-Back Guarantee info_outline",
+        "Free Site Migration Tool info_outline",
+        "Free CDN - Cloudflare with Argo Routing",
+        "Managed WordPress Updates",
+        "24/7 Chat & Phone Support",
+        "Security",
+        "Free SSL- Let's Encrypt",
+        "Free Malware Scanning",
+        "AI-Powered Malware Detection & Removal",
+        "Web Application Firewall",
+        "DDoS Protection Included",
+        "Marketing",
+        "Yoast SEO - Free Plugin",
+        "Creative Mail - Email Marketing",
+        "Advanced",
+        "Static Content Caching"
+      ],
+      "cta": {
+        "text": "Choose Plan",
+        "href": "https://www.hostgator.com/checkout/web-hosting/domain-search?packageName=webBaby&term=3y"
+      },
+      "rawText": "Baby Plan Perfect for multiple sites. Now 76% off! $4.50/mo* for Baby Plan For 36 month term Renews at $18.89/mo Choose Plan Websites & Hosting 20 Websites 20 GB SSD Storage Ideal for 50K visits/mo 30-day Money-Back Guarantee info_outline Free Domain 1st Year info_outline Free Site Migration Tool info_outline Free CDN - Cloudflare with Argo Routing Managed WordPress Updates 24/7 Chat & Phone Support Security Free SSL- Let's Encrypt Free Malware Scanning AI-Powered Malware Detection & Removal Web Application Firewall DDoS Protection Included Marketing Yoast SEO - Free Plugin Pro Email - Free Tr"
+    },
+    {
+      "name": "Business Plan",
+      "price": "$6.25",
+      "listPrice": "$25.29",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$25.29"
+      ],
+      "badge": "Now % off!",
+      "tagline": "Ideal for multiple sites needing storage, security, + backups.",
+      "features": [
+        "Websites & Hosting",
+        "50 Websites",
+        "50 GB SSD Storage",
+        "Ideal for 200K visits/mo",
+        "30-day Money-Back Guarantee info_outline",
+        "Free Site Migration Tool info_outline",
+        "Free CDN - Cloudflare with Argo Routing",
+        "Managed WordPress Updates",
+        "24/7 Chat & Phone Support",
+        "Security",
+        "Free SSL- Let's Encrypt",
+        "Free Malware Scanning",
+        "AI-Powered Malware Detection & Removal",
+        "Web Application Firewall",
+        "DDoS Protection Included",
+        "Domain Privacy- Free 1st year",
+        "Marketing",
+        "Yoast SEO - Free Plugin",
+        "Creative Mail - Email Marketing",
+        "Advanced"
+      ],
+      "cta": {
+        "text": "Choose Plan",
+        "href": "https://www.hostgator.com/checkout/web-hosting/domain-search?packageName=webBusiness&term=3y"
+      },
+      "rawText": "Business Plan Ideal for multiple sites needing storage, security, + backups. Now 75% off! $6.25/mo* for Business Plan For 36 month term Renews at $25.29/mo Choose Plan Websites & Hosting 50 Websites 50 GB SSD Storage Ideal for 200K visits/mo 30-day Money-Back Guarantee info_outline Free Domain 1st Year info_outline Free Site Migration Tool info_outline Free CDN - Cloudflare with Argo Routing Managed WordPress Updates 24/7 Chat & Phone Support Security Free SSL- Let's Encrypt Free Malware Scanning AI-Powered Malware Detection & Removal Web Application Firewall DDoS Protection Included Domain Pr"
+    },
+    {
+      "name": "Pro Plan",
+      "price": "$13.95",
+      "listPrice": "$33.89",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$33.89"
+      ],
+      "badge": "Now % off!",
+      "tagline": "Get more speed and processing power.",
+      "features": [
+        "Websites & Hosting",
+        "100 Websites",
+        "100 GB SSD Storage",
+        "Ideal for 400K visits/mo",
+        "30-day Money-Back Guarantee info_outline",
+        "Free Site Migration Tool info_outline",
+        "Free CDN - Cloudflare with Argo Routing",
+        "Managed WordPress Updates",
+        "24/7 Chat & Phone Support",
+        "Security",
+        "Free SSL- Let's Encrypt",
+        "Free Malware Scanning",
+        "AI-Powered Malware Detection & Removal",
+        "Web Application Firewall",
+        "DDoS Protection Included",
+        "Domain Privacy- Free 1st year",
+        "Marketing",
+        "Yoast SEO - Free Plugin",
+        "Creative Mail - Email Marketing",
+        "Advanced"
+      ],
+      "cta": {
+        "text": "Choose Plan",
+        "href": "https://www.hostgator.com/checkout/web-hosting/domain-search?packageName=webPro&term=3y"
+      },
+      "rawText": "Pro Plan Get more speed and processing power. Now 59% off! $13.95/mo* for Pro Plan For 36 month term Renews at $33.89/mo Choose Plan Websites & Hosting 100 Websites 100 GB SSD Storage Ideal for 400K visits/mo 30-day Money-Back Guarantee info_outline Free Domain 1st Year info_outline Free Site Migration Tool info_outline Free CDN - Cloudflare with Argo Routing Managed WordPress Updates 24/7 Chat & Phone Support Security Free SSL- Let's Encrypt Free Malware Scanning AI-Powered Malware Detection & Removal Web Application Firewall DDoS Protection Included Domain Privacy- Free 1st year Marketing Yo"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$3.75/mo*",
+      "section": "Now 71% off!",
+      "context": "$3.75/mo* for Hatchling Plan For 36 month term Renews at $12.79/mo"
+    },
+    {
+      "price": "$12.79/mo",
+      "section": "Pricing Reflects A Discount On The First Invoice Only",
+      "context": "$3.75/mo* for Hatchling Plan For 36 month term Renews at $12.79/mo"
+    },
+    {
+      "price": "$4.50/mo*",
+      "section": "Now 76% off!",
+      "context": "$4.50/mo* for Baby Plan For 36 month term Renews at $18.89/mo"
+    },
+    {
+      "price": "$18.89/mo",
+      "section": "Pricing Reflects A Discount On The First Invoice Only",
+      "context": "$4.50/mo* for Baby Plan For 36 month term Renews at $18.89/mo"
+    },
+    {
+      "price": "$6.25/mo*",
+      "section": "Now 75% off!",
+      "context": "$6.25/mo* for Business Plan For 36 month term Renews at $25.29/mo"
+    },
+    {
+      "price": "$25.29/mo",
+      "section": "Pricing Reflects A Discount On The First Invoice Only",
+      "context": "$6.25/mo* for Business Plan For 36 month term Renews at $25.29/mo"
+    },
+    {
+      "price": "$13.95/mo*",
+      "section": "Now 59% off!",
+      "context": "$13.95/mo* for Pro Plan For 36 month term Renews at $33.89/mo"
+    },
+    {
+      "price": "$33.89/mo",
+      "section": "Pricing Reflects A Discount On The First Invoice Only",
+      "context": "$13.95/mo* for Pro Plan For 36 month term Renews at $33.89/mo"
+    },
+    {
+      "price": "$3.75/mo*",
+      "section": "Hatchling Plan",
+      "context": "Hatchling Plan Introductory offer $3.75/mo* Buy now - Hatchling Plan"
+    },
+    {
+      "price": "$4.50/mo*",
+      "section": "Baby Plan",
+      "context": "Baby Plan Introductory offer $4.50/mo* Buy now - Baby Plan"
+    },
+    {
+      "price": "$6.25/mo*",
+      "section": "Business Plan",
+      "context": "Business Plan Introductory offer $6.25/mo* Buy now - Business Plan"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Swipe tocheck plans»",
+        "Hatchling Plan Introductory offer $3.75/mo* Buy now - Hatchling Plan",
+        "Baby Plan Introductory offer $4.50/mo* Buy now - Baby Plan",
+        "Business Plan Introductory offer $6.25/mo* Buy now - Business Plan"
+      ],
+      [
+        "Websites Pricing Reflects A Discount On The First Invoice Only HostGator often offers promotions, coupons and special offers to customers during their initial term. Please note that special offers are limited-time promotional prices that are available to new customers and are valid for the Initial Term only, and not for successive or renewal periods. Promotional rates apply to GATOR, Shared, Cloud, VPS, Dedicated, WordPress and Reseller hosting plans and will automatically renew after initial term at regular rate found in your control panel. Note: If you register a free domain through us and wish to cancel your account, there is a fee to retain your domain. VAT (Value Added Tax) is not included in our advertised price and will be charged separately and itemized on invoices and billing information. Standard VAT rates based on EU Member State regulations may apply. For more information on VAT, please refer to the Value Added Tax (VAT) knowledgebase article.",
+        "Up to 10",
+        "Up to 20",
+        "Up to 50"
+      ],
+      [
+        "Bandwidth info_outline Unmetered Web Hosting How much bandwidth will my plan include? Bandwidth is \"Unmetered\" which means you are not charged according to the amount of bandwidth you typically use in the normal operation of a personal or small business website. However, we do require all customers to be fully compliant with our Terms of Service and to not exceed 25% or more of system resources for longer than 90 seconds. What happens if I exceed usage? If we have concerns about your account's bandwidth utilization, you will receive an email asking you to reduce usage. It is rare for a customer who is managing a personal or small business website to exceed our usage policies. Terms of Service This file was last modified 02/16/2023.",
+        "Unmetered",
+        "Unmetered",
+        "Unmetered"
+      ],
+      [
+        "SSD Web Storage",
+        "10GB",
+        "20GB",
+        "50GB"
+      ],
+      [
+        "Support",
+        "Chat Only",
+        "Phone & Chat",
+        "Phone & Chat"
+      ],
+      [
+        "Website transfer",
+        "Paid Migration Available",
+        "Paid Migration Available",
+        "Paid Migration Available"
+      ]
+    ],
+    [
+      [
+        "Swipe tocheck plans»",
+        "Hatchling Plan Introductory offer $3.75/mo* Buy now - Hatchling Plan",
+        "Baby Plan Introductory offer $4.50/mo* Buy now - Baby Plan",
+        "Business Plan Introductory offer $6.25/mo* Buy now - Business Plan"
+      ],
+      [
+        "POP3 email accounts with SMTP",
+        "Included",
+        "Included",
+        "Included"
+      ]
+    ],
+    [
+      [
+        "Swipe tocheck plans»",
+        "Hatchling Plan Introductory offer $3.75/mo* Buy now - Hatchling Plan",
+        "Baby Plan Introductory offer $4.50/mo* Buy now - Baby Plan",
+        "Business Plan Introductory offer $6.25/mo* Buy now - Business Plan"
+      ],
+      [
+        "FTP accounts",
+        "Unlimited",
+        "Unlimited",
+        "Unlimited"
+      ],
+      [
+        "Addon/Parked domains",
+        "Unlimited",
+        "Unlimited"
+      ]
+    ],
+    [
+      [
+        "Swipe tocheck plans»",
+        "Hatchling Plan Introductory offer $3.75/mo* Buy now - Hatchling Plan",
+        "Baby Plan Introductory offer $4.50/mo* Buy now - Baby Plan",
+        "Business Plan Introductory offer $6.25/mo* Buy now - Business Plan"
+      ],
+      [
+        "Customer support",
+        "Chat Only",
+        "Phone & Chat",
+        "Phone & Chat"
+      ]
+    ]
+  ],
+  "offers": [
+    "Now % off!",
+    "Pricing Reflects A Discount On The First Invoice Only",
+    "30-day Money-Back Guarantee",
+    "Money-Back Guarantee",
+    "Free Domain 1st Year",
+    "Free Domain Registration",
+    "Discount will be automatically applied to your cart at checkout."
+  ],
+  "specs": [
+    {
+      "label": "Storage",
+      "values": [
+        "10 GB",
+        "20 GB",
+        "50 GB",
+        "100 GB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/hostgator/home.jpg",
+    "logo": "media/providers/hostgator/logo.ico",
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/hostgator/pricing.jpg"
+  },
+  "bodySample": "Skip To Main Content Need help choosing a plan? Call our sales team at (877) 828-5278 hostgator logo homepage Accessible Menu - main Web Hosting Products Domains Services Resources Contact → Sign In → shopping_cart 0 View Pricing Web hosting made easy. Standard Commerce VPS Dedicated Agency Hatchling Plan When you just need one site. Now 71% off! $3.75/mo* for Hatchling Plan For 36 month term Renews at $12.79/mo Choose Plan Websites & Hosting 10 Websites 10 GB SSD Storage Ideal for 40K visits/mo 30-day Money-Back Guarantee info_outline Free Domain 1st Year info_outline Free Site Migration Tool info_outline Free CDN - Cloudflare with Argo Routing Managed WordPress Updates 24/7 Chat Support Security Free SSL- Let's Encrypt Free Malware Scanning Malware Detection & Removal Web Application Firewall DDoS Protection Included Marketing Yoast SEO - Free Plugin Pro Email - Free Trial info_outline Creative Mail - Email Marketing Advanced Static Content Caching Object Caching SSH & WP-CLI WordPress Staging Site Recommended Baby Plan Perfect for multiple sites. Now 76% off! $4.50/mo* for Baby Plan For 36 month term Renews at $18.89/mo Choose Plan Websites & Hosting 20 Websites 20 GB SSD Storag"
+}

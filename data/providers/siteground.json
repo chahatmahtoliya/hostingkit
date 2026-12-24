@@ -1,0 +1,234 @@
+{
+  "id": "siteground",
+  "name": "SiteGround",
+  "url": "https://www.siteground.com",
+  "types": [
+    "shared",
+    "wordpress",
+    "domain"
+  ],
+  "regions": [
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:34:57.911Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://www.siteground.com/web-hosting.htm",
+  "finalUrl": "https://www.siteground.com/web-hosting.htm",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Web Hosting Crafted For Top Website Performance & Speed - SiteGround",
+    "description": "Launch or move your site for less: early Black Friday web hosting deal, up to 88% off. Free domain & migration, daily backups, 24/7 support. Get started from $2.99/mo.",
+    "canonical": "https://www.siteground.com/web-hosting.htm"
+  },
+  "headings": {
+    "h1": [
+      "Web hosting built for your success"
+    ],
+    "h2": [
+      "Choose the right web hosting plan",
+      "Host here, succeed everywhere",
+      "The top 3 reasons to choose SiteGround web hosting",
+      "Simple website management",
+      "Customer success stories",
+      "Join the owners of 3+ million domains who trust our web hosting services.",
+      "Web Hosting FAQs"
+    ]
+  },
+  "plans": [
+    {
+      "name": "StartUp",
+      "price": "$3.99",
+      "listPrice": "$17.99",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$17.99"
+      ],
+      "badge": null,
+      "tagline": "For personal projects & small sites",
+      "features": [
+        "For personal projects & small sites",
+        "Host 1 website with unlimited traffic",
+        "10 GB Premium Google storage",
+        "1 Node.js app",
+        "NEW",
+        "Core Features",
+        "Free SSL, CDN, Backups",
+        "Free email",
+        "Free AI tokens",
+        "Multilevel caching",
+        "Enhanced security",
+        "Collaborators",
+        "SiteGround Website Builder",
+        "Drag-and-drop, visual editor",
+        "AI image generation",
+        "AI text generation",
+        "Professional templates",
+        "Free image gallery",
+        "Built-in SEO",
+        "Services for WordPress"
+      ],
+      "cta": {
+        "text": "SELECT PLAN",
+        "href": "https://www.siteground.com/shared/step2.htm?p=1"
+      },
+      "rawText": "StartUp For personal projects & small sites $17.99 SAVE 77% $3.99/mo. Renews at $17.99/mo. Prepaid for 12 months. SELECT PLAN Features included Host 1 website with unlimited traffic 10 GB Premium Google storage 1 Node.js app NEW Core Features Free SSL, CDN, Backups Free email Free AI tokens NEW Multilevel caching Enhanced security Collaborators SiteGround Website Builder Drag-and-drop, visual editor AI image generation AI text generation Professional templates Free image gallery Built-in SEO Services for WordPress Free site migrations Managed autoupdates WP-CLI and SSH AI Agent for WordPress N"
+    },
+    {
+      "name": "GrowBig",
+      "price": "$6.69",
+      "listPrice": "$29.99",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$29.99"
+      ],
+      "badge": null,
+      "tagline": "Perfect for your growing business",
+      "features": [
+        "BEST VALUE",
+        "Perfect for your growing business",
+        "Unlimited websites, unlimited traffic",
+        "50 GB Premium Google storage",
+        "5 Node.js apps",
+        "NEW",
+        "Core Features",
+        "Free SSL, CDN, Backups",
+        "Free email",
+        "Free AI tokens",
+        "Multilevel caching",
+        "Enhanced security",
+        "Collaborators",
+        "SiteGround Website Builder",
+        "Drag-and-drop, visual editor",
+        "AI image generation",
+        "AI text generation",
+        "Professional templates",
+        "Free image gallery",
+        "Built-in SEO"
+      ],
+      "cta": {
+        "text": "SELECT PLAN",
+        "href": "https://www.siteground.com/shared/step2.htm?p=2"
+      },
+      "rawText": "BEST VALUE GrowBig Perfect for your growing business $29.99 SAVE 77% $6.69/mo. Renews at $29.99/mo. Prepaid for 12 months. SELECT PLAN Features included Unlimited websites, unlimited traffic 50 GB Premium Google storage 5 Node.js apps NEW Core Features Free SSL, CDN, Backups Free email Free AI tokens NEW Multilevel caching Enhanced security Collaborators SiteGround Website Builder Drag-and-drop, visual editor AI image generation AI text generation Professional templates Free image gallery Built-in SEO Services for WordPress Free site migrations Managed autoupdates WP-CLI and SSH AI Agent for W"
+    },
+    {
+      "name": "GoGeek",
+      "price": "$10.69",
+      "listPrice": "$44.99",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$44.99"
+      ],
+      "badge": null,
+      "tagline": "More power & features for big sites",
+      "features": [
+        "More power & features for big sites",
+        "Unlimited websites, unlimited traffic",
+        "100 GB Premium Google storage",
+        "10 Node.js apps",
+        "NEW",
+        "Core Features",
+        "Free SSL, CDN, Backups",
+        "Free email",
+        "Free AI tokens",
+        "Multilevel caching",
+        "Enhanced security",
+        "Collaborators",
+        "SiteGround Website Builder",
+        "Drag-and-drop, visual editor",
+        "AI image generation",
+        "AI text generation",
+        "Professional templates",
+        "Free image gallery",
+        "Built-in SEO",
+        "Services for WordPress"
+      ],
+      "cta": {
+        "text": "SELECT PLAN",
+        "href": "https://www.siteground.com/shared/step2.htm?p=3"
+      },
+      "rawText": "GoGeek More power & features for big sites $44.99 SAVE 76% $10.69/mo. Renews at $44.99/mo. Prepaid for 12 months. SELECT PLAN Features included Unlimited websites, unlimited traffic 100 GB Premium Google storage 10 Node.js apps NEW Core Features Free SSL, CDN, Backups Free email Free AI tokens NEW Multilevel caching Enhanced security Collaborators SiteGround Website Builder Drag-and-drop, visual editor AI image generation AI text generation Professional templates Free image gallery Built-in SEO Services for WordPress Free site migrations Managed autoupdates WP-CLI and SSH AI Agent for WordPres"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$3.99",
+      "section": "Web hosting built for your success",
+      "context": "SAVE UP TO 77% Web hosting built for your success Ultrafast and reliable website performance Bullet-proof security for your peace of mind 24/7 expert support by real people, not bots From $3.99/mo $17.99"
+    },
+    {
+      "price": "$17.99",
+      "section": "Web hosting built for your success",
+      "context": "SAVE UP TO 77% Web hosting built for your success Ultrafast and reliable website performance Bullet-proof security for your peace of mind 24/7 expert support by real people, not bots From $3.99/mo $17.99"
+    },
+    {
+      "price": "$17.99",
+      "section": "StartUp",
+      "context": "$17.99 SAVE 77% $3.99/mo. Renews at $17.99/mo. Prepaid for 12 months."
+    },
+    {
+      "price": "$3.99",
+      "section": "StartUp",
+      "context": "$3.99/mo. Renews at $17.99/mo. Prepaid for 12 months."
+    },
+    {
+      "price": "$17.99",
+      "section": "StartUp",
+      "context": "Renews at $17.99/mo. Prepaid for 12 months."
+    },
+    {
+      "price": "$29.99",
+      "section": "GrowBig",
+      "context": "$29.99 SAVE 77% $6.69/mo. Renews at $29.99/mo. Prepaid for 12 months."
+    },
+    {
+      "price": "$6.69",
+      "section": "GrowBig",
+      "context": "$6.69/mo. Renews at $29.99/mo. Prepaid for 12 months."
+    },
+    {
+      "price": "$29.99",
+      "section": "GrowBig",
+      "context": "Renews at $29.99/mo. Prepaid for 12 months."
+    },
+    {
+      "price": "$44.99",
+      "section": "GoGeek",
+      "context": "$44.99 SAVE 76% $10.69/mo. Renews at $44.99/mo. Prepaid for 12 months."
+    },
+    {
+      "price": "$10.69",
+      "section": "GoGeek",
+      "context": "$10.69/mo. Renews at $44.99/mo. Prepaid for 12 months."
+    },
+    {
+      "price": "$44.99",
+      "section": "GoGeek",
+      "context": "Renews at $44.99/mo. Prepaid for 12 months."
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "SAVE UP TO 77%",
+    "Save 77%",
+    "Save 76%",
+    "Free domain for one year"
+  ],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/siteground/home.jpg",
+    "logo": "media/providers/siteground/logo.png",
+    "ogImage": "media/providers/siteground/og.jpg",
+    "pricingScreenshot": "media/providers/siteground/pricing.jpg"
+  },
+  "bodySample": "Hosting WordPress Website Building Domains Agencies About SAVE UP TO 77% Web hosting built for your success Ultrafast and reliable website performance Bullet-proof security for your peace of mind 24/7 expert support by real people, not bots From $3.99/mo $17.99 CLAIM DEAL Risk-Free: 30 days money back guarantee Excellent Top industry rating - 4.9 out of 5 stars. Trusted by the owners of 3 Million domains. Choose the right web hosting plan Every SiteGround web hosting plan comes with everything you need to launch: from a first project to a growing business. All Plans include: Free daily Backups 24/7 Expert Support StartUp For personal projects & small sites $17.99 SAVE 77% $3.99/mo. Renews at $17.99/mo. Prepaid for 12 months. SELECT PLAN Features included Host 1 website with unlimited traffic 10 GB Premium Google storage 1 Node.js app NEW Core Features Free SSL, CDN, Backups Free email Free AI tokens NEW Multilevel caching Enhanced security Collaborators SiteGround Website Builder Drag-and-drop, visual editor AI image generation AI text generation Professional templates Free image gallery Built-in SEO Services for WordPress Free site migrations Managed autoupdates WP-CLI and SSH AI "
+}

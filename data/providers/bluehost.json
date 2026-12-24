@@ -1,0 +1,152 @@
+{
+  "id": "bluehost",
+  "name": "Bluehost",
+  "url": "https://www.bluehost.com",
+  "types": [
+    "shared",
+    "wordpress",
+    "vps",
+    "dedicated",
+    "domain"
+  ],
+  "regions": [
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:34:33.239Z",
+  "status": "error",
+  "notes": [
+    "pricing page returned 403; fell back to home page",
+    "no plan cards detected; pricing may be behind a quote form, a login or a canvas",
+    "home page returned 403"
+  ],
+  "pricingUrl": "https://www.bluehost.com/hosting/shared",
+  "finalUrl": "https://www.bluehost.com/#cq=i1",
+  "homeStatus": 403,
+  "pricingStatus": 403,
+  "httpStatus": 403,
+  "currency": "USD",
+  "meta": {
+    "title": "The Small Business Platform for the AI Era | Bluehost",
+    "description": "Build your site, launch AI agents and grow your business on one AI-powered small business platform, backed by real 24/7 support every step of the way. ",
+    "canonical": "https://www.bluehost.com/"
+  },
+  "headings": {
+    "h1": [],
+    "h2": [
+      "Build it, host it, run it or let us do it for you.",
+      "BUILD WITH WORDPRESS",
+      "BUILD ANYTHING",
+      "HOST ANYTHING",
+      "AI AGENTS",
+      "We're with you every step of the way",
+      "Trusted by 5M small businesses and creators worldwide.",
+      "Everything you need to keep growing.",
+      "Start where it makes sense. Scale when you’re ready.",
+      "Let our experts design and build your website",
+      "Bluehost FAQs",
+      "About Cookies"
+    ]
+  },
+  "plans": [],
+  "priceBlocks": [
+    {
+      "price": "$3.99/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$11.49/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$6.99/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$15.99/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$14.99/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$25.29/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$21.99/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$35.49/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$9.99/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$19.49/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$220.19/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$312.29/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$20.00/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$5.99/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$65.00/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    },
+    {
+      "price": "$140.00/mo",
+      "section": "What's your big move?",
+      "context": "$3.99/mo $11.49/mo 65% off $6.99/mo $15.99/mo 56% off $14.99/mo $25.29/mo 41% off $21.99/mo $35.49/mo 38% off $9.99/mo $19.49/mo 49% off $220.19/mo $312.29/mo 29% off $20.00/mo $5.99/mo $6.99/mo 14% off $65.00/mo $140.00/mo"
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "Buy More, Save More: Offer Terms",
+    "Free domain",
+    "How can I get a free domain name?",
+    "full policy on free domains",
+    "What is the 30-day money-back guarantee?",
+    "Free Domain Policy",
+    "Student Discount",
+    "% off"
+  ],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/bluehost/home.jpg",
+    "logo": "media/providers/bluehost/logo.png",
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/bluehost/pricing.jpg"
+  },
+  "bodySample": "Skip To Main Content ___ You are on our US site. Switch regions to access domain and hosting products specific to your language & currency. Switch your region ChatGPT, Claude, Gemini, Grok — all four for $20.00 /mo Need help choosing a plan? Call 855-372-3679 ☰Open Accessible Main Build Host AI & Agents Done for you Domains Agency Login Contact Sales View Pricing AI Mode SEARCH What are you building? AI Mode SEARCH I'm starting a local bakery and want a name that feels warm and community-focused My tech startup builds AI tools for small businesses — I need a modern, credible domain I'm a freelance photographer building a portfolio site to attract wedding clients Build it, host it, run it or let us do it for you. From WordPress to AI apps and agents; one trusted platform, backed by real experts See Plans & Pricing Help Me Choose BUILD WITH WORDPRESS The editor you know, without the maintenance. BUILD ANYTHING Anyone can build anything. Describe it. Get a site, a store or an app. HOST ANYTHING ON VPS Full root, NVMe, boots in about sixty seconds. RUN AGENTS Answers, books and follows up while you sleep. OFFICIAL PARTNER Recommended by WordPress.org Excellent Based on 32577 reviews IN"
+}

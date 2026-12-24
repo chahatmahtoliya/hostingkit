@@ -1,38 +1,38 @@
 "use client";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import Logo from "./Logo";
 import Icon from "./Icon";
+import index from "@/lib/index";
 import { tools, toolById, cats } from "@/lib/catalog";
 
-const NAV = [["/", "Home", "home"], ["/tools", "All tools", "tools"], ["/providers", "Providers", "providers"], ["/guides", "Guides", "guides"]];
+// The guides page is a glossary until the first guide is published.
+export const NAV: { href: string; label: string; icon: string; under?: string[] }[] = [
+  { href: "/", label: "Home", icon: "home" },
+  { href: "/tools", label: "All tools", icon: "tools" },
+  { href: "/providers", label: "Hosting", icon: "providers", under: ["/providers/", "/hosts/"] },
+  { href: "/guides", label: index.guides.length ? "Guides" : "Glossary", icon: "guides", under: ["/guides/"] },
+];
 
-export default function Sidebar({ open, onClose }: { open: boolean; onClose: () => void }) {
-  const path = usePathname();
+export const isCurrent = (path: string, href: string, under?: string[]) => (path === href ? "page" as const : under?.some((u) => path.startsWith(u)) ? "true" as const : undefined);
+
+export default function Sidebar({ path }: { path: string }) {
+  // The frame on a wide screen. Small screens use the menu in the header.
   const current = path.startsWith("/tools/") ? toolById(path.slice(7).replace(/\/$/, ""))?.cat : undefined;
   return (
-    <aside id="side" className={open ? "open" : undefined} onClick={(e) => { if ((e.target as HTMLElement).closest("a")) onClose(); }}>
-      <div className="side-head">
-        <Logo />
-        <button type="button" className="icon-btn only-small" aria-label="Close menu" onClick={onClose}><Icon name="close" /></button>
-      </div>
-      <nav aria-label="Main" className="side-nav">
-        {NAV.map(([href, label, icon]) => (
-          <Link key={href} href={href} aria-current={path === href || (href !== "/" && href !== "/tools" && path.startsWith(`${href}/`)) ? "page" : undefined}>
-            <Icon name={icon} />{label}
-          </Link>
-        ))}
+    <aside id="side">
+      <Logo />
+      <nav aria-label="Main">
+        <ul>{NAV.map(({ href, label, icon, under }) => (
+          <li key={href}><Link href={href} aria-current={isCurrent(path, href, under)}><Icon name={icon} />{label}</Link></li>
+        ))}</ul>
       </nav>
-      <p className="side-label" id="side-cats">Tools</p>
-      <nav aria-labelledby="side-cats" className="side-nav">
-        {Object.entries(cats).map(([k, v]) => (
-          <Link key={k} href={`/tools#${k}`} aria-current={current === k ? "true" : undefined}>
-            <span className={`swatch c-${k}`}><Icon name={k} /></span>{v}
-            <small>{tools.filter((t) => t.cat === k).length}</small>
-          </Link>
-        ))}
+      <nav aria-labelledby="side-tools">
+        <h2 id="side-tools">Tools by subject</h2>
+        <ul>{Object.entries(cats).map(([k, v]) => (
+          <li key={k}><Link href={`/tools#${k}`} aria-current={current === k ? "true" : undefined}><Icon name={k} />{v}<span>{tools.filter((t) => t.cat === k).length}</span></Link></li>
+        ))}</ul>
       </nav>
-      <div className="side-foot"><Link className="btn yellow" href="/guides/start-here">New here? Start</Link></div>
+      {index.guides.some((g) => g.id === "start-here") && <Link className="btn light" href="/guides/start-here">New here? Start with this guide</Link>}
     </aside>
   );
 }

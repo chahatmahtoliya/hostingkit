@@ -1,0 +1,1366 @@
+{
+  "id": "digitalocean",
+  "name": "DigitalOcean",
+  "url": "https://www.digitalocean.com",
+  "types": [
+    "vps",
+    "cloud",
+    "platform",
+    "static"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:36:40.907Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://www.digitalocean.com/pricing/droplets",
+  "finalUrl": "https://www.digitalocean.com/pricing/droplets",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Droplet Pricing | DigitalOcean",
+    "description": "Helping millions of developers easily build, test, manage, and scale applications of any size - faster than ever before.",
+    "canonical": "https://www.digitalocean.com/pricing/droplets"
+  },
+  "headings": {
+    "h1": [
+      "Simple, predictable pricing for virtual machines"
+    ],
+    "h2": [
+      "Droplets",
+      "Droplets specific questions",
+      "Frequently asked questions",
+      "Still have questions?",
+      "Start building today",
+      "Company",
+      "Products",
+      "Resources",
+      "Solutions",
+      "Contact"
+    ]
+  },
+  "plans": [
+    {
+      "name": "512 MiB RAM",
+      "price": "$4.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 512 MiB",
+        "vCPU: 1 vCPU",
+        "Transfer: 500 GiB",
+        "SSD: 10 GiB",
+        "$/hr: $0.00595"
+      ],
+      "cta": null,
+      "rawText": "512 MiB | 1 vCPU | 500 GiB | 10 GiB | $0.00595 | $4.00",
+      "source": "table"
+    },
+    {
+      "name": "1 GiB RAM",
+      "price": "$6.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 1 GiB",
+        "vCPU: 1 vCPU",
+        "Transfer: 1,000 GiB",
+        "SSD: 25 GiB",
+        "$/hr: $0.00893"
+      ],
+      "cta": null,
+      "rawText": "1 GiB | 1 vCPU | 1,000 GiB | 25 GiB | $0.00893 | $6.00",
+      "source": "table"
+    },
+    {
+      "name": "2 GiB RAM",
+      "price": "$12.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 2 GiB",
+        "vCPU: 1 vCPU",
+        "Transfer: 2,000 GiB",
+        "SSD: 50 GiB",
+        "$/hr: $0.01786"
+      ],
+      "cta": null,
+      "rawText": "2 GiB | 1 vCPU | 2,000 GiB | 50 GiB | $0.01786 | $12.00",
+      "source": "table"
+    },
+    {
+      "name": "2 GiB RAM",
+      "price": "$18.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 2 GiB",
+        "vCPU: 2 vCPUs",
+        "Transfer: 3,000 GiB",
+        "SSD: 60 GiB",
+        "$/hr: $0.02679"
+      ],
+      "cta": null,
+      "rawText": "2 GiB | 2 vCPUs | 3,000 GiB | 60 GiB | $0.02679 | $18.00",
+      "source": "table"
+    },
+    {
+      "name": "4 GiB RAM",
+      "price": "$24.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 4 GiB",
+        "vCPU: 2 vCPUs",
+        "Transfer: 4,000 GiB",
+        "SSD: 80 GiB",
+        "$/hr: $0.03571"
+      ],
+      "cta": null,
+      "rawText": "4 GiB | 2 vCPUs | 4,000 GiB | 80 GiB | $0.03571 | $24.00",
+      "source": "table"
+    },
+    {
+      "name": "8 GiB RAM",
+      "price": "$48.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 8 GiB",
+        "vCPU: 4 vCPUs",
+        "Transfer: 5,000 GiB",
+        "SSD: 160 GiB",
+        "$/hr: $0.07143"
+      ],
+      "cta": null,
+      "rawText": "8 GiB | 4 vCPUs | 5,000 GiB | 160 GiB | $0.07143 | $48.00",
+      "source": "table"
+    },
+    {
+      "name": "16 GiB RAM",
+      "price": "$96.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 16 GiB",
+        "vCPU: 8 vCPUs",
+        "Transfer: 6,000 GiB",
+        "SSD: 320 GiB",
+        "$/hr: $0.14286"
+      ],
+      "cta": null,
+      "rawText": "16 GiB | 8 vCPUs | 6,000 GiB | 320 GiB | $0.14286 | $96.00",
+      "source": "table"
+    },
+    {
+      "name": "4 GiB RAM",
+      "price": "$42.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 4 GiB",
+        "vCPU: 2 vCPUs",
+        "Transfer: 4,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 25 GiB",
+        "$/hr: $0.06250"
+      ],
+      "cta": null,
+      "rawText": "4 GiB | 2 vCPUs | 4,000 GiB | 1x | 25 GiB | $0.06250 | $42.00",
+      "source": "table"
+    },
+    {
+      "name": "8 GiB RAM",
+      "price": "$84.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 8 GiB",
+        "vCPU: 4 vCPUs",
+        "Transfer: 5,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 50 GiB",
+        "$/hr: $0.12500"
+      ],
+      "cta": null,
+      "rawText": "8 GiB | 4 vCPUs | 5,000 GiB | 1x | 50 GiB | $0.12500 | $84.00",
+      "source": "table"
+    },
+    {
+      "name": "16 GiB RAM",
+      "price": "$168.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 16 GiB",
+        "vCPU: 8 vCPUs",
+        "Transfer: 6,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 100 GiB",
+        "$/hr: $0.25000"
+      ],
+      "cta": null,
+      "rawText": "16 GiB | 8 vCPUs | 6,000 GiB | 1x | 100 GiB | $0.25000 | $168.00",
+      "source": "table"
+    },
+    {
+      "name": "32 GiB RAM",
+      "price": "$336.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 32 GiB",
+        "vCPU: 16 vCPUs",
+        "Transfer: 7,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 200 GiB",
+        "$/hr: $0.50000"
+      ],
+      "cta": null,
+      "rawText": "32 GiB | 16 vCPUs | 7,000 GiB | 1x | 200 GiB | $0.50000 | $336.00",
+      "source": "table"
+    },
+    {
+      "name": "64 GiB RAM",
+      "price": "$672.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 64 GiB",
+        "vCPU: 32 vCPUs",
+        "Transfer: 9,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 400 GiB",
+        "$/hr: $1.00000"
+      ],
+      "cta": null,
+      "rawText": "64 GiB | 32 vCPUs | 9,000 GiB | 1x | 400 GiB | $1.00000 | $672.00",
+      "source": "table"
+    },
+    {
+      "name": "96 GiB RAM",
+      "price": "$1,008.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 96 GiB",
+        "vCPU: 48 vCPUs",
+        "Transfer: 11,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 600 GiB",
+        "$/hr: $1.50000"
+      ],
+      "cta": null,
+      "rawText": "96 GiB | 48 vCPUs | 11,000 GiB | 1x | 600 GiB | $1.50000 | $1,008.00",
+      "source": "table"
+    },
+    {
+      "name": "8 GiB RAM",
+      "price": "$63.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 8 GiB",
+        "vCPU: 2 vCPUs",
+        "Transfer: 4,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 25 GiB",
+        "$/hr: $0.09375"
+      ],
+      "cta": null,
+      "rawText": "8 GiB | 2 vCPUs | 4,000 GiB | 1x | 25 GiB | $0.09375 | $63.00",
+      "source": "table"
+    },
+    {
+      "name": "16 GiB RAM",
+      "price": "$126.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 16 GiB",
+        "vCPU: 4 vCPUs",
+        "Transfer: 5,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 50 GiB",
+        "$/hr: $0.18750"
+      ],
+      "cta": null,
+      "rawText": "16 GiB | 4 vCPUs | 5,000 GiB | 1x | 50 GiB | $0.18750 | $126.00",
+      "source": "table"
+    },
+    {
+      "name": "32 GiB RAM",
+      "price": "$252.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 32 GiB",
+        "vCPU: 8 vCPUs",
+        "Transfer: 6,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 100 GiB",
+        "$/hr: $0.37500"
+      ],
+      "cta": null,
+      "rawText": "32 GiB | 8 vCPUs | 6,000 GiB | 1x | 100 GiB | $0.37500 | $252.00",
+      "source": "table"
+    },
+    {
+      "name": "64 GiB RAM",
+      "price": "$504.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 64 GiB",
+        "vCPU: 16 vCPUs",
+        "Transfer: 7,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 200 GiB",
+        "$/hr: $0.75000"
+      ],
+      "cta": null,
+      "rawText": "64 GiB | 16 vCPUs | 7,000 GiB | 1x | 200 GiB | $0.75000 | $504.00",
+      "source": "table"
+    },
+    {
+      "name": "128 GiB RAM",
+      "price": "$1,008.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 128 GiB",
+        "vCPU: 32 vCPUs",
+        "Transfer: 8,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 400 GiB",
+        "$/hr: $1.50000"
+      ],
+      "cta": null,
+      "rawText": "128 GiB | 32 vCPUs | 8,000 GiB | 1x | 400 GiB | $1.50000 | $1,008.00",
+      "source": "table"
+    },
+    {
+      "name": "160 GiB RAM",
+      "price": "$1,260.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 160 GiB",
+        "vCPU: 40 vCPUs",
+        "Transfer: 9,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 500 GiB",
+        "$/hr: $1.87500"
+      ],
+      "cta": null,
+      "rawText": "160 GiB | 40 vCPUs | 9,000 GiB | 1x | 500 GiB | $1.87500 | $1,260.00",
+      "source": "table"
+    },
+    {
+      "name": "16 GiB RAM",
+      "price": "$84.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 16 GiB",
+        "vCPU: 2 vCPUs",
+        "Transfer: 4,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 50 GiB",
+        "$/hr: $0.12500"
+      ],
+      "cta": null,
+      "rawText": "16 GiB | 2 vCPUs | 4,000 GiB | 1x | 50 GiB | $0.12500 | $84.00",
+      "source": "table"
+    },
+    {
+      "name": "32 GiB RAM",
+      "price": "$168.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 32 GiB",
+        "vCPU: 4 vCPUs",
+        "Transfer: 6,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 100 GiB",
+        "$/hr: $0.25000"
+      ],
+      "cta": null,
+      "rawText": "32 GiB | 4 vCPUs | 6,000 GiB | 1x | 100 GiB | $0.25000 | $168.00",
+      "source": "table"
+    },
+    {
+      "name": "64 GiB RAM",
+      "price": "$336.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 64 GiB",
+        "vCPU: 8 vCPUs",
+        "Transfer: 7,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 200 GiB",
+        "$/hr: $0.50000"
+      ],
+      "cta": null,
+      "rawText": "64 GiB | 8 vCPUs | 7,000 GiB | 1x | 200 GiB | $0.50000 | $336.00",
+      "source": "table"
+    },
+    {
+      "name": "128 GiB RAM",
+      "price": "$672.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 128 GiB",
+        "vCPU: 16 vCPUs",
+        "Transfer: 8,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 400 GiB",
+        "$/hr: $1.00000"
+      ],
+      "cta": null,
+      "rawText": "128 GiB | 16 vCPUs | 8,000 GiB | 1x | 400 GiB | $1.00000 | $672.00",
+      "source": "table"
+    },
+    {
+      "name": "192 GiB RAM",
+      "price": "$1,008.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 192 GiB",
+        "vCPU: 24 vCPUs",
+        "Transfer: 9,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 600 GiB",
+        "$/hr: $1.50000"
+      ],
+      "cta": null,
+      "rawText": "192 GiB | 24 vCPUs | 9,000 GiB | 1x | 600 GiB | $1.50000 | $1,008.00",
+      "source": "table"
+    },
+    {
+      "name": "256 GiB RAM",
+      "price": "$1,344.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 256 GiB",
+        "vCPU: 32 vCPUs",
+        "Transfer: 10,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 800 GiB",
+        "$/hr: $2.00000"
+      ],
+      "cta": null,
+      "rawText": "256 GiB | 32 vCPUs | 10,000 GiB | 1x | 800 GiB | $2.00000 | $1,344.00",
+      "source": "table"
+    },
+    {
+      "name": "16 GiB RAM",
+      "price": "$131.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 16 GiB",
+        "vCPU: 2 vCPUs",
+        "Transfer: 4,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 300 GiB",
+        "$/hr: $0.19494"
+      ],
+      "cta": null,
+      "rawText": "16 GiB | 2 vCPUs | 4,000 GiB | 1x | 300 GiB | $0.19494 | $131.00",
+      "source": "table"
+    },
+    {
+      "name": "32 GiB RAM",
+      "price": "$262.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 32 GiB",
+        "vCPU: 4 vCPUs",
+        "Transfer: 6,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 600 GiB",
+        "$/hr: $0.38988"
+      ],
+      "cta": null,
+      "rawText": "32 GiB | 4 vCPUs | 6,000 GiB | 1x | 600 GiB | $0.38988 | $262.00",
+      "source": "table"
+    },
+    {
+      "name": "64 GiB RAM",
+      "price": "$524.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 64 GiB",
+        "vCPU: 8 vCPUs",
+        "Transfer: 7,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 1,170 GiB",
+        "$/hr: $0.77976"
+      ],
+      "cta": null,
+      "rawText": "64 GiB | 8 vCPUs | 7,000 GiB | 1x | 1,170 GiB | $0.77976 | $524.00",
+      "source": "table"
+    },
+    {
+      "name": "128 GiB RAM",
+      "price": "$1,048.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 128 GiB",
+        "vCPU: 16 vCPUs",
+        "Transfer: 8,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 2,340 GiB",
+        "$/hr: $1.55952"
+      ],
+      "cta": null,
+      "rawText": "128 GiB | 16 vCPUs | 8,000 GiB | 1x | 2,340 GiB | $1.55952 | $1,048.00",
+      "source": "table"
+    },
+    {
+      "name": "192 GiB RAM",
+      "price": "$1,572.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 192 GiB",
+        "vCPU: 24 vCPUs",
+        "Transfer: 9,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 3,520 GiB",
+        "$/hr: $2.33929"
+      ],
+      "cta": null,
+      "rawText": "192 GiB | 24 vCPUs | 9,000 GiB | 1x | 3,520 GiB | $2.33929 | $1,572.00",
+      "source": "table"
+    },
+    {
+      "name": "256 GiB RAM",
+      "price": "$2,096.00",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "Memory: 256 GiB",
+        "vCPU: 32 vCPUs",
+        "Transfer: 10,000 GiB",
+        "SSD Variant: 1x",
+        "SSD: 4,690 GiB",
+        "$/hr: $3.11905"
+      ],
+      "cta": null,
+      "rawText": "256 GiB | 32 vCPUs | 10,000 GiB | 1x | 4,690 GiB | $3.11905 | $2,096.00",
+      "source": "table"
+    },
+    {
+      "name": "4GB RAM",
+      "price": "$0.0560",
+      "listPrice": null,
+      "billingPeriod": "hr",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPUs: 2vCPUs",
+        "Memory: 4GB",
+        "Memory $/hr: $0.0162/hr",
+        "Boot disk: 50GB",
+        "Boot disk $/hr: $0.006850/hr",
+        "Total $/hr: $0.07902/hr"
+      ],
+      "cta": null,
+      "rawText": "2vCPUs | $0.0560/hr | 4GB | $0.0162/hr | 50GB | $0.006850/hr | $0.07902/hr",
+      "source": "table"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$0.00595",
+      "section": "Basic Droplets",
+      "context": "512 MiB 1 vCPU 500 GiB 10 GiB $0.00595 $4.00"
+    },
+    {
+      "price": "$4.00",
+      "section": "Basic Droplets",
+      "context": "512 MiB 1 vCPU 500 GiB 10 GiB $0.00595 $4.00"
+    },
+    {
+      "price": "$0.00893",
+      "section": "Basic Droplets",
+      "context": "1 GiB 1 vCPU 1,000 GiB 25 GiB $0.00893 $6.00"
+    },
+    {
+      "price": "$6.00",
+      "section": "Basic Droplets",
+      "context": "1 GiB 1 vCPU 1,000 GiB 25 GiB $0.00893 $6.00"
+    },
+    {
+      "price": "$0.01786",
+      "section": "Basic Droplets",
+      "context": "2 GiB 1 vCPU 2,000 GiB 50 GiB $0.01786 $12.00"
+    },
+    {
+      "price": "$12.00",
+      "section": "Basic Droplets",
+      "context": "2 GiB 1 vCPU 2,000 GiB 50 GiB $0.01786 $12.00"
+    },
+    {
+      "price": "$0.02679",
+      "section": "Basic Droplets",
+      "context": "2 GiB 2 vCPUs 3,000 GiB 60 GiB $0.02679 $18.00"
+    },
+    {
+      "price": "$18.00",
+      "section": "Basic Droplets",
+      "context": "2 GiB 2 vCPUs 3,000 GiB 60 GiB $0.02679 $18.00"
+    },
+    {
+      "price": "$0.03571",
+      "section": "Basic Droplets",
+      "context": "4 GiB 2 vCPUs 4,000 GiB 80 GiB $0.03571 $24.00"
+    },
+    {
+      "price": "$24.00",
+      "section": "Basic Droplets",
+      "context": "4 GiB 2 vCPUs 4,000 GiB 80 GiB $0.03571 $24.00"
+    },
+    {
+      "price": "$0.07143",
+      "section": "Basic Droplets",
+      "context": "8 GiB 4 vCPUs 5,000 GiB 160 GiB $0.07143 $48.00"
+    },
+    {
+      "price": "$48.00",
+      "section": "Basic Droplets",
+      "context": "8 GiB 4 vCPUs 5,000 GiB 160 GiB $0.07143 $48.00"
+    },
+    {
+      "price": "$0.14286",
+      "section": "Basic Droplets",
+      "context": "16 GiB 8 vCPUs 6,000 GiB 320 GiB $0.14286 $96.00"
+    },
+    {
+      "price": "$96.00",
+      "section": "Basic Droplets",
+      "context": "16 GiB 8 vCPUs 6,000 GiB 320 GiB $0.14286 $96.00"
+    },
+    {
+      "price": "$0.06250",
+      "section": "CPU-Optimized Droplets",
+      "context": "4 GiB 2 vCPUs 4,000 GiB 1x 25 GiB $0.06250 $42.00"
+    },
+    {
+      "price": "$42.00",
+      "section": "CPU-Optimized Droplets",
+      "context": "4 GiB 2 vCPUs 4,000 GiB 1x 25 GiB $0.06250 $42.00"
+    },
+    {
+      "price": "$0.12500",
+      "section": "CPU-Optimized Droplets",
+      "context": "8 GiB 4 vCPUs 5,000 GiB 1x 50 GiB $0.12500 $84.00"
+    },
+    {
+      "price": "$84.00",
+      "section": "CPU-Optimized Droplets",
+      "context": "8 GiB 4 vCPUs 5,000 GiB 1x 50 GiB $0.12500 $84.00"
+    },
+    {
+      "price": "$0.25000",
+      "section": "CPU-Optimized Droplets",
+      "context": "16 GiB 8 vCPUs 6,000 GiB 1x 100 GiB $0.25000 $168.00"
+    },
+    {
+      "price": "$168.00",
+      "section": "CPU-Optimized Droplets",
+      "context": "16 GiB 8 vCPUs 6,000 GiB 1x 100 GiB $0.25000 $168.00"
+    },
+    {
+      "price": "$0.50000",
+      "section": "CPU-Optimized Droplets",
+      "context": "32 GiB 16 vCPUs 7,000 GiB 1x 200 GiB $0.50000 $336.00"
+    },
+    {
+      "price": "$336.00",
+      "section": "CPU-Optimized Droplets",
+      "context": "32 GiB 16 vCPUs 7,000 GiB 1x 200 GiB $0.50000 $336.00"
+    },
+    {
+      "price": "$1.00000",
+      "section": "CPU-Optimized Droplets",
+      "context": "64 GiB 32 vCPUs 9,000 GiB 1x 400 GiB $1.00000 $672.00"
+    },
+    {
+      "price": "$672.00",
+      "section": "CPU-Optimized Droplets",
+      "context": "64 GiB 32 vCPUs 9,000 GiB 1x 400 GiB $1.00000 $672.00"
+    },
+    {
+      "price": "$1.50000",
+      "section": "CPU-Optimized Droplets",
+      "context": "96 GiB 48 vCPUs 11,000 GiB 1x 600 GiB $1.50000 $1,008.00"
+    },
+    {
+      "price": "$1,008.00",
+      "section": "CPU-Optimized Droplets",
+      "context": "96 GiB 48 vCPUs 11,000 GiB 1x 600 GiB $1.50000 $1,008.00"
+    },
+    {
+      "price": "$0.09375",
+      "section": "General Purpose Droplets",
+      "context": "8 GiB 2 vCPUs 4,000 GiB 1x 25 GiB $0.09375 $63.00"
+    },
+    {
+      "price": "$63.00",
+      "section": "General Purpose Droplets",
+      "context": "8 GiB 2 vCPUs 4,000 GiB 1x 25 GiB $0.09375 $63.00"
+    },
+    {
+      "price": "$0.18750",
+      "section": "General Purpose Droplets",
+      "context": "16 GiB 4 vCPUs 5,000 GiB 1x 50 GiB $0.18750 $126.00"
+    },
+    {
+      "price": "$126.00",
+      "section": "General Purpose Droplets",
+      "context": "16 GiB 4 vCPUs 5,000 GiB 1x 50 GiB $0.18750 $126.00"
+    },
+    {
+      "price": "$0.37500",
+      "section": "General Purpose Droplets",
+      "context": "32 GiB 8 vCPUs 6,000 GiB 1x 100 GiB $0.37500 $252.00"
+    },
+    {
+      "price": "$252.00",
+      "section": "General Purpose Droplets",
+      "context": "32 GiB 8 vCPUs 6,000 GiB 1x 100 GiB $0.37500 $252.00"
+    },
+    {
+      "price": "$0.75000",
+      "section": "General Purpose Droplets",
+      "context": "64 GiB 16 vCPUs 7,000 GiB 1x 200 GiB $0.75000 $504.00"
+    },
+    {
+      "price": "$504.00",
+      "section": "General Purpose Droplets",
+      "context": "64 GiB 16 vCPUs 7,000 GiB 1x 200 GiB $0.75000 $504.00"
+    },
+    {
+      "price": "$1.50000",
+      "section": "General Purpose Droplets",
+      "context": "128 GiB 32 vCPUs 8,000 GiB 1x 400 GiB $1.50000 $1,008.00"
+    },
+    {
+      "price": "$1,008.00",
+      "section": "General Purpose Droplets",
+      "context": "128 GiB 32 vCPUs 8,000 GiB 1x 400 GiB $1.50000 $1,008.00"
+    },
+    {
+      "price": "$1.87500",
+      "section": "General Purpose Droplets",
+      "context": "160 GiB 40 vCPUs 9,000 GiB 1x 500 GiB $1.87500 $1,260.00"
+    },
+    {
+      "price": "$1,260.00",
+      "section": "General Purpose Droplets",
+      "context": "160 GiB 40 vCPUs 9,000 GiB 1x 500 GiB $1.87500 $1,260.00"
+    },
+    {
+      "price": "$0.12500",
+      "section": "Memory-Optimized Droplets",
+      "context": "16 GiB 2 vCPUs 4,000 GiB 1x 50 GiB $0.12500 $84.00"
+    },
+    {
+      "price": "$84.00",
+      "section": "Memory-Optimized Droplets",
+      "context": "16 GiB 2 vCPUs 4,000 GiB 1x 50 GiB $0.12500 $84.00"
+    },
+    {
+      "price": "$0.25000",
+      "section": "Memory-Optimized Droplets",
+      "context": "32 GiB 4 vCPUs 6,000 GiB 1x 100 GiB $0.25000 $168.00"
+    },
+    {
+      "price": "$168.00",
+      "section": "Memory-Optimized Droplets",
+      "context": "32 GiB 4 vCPUs 6,000 GiB 1x 100 GiB $0.25000 $168.00"
+    },
+    {
+      "price": "$0.50000",
+      "section": "Memory-Optimized Droplets",
+      "context": "64 GiB 8 vCPUs 7,000 GiB 1x 200 GiB $0.50000 $336.00"
+    },
+    {
+      "price": "$336.00",
+      "section": "Memory-Optimized Droplets",
+      "context": "64 GiB 8 vCPUs 7,000 GiB 1x 200 GiB $0.50000 $336.00"
+    },
+    {
+      "price": "$1.00000",
+      "section": "Memory-Optimized Droplets",
+      "context": "128 GiB 16 vCPUs 8,000 GiB 1x 400 GiB $1.00000 $672.00"
+    },
+    {
+      "price": "$672.00",
+      "section": "Memory-Optimized Droplets",
+      "context": "128 GiB 16 vCPUs 8,000 GiB 1x 400 GiB $1.00000 $672.00"
+    },
+    {
+      "price": "$1.50000",
+      "section": "Memory-Optimized Droplets",
+      "context": "192 GiB 24 vCPUs 9,000 GiB 1x 600 GiB $1.50000 $1,008.00"
+    },
+    {
+      "price": "$1,008.00",
+      "section": "Memory-Optimized Droplets",
+      "context": "192 GiB 24 vCPUs 9,000 GiB 1x 600 GiB $1.50000 $1,008.00"
+    },
+    {
+      "price": "$2.00000",
+      "section": "Memory-Optimized Droplets",
+      "context": "256 GiB 32 vCPUs 10,000 GiB 1x 800 GiB $2.00000 $1,344.00"
+    },
+    {
+      "price": "$1,344.00",
+      "section": "Memory-Optimized Droplets",
+      "context": "256 GiB 32 vCPUs 10,000 GiB 1x 800 GiB $2.00000 $1,344.00"
+    },
+    {
+      "price": "$0.19494",
+      "section": "Storage-Optimized Droplets",
+      "context": "16 GiB 2 vCPUs 4,000 GiB 1x 300 GiB $0.19494 $131.00"
+    },
+    {
+      "price": "$131.00",
+      "section": "Storage-Optimized Droplets",
+      "context": "16 GiB 2 vCPUs 4,000 GiB 1x 300 GiB $0.19494 $131.00"
+    },
+    {
+      "price": "$0.38988",
+      "section": "Storage-Optimized Droplets",
+      "context": "32 GiB 4 vCPUs 6,000 GiB 1x 600 GiB $0.38988 $262.00"
+    },
+    {
+      "price": "$262.00",
+      "section": "Storage-Optimized Droplets",
+      "context": "32 GiB 4 vCPUs 6,000 GiB 1x 600 GiB $0.38988 $262.00"
+    },
+    {
+      "price": "$0.77976",
+      "section": "Storage-Optimized Droplets",
+      "context": "64 GiB 8 vCPUs 7,000 GiB 1x 1,170 GiB $0.77976 $524.00"
+    },
+    {
+      "price": "$524.00",
+      "section": "Storage-Optimized Droplets",
+      "context": "64 GiB 8 vCPUs 7,000 GiB 1x 1,170 GiB $0.77976 $524.00"
+    },
+    {
+      "price": "$1.55952",
+      "section": "Storage-Optimized Droplets",
+      "context": "128 GiB 16 vCPUs 8,000 GiB 1x 2,340 GiB $1.55952 $1,048.00"
+    },
+    {
+      "price": "$1,048.00",
+      "section": "Storage-Optimized Droplets",
+      "context": "128 GiB 16 vCPUs 8,000 GiB 1x 2,340 GiB $1.55952 $1,048.00"
+    },
+    {
+      "price": "$2.33929",
+      "section": "Storage-Optimized Droplets",
+      "context": "192 GiB 24 vCPUs 9,000 GiB 1x 3,520 GiB $2.33929 $1,572.00"
+    },
+    {
+      "price": "$1,572.00",
+      "section": "Storage-Optimized Droplets",
+      "context": "192 GiB 24 vCPUs 9,000 GiB 1x 3,520 GiB $2.33929 $1,572.00"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Memory",
+        "vCPU",
+        "Transfer",
+        "SSD",
+        "$/hr",
+        "$/mo"
+      ],
+      [
+        "512 MiB",
+        "1 vCPU",
+        "500 GiB",
+        "10 GiB",
+        "$0.00595",
+        "$4.00"
+      ],
+      [
+        "1 GiB",
+        "1 vCPU",
+        "1,000 GiB",
+        "25 GiB",
+        "$0.00893",
+        "$6.00"
+      ],
+      [
+        "2 GiB",
+        "1 vCPU",
+        "2,000 GiB",
+        "50 GiB",
+        "$0.01786",
+        "$12.00"
+      ],
+      [
+        "2 GiB",
+        "2 vCPUs",
+        "3,000 GiB",
+        "60 GiB",
+        "$0.02679",
+        "$18.00"
+      ],
+      [
+        "4 GiB",
+        "2 vCPUs",
+        "4,000 GiB",
+        "80 GiB",
+        "$0.03571",
+        "$24.00"
+      ],
+      [
+        "8 GiB",
+        "4 vCPUs",
+        "5,000 GiB",
+        "160 GiB",
+        "$0.07143",
+        "$48.00"
+      ],
+      [
+        "16 GiB",
+        "8 vCPUs",
+        "6,000 GiB",
+        "320 GiB",
+        "$0.14286",
+        "$96.00"
+      ]
+    ],
+    [
+      [
+        "Memory",
+        "vCPU",
+        "Transfer",
+        "SSD Variant",
+        "SSD",
+        "$/hr",
+        "$/mo"
+      ],
+      [
+        "4 GiB",
+        "2 vCPUs",
+        "4,000 GiB",
+        "1x",
+        "25 GiB",
+        "$0.06250",
+        "$42.00"
+      ],
+      [
+        "8 GiB",
+        "4 vCPUs",
+        "5,000 GiB",
+        "1x",
+        "50 GiB",
+        "$0.12500",
+        "$84.00"
+      ],
+      [
+        "16 GiB",
+        "8 vCPUs",
+        "6,000 GiB",
+        "1x",
+        "100 GiB",
+        "$0.25000",
+        "$168.00"
+      ],
+      [
+        "32 GiB",
+        "16 vCPUs",
+        "7,000 GiB",
+        "1x",
+        "200 GiB",
+        "$0.50000",
+        "$336.00"
+      ],
+      [
+        "64 GiB",
+        "32 vCPUs",
+        "9,000 GiB",
+        "1x",
+        "400 GiB",
+        "$1.00000",
+        "$672.00"
+      ],
+      [
+        "96 GiB",
+        "48 vCPUs",
+        "11,000 GiB",
+        "1x",
+        "600 GiB",
+        "$1.50000",
+        "$1,008.00"
+      ]
+    ],
+    [
+      [
+        "Memory",
+        "vCPU",
+        "Transfer",
+        "SSD Variant",
+        "SSD",
+        "$/hr",
+        "$/mo"
+      ],
+      [
+        "8 GiB",
+        "2 vCPUs",
+        "4,000 GiB",
+        "1x",
+        "25 GiB",
+        "$0.09375",
+        "$63.00"
+      ],
+      [
+        "16 GiB",
+        "4 vCPUs",
+        "5,000 GiB",
+        "1x",
+        "50 GiB",
+        "$0.18750",
+        "$126.00"
+      ],
+      [
+        "32 GiB",
+        "8 vCPUs",
+        "6,000 GiB",
+        "1x",
+        "100 GiB",
+        "$0.37500",
+        "$252.00"
+      ],
+      [
+        "64 GiB",
+        "16 vCPUs",
+        "7,000 GiB",
+        "1x",
+        "200 GiB",
+        "$0.75000",
+        "$504.00"
+      ],
+      [
+        "128 GiB",
+        "32 vCPUs",
+        "8,000 GiB",
+        "1x",
+        "400 GiB",
+        "$1.50000",
+        "$1,008.00"
+      ],
+      [
+        "160 GiB",
+        "40 vCPUs",
+        "9,000 GiB",
+        "1x",
+        "500 GiB",
+        "$1.87500",
+        "$1,260.00"
+      ]
+    ],
+    [
+      [
+        "Memory",
+        "vCPU",
+        "Transfer",
+        "SSD Variant",
+        "SSD",
+        "$/hr",
+        "$/mo"
+      ],
+      [
+        "16 GiB",
+        "2 vCPUs",
+        "4,000 GiB",
+        "1x",
+        "50 GiB",
+        "$0.12500",
+        "$84.00"
+      ],
+      [
+        "32 GiB",
+        "4 vCPUs",
+        "6,000 GiB",
+        "1x",
+        "100 GiB",
+        "$0.25000",
+        "$168.00"
+      ],
+      [
+        "64 GiB",
+        "8 vCPUs",
+        "7,000 GiB",
+        "1x",
+        "200 GiB",
+        "$0.50000",
+        "$336.00"
+      ],
+      [
+        "128 GiB",
+        "16 vCPUs",
+        "8,000 GiB",
+        "1x",
+        "400 GiB",
+        "$1.00000",
+        "$672.00"
+      ],
+      [
+        "192 GiB",
+        "24 vCPUs",
+        "9,000 GiB",
+        "1x",
+        "600 GiB",
+        "$1.50000",
+        "$1,008.00"
+      ],
+      [
+        "256 GiB",
+        "32 vCPUs",
+        "10,000 GiB",
+        "1x",
+        "800 GiB",
+        "$2.00000",
+        "$1,344.00"
+      ]
+    ],
+    [
+      [
+        "Memory",
+        "vCPU",
+        "Transfer",
+        "SSD Variant",
+        "SSD",
+        "$/hr",
+        "$/mo"
+      ],
+      [
+        "16 GiB",
+        "2 vCPUs",
+        "4,000 GiB",
+        "1x",
+        "300 GiB",
+        "$0.19494",
+        "$131.00"
+      ],
+      [
+        "32 GiB",
+        "4 vCPUs",
+        "6,000 GiB",
+        "1x",
+        "600 GiB",
+        "$0.38988",
+        "$262.00"
+      ],
+      [
+        "64 GiB",
+        "8 vCPUs",
+        "7,000 GiB",
+        "1x",
+        "1,170 GiB",
+        "$0.77976",
+        "$524.00"
+      ],
+      [
+        "128 GiB",
+        "16 vCPUs",
+        "8,000 GiB",
+        "1x",
+        "2,340 GiB",
+        "$1.55952",
+        "$1,048.00"
+      ],
+      [
+        "192 GiB",
+        "24 vCPUs",
+        "9,000 GiB",
+        "1x",
+        "3,520 GiB",
+        "$2.33929",
+        "$1,572.00"
+      ],
+      [
+        "256 GiB",
+        "32 vCPUs",
+        "10,000 GiB",
+        "1x",
+        "4,690 GiB",
+        "$3.11905",
+        "$2,096.00"
+      ]
+    ],
+    [
+      [
+        "vCPUs",
+        "vCPUs $/hr",
+        "Memory",
+        "Memory $/hr",
+        "Boot disk",
+        "Boot disk $/hr",
+        "Total $/hr"
+      ],
+      [
+        "2vCPUs",
+        "$0.0560/hr",
+        "4GB",
+        "$0.0162/hr",
+        "50GB",
+        "$0.006850/hr",
+        "$0.07902/hr"
+      ]
+    ]
+  ],
+  "offers": [
+    "Discounts, revenue share, and more for businesses"
+  ],
+  "specs": [
+    {
+      "label": "vCPU",
+      "values": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "48",
+        "40",
+        "24",
+        "64"
+      ]
+    },
+    {
+      "label": "RAM",
+      "values": [
+        "512 GB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/digitalocean/home.jpg",
+    "logo": "media/providers/digitalocean/logo.svg",
+    "ogImage": "media/providers/digitalocean/og.jpg",
+    "pricingScreenshot": "media/providers/digitalocean/pricing.jpg"
+  },
+  "bodySample": "Prompt Caching is now GA on DigitalOcean Serverless Inference Introducing Agent Droplets New NSA guidance on post-quantum cryptography. See where DigitalOcean stands and what to do now. Read the blog Blog Docs Careers Get Support Contact Sales DigitalOcean Products Featured AI Products Compute Containers and Images Managed Databases Management and Dev Tools Networking Security Storage Browse all products Featured AI Products Managed Agents Run AI agents in the cloud with governed tool access New Learning Services Improve agents and models with evidence New Data Services Store, retrieve, and surface the context you need Inference Engine Run inference at scale with policy-driven routing Model Library Discover, compare, and evaluate AI models GPU Droplets GPU-powered virtual machines to build and run AI apps Browse all products Solutions AI/ML CMS Data and IoT Developer Tools Gaming and Media Hosting Security and Networking Startups and SMBs Web and App Platforms See all solutions AI/ML AI HR Knowledge Assistant Deploy AI tools developed for Human Resources AI Training GPU Accelerate model training with dedicated GPU infrastructure AI Recommendation Engine Build tools to personalize u"
+}

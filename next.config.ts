@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   // Without this, "next dev" blocks 127.0.0.1 and pages opened there never become interactive.
   allowedDevOrigins: ["127.0.0.1"],
   turbopack: { root: __dirname },
+  async redirects() {
+    return [{ source: "/tools/renewal-cost-calculator", destination: "/tools/hosting-true-cost", permanent: true }];
+  },
   async headers() {
     return [{ source: "/(.*)", headers: [
       { key: "X-Content-Type-Options", value: "nosniff" },

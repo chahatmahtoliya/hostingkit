@@ -38,14 +38,6 @@ export const calcPack: Pack[] = [
       return result("info", `Final price: ${money(final)}.`, rows([["You save", money(p - final)], ["Real total discount", `${p ? money(((p - final) / p) * 100) : 0}%`]]));
     }),
 
-  t("renewal-cost-calculator", "Hosting and Domain Cost Calculator", [n("first", "First year price", "199"), n("renew", "Renewal price per year", "899"), n("years", "How many years", "3", { value: "3" })],
-    ["Shows the real cost over several years.", "Before buying an offer with a low first price.", "Compare plans by the total, including renewals and tax.", "A cheap first year often renews at several times the price."],
-    ({ first, renew, years }) => {
-      const a = num(first, "the first year price"), b = num(renew, "the renewal price"), y = Math.floor(num(years, "the years", 1, 20));
-      const total = a + b * (y - 1);
-      return result("info", `${money(total)} over ${y} year${y === 1 ? "" : "s"}, about ${money(total / y)} a year.`, table(["Year", "Paid", "Total so far"], Array.from({ length: y }, (_, i) => [i + 1, money(i ? b : a), money(a + b * i)])));
-    }),
-
   t("download-time-calculator", "Download and Upload Time Calculator", [n("size", "File size", "500"), sel("unit", "Size unit", ["MB", "GB", "TB", "KB"]), n("speed", "Speed in Mbps", "50")],
     ["Estimates how long a transfer takes.", "Planning backups or a site move.", "Mbps means megabits; 8 bits make 1 byte. Real transfers are usually slower.", "It tells you whether a backup or move fits in your quiet hours."],
     ({ size, unit, speed }) => {

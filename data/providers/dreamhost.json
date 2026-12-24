@@ -1,0 +1,197 @@
+{
+  "id": "dreamhost",
+  "name": "DreamHost",
+  "url": "https://www.dreamhost.com",
+  "types": [
+    "shared",
+    "wordpress",
+    "vps",
+    "cloud",
+    "domain"
+  ],
+  "regions": [
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:35:15.292Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://www.dreamhost.com/hosting/shared/",
+  "finalUrl": "https://www.dreamhost.com/hosting/",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Web Hosting Plans — 100% Uptime, 24/7 Support | DreamHost",
+    "description": "Discover fast, secure, and reliable hosting at DreamHost. Choose Shared, VPS, or DreamPress plans with 24/7 support, 100% uptime, and a money-back guarantee!",
+    "canonical": "https://www.dreamhost.com/hosting/"
+  },
+  "headings": {
+    "h1": [
+      "Choose Your Hosting Plan"
+    ],
+    "h2": [
+      "Hosting Features For Your Big Ideas",
+      "We make sure your purpose is our purpose",
+      "What do our customers say?",
+      "Frequently Asked Questions",
+      "Need some help?",
+      "Footer",
+      "Privacy Preference Center",
+      "Privacy Preference Center"
+    ]
+  },
+  "plans": [
+    {
+      "name": "Web Hosting Launch",
+      "price": "$10.99",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": "about Web Hosting Launch",
+      "features": [
+        "about Web Hosting Launch"
+      ],
+      "cta": {
+        "text": "Sign Up Now",
+        "href": "https://www.dreamhost.com/cart/?serviceType=3638&promo=WH-BF2025&leadSource=%2Fhosting%2F"
+      },
+      "rawText": "Sign Up Now Learn more about Web Hosting Launch Auto-renews at $10.99 /mo after 1 year."
+    },
+    {
+      "name": "DreamPress 1",
+      "price": "$19.99",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": "about DreamPress 1",
+      "features": [
+        "about DreamPress 1"
+      ],
+      "cta": {
+        "text": "Sign Up Now",
+        "href": "https://www.dreamhost.com/cart/?serviceType=3618&promo=DP-BF2025&leadSource=%2Fhosting%2F"
+      },
+      "rawText": "Sign Up Now Learn more about DreamPress 1 Auto-renews at $19.99 /mo after 1 year."
+    },
+    {
+      "name": "Managed VPS Business",
+      "price": "$31.99",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": "about Managed VPS Business",
+      "features": [
+        "about Managed VPS Business"
+      ],
+      "cta": {
+        "text": "Sign Up Now",
+        "href": "https://www.dreamhost.com/cart/?serviceType=1871&promo=MVPS-HOL2026&leadSource=%2Fhosting%2F"
+      },
+      "rawText": "Sign Up Now Learn more about Managed VPS Business Auto-renews at $31.99 /mo after 1 year."
+    },
+    {
+      "name": "Self Managed VPS",
+      "price": "$11.99",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": "about Self Managed VPS",
+      "features": [
+        "about Self Managed VPS"
+      ],
+      "cta": {
+        "text": "Sign Up Now",
+        "href": "https://www.dreamhost.com/cart/?serviceType=3776&promo=VPS-HOL2026&leadSource=%2Fhosting%2F"
+      },
+      "rawText": "Sign Up Now Learn more about Self Managed VPS Auto-renews at $11.99 /mo after 1 year."
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$2.89",
+      "section": null,
+      "context": "First year at $2.89 /mo SAVE 75% View more info"
+    },
+    {
+      "price": "$10.99",
+      "section": null,
+      "context": "Sign Up Now Learn more about Web Hosting Launch Auto-renews at $10.99 /mo after 1 year."
+    },
+    {
+      "price": "$14.99",
+      "section": null,
+      "context": "First year at $14.99 /mo SAVE 40% View more info"
+    },
+    {
+      "price": "$19.99",
+      "section": null,
+      "context": "Sign Up Now Learn more about DreamPress 1 Auto-renews at $19.99 /mo after 1 year."
+    },
+    {
+      "price": "$9.99",
+      "section": null,
+      "context": "First year at $9.99 /mo SAVE 73% View more info"
+    },
+    {
+      "price": "$31.99",
+      "section": null,
+      "context": "Sign Up Now Learn more about Managed VPS Business Auto-renews at $31.99 /mo after 1 year."
+    },
+    {
+      "price": "$5.99",
+      "section": null,
+      "context": "First year at $5.99 /mo SAVE 62% View more info"
+    },
+    {
+      "price": "$11.99",
+      "section": null,
+      "context": "Sign Up Now Learn more about Self Managed VPS Auto-renews at $11.99 /mo after 1 year."
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "SAVE",
+    "Liftoff",
+    "Do hosting plans include a free domain name?"
+  ],
+  "specs": [
+    {
+      "label": "vCPU",
+      "values": [
+        "2"
+      ]
+    },
+    {
+      "label": "RAM",
+      "values": [
+        "2 GB",
+        "4 GB"
+      ]
+    },
+    {
+      "label": "Storage",
+      "values": [
+        "25 GB",
+        "15 GB",
+        "60 GB",
+        "75 GB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/dreamhost/home.jpg",
+    "logo": "media/providers/dreamhost/logo.png",
+    "ogImage": "media/providers/dreamhost/og.jpg",
+    "pricingScreenshot": "media/providers/dreamhost/pricing.jpg"
+  },
+  "bodySample": "Meet Remixer: Build a site with your words, not code. Start for Free Knowledge Base News Support $ USD English DreamHost WebsitesAI WordPress Hosting Domains Email Pro Services Pricing Login Get Started Choose Your Hosting Plan Length of subscription Yearly Holiday Sale FOR EVERYDAY WEBSITES Web Hosting Launch Reliable hosting for new or simple sites. ON SALE First year at $2.89 /mo SAVE 75% View more info Sign Up Now Learn more about Web Hosting Launch Auto-renews at $10.99 /mo after 1 year. ✓ 25 Websites View more info ✓ Liftoff AI Website Builder View more info ✓ 40k Monthly Visits View more info ✓ 25 GB NVMe SSD storage View more info ✓ Unmetered Bandwidth View more info View more features for Web Hosting Launch FOR WORDPRESS WEBSITES DreamPress 1 Managed WordPress hosting built for speed. ON SALE First year at $14.99 /mo SAVE 40% View more info Sign Up Now Learn more about DreamPress 1 Auto-renews at $19.99 /mo after 1 year. ✓ 1 Website View more info ✓ 15 GB NVMe SSD storage View more info ✓ 40k Monthly Visits View more info ✓ 14 Days Backup Retention ‡ View more info ✓ Automated + On-Demand Performance Scans View more info NEW View more features for DreamPress 1 MANAGED VPS "
+}

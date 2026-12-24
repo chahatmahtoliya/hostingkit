@@ -1,0 +1,932 @@
+{
+  "id": "aws",
+  "name": "Amazon Web Services",
+  "url": "https://aws.amazon.com",
+  "types": [
+    "cloud",
+    "vps",
+    "platform",
+    "static",
+    "domain",
+    "dedicated"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:39:34.478Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://aws.amazon.com/lightsail/pricing/",
+  "finalUrl": "https://aws.amazon.com/lightsail/pricing/",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Amazon Lightsail Pricing",
+    "description": "",
+    "canonical": "https://aws.amazon.com/lightsail/pricing/"
+  },
+  "headings": {
+    "h1": [
+      "Amazon Lightsail pricing"
+    ],
+    "h2": [
+      "Select your cookie preferences",
+      "Customize cookie preferences",
+      "Your privacy choices",
+      "Unable to save cookie preferences",
+      "Why Amazon Lightsail?",
+      "No-nonsense monthly pricing",
+      "AWS Free Tier",
+      "Virtual servers",
+      "Containers",
+      "Object storage",
+      "Managed databases",
+      "CDN distributions",
+      "Load balancer",
+      "Block storage",
+      "Instance and disk snapshots (manual and automatic)",
+      "Lightsail for Research",
+      "Pricing examples",
+      "Additional pricing resources",
+      "How to get started",
+      "Learn",
+      "Resources",
+      "Developers",
+      "Help"
+    ]
+  },
+  "plans": [
+    {
+      "name": "0.5 GB RAM",
+      "price": "$5",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "0.5 GB memory",
+        "2 vCPU",
+        "20 GB SSD",
+        "1 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$5 USD/mo 0.5 GB Memory 2 vCPUs*** 20 GB SSD Disk 1 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "1 GB RAM",
+      "price": "$7",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "1 GB memory",
+        "2 vCPU",
+        "40 GB SSD",
+        "2 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$7 USD/mo 1 GB Memory 2 vCPUs*** 40 GB SSD Disk 2 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "2 GB RAM",
+      "price": "$12",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "2 GB memory",
+        "2 vCPU",
+        "60 GB SSD",
+        "3 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$12 USD/mo 2 GB Memory 2 vCPUs*** 60 GB SSD Disk 3 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "4 GB RAM",
+      "price": "$24",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "4 GB memory",
+        "2 vCPU",
+        "80 GB SSD",
+        "4 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$24 USD/mo 4 GB Memory 2 vCPUs 80 GB SSD Disk 4 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "8 GB RAM",
+      "price": "$44",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "8 GB memory",
+        "2 vCPU",
+        "160 GB SSD",
+        "5 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$44 USD/mo 8 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "16 GB RAM",
+      "price": "$84",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "16 GB memory",
+        "4 vCPU",
+        "320 GB SSD",
+        "6 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$84 USD/mo 16 GB Memory 4 vCPUs 320 GB SSD Disk 6 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "32 GB RAM",
+      "price": "$164",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "32 GB memory",
+        "8 vCPU",
+        "640 GB SSD",
+        "7 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$164 USD/mo 32 GB Memory 8 vCPUs 640 GB SSD Disk 7 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "64 GB RAM",
+      "price": "$384",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "64 GB memory",
+        "16 vCPU",
+        "1280 GB SSD",
+        "8 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$384 USD/mo 64 GB Memory 16 vCPUs 1280 GB SSD Disk 8 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "128 GB RAM",
+      "price": "$884",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "128 GB memory",
+        "32 vCPU",
+        "1280 GB SSD",
+        "9 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$884 USD/mo 128 GB Memory 32 vCPUs 1280 GB SSD Disk 9 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "192 GB RAM",
+      "price": "$1,324",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "192 GB memory",
+        "48 vCPU",
+        "1280 GB SSD",
+        "10 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$1,324 USD/mo 192 GB Memory 48 vCPUs 1280 GB SSD Disk 10 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "256 GB RAM",
+      "price": "$1,764",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "256 GB memory",
+        "64 vCPU",
+        "1280 GB SSD",
+        "10 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$1,764 USD/mo 256 GB Memory 64 vCPUs 1280 GB SSD Disk 10 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "16 GB RAM",
+      "price": "$74",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "16 GB memory",
+        "2 vCPU",
+        "160 GB SSD",
+        "5 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$74 USD/mo 16 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "32 GB RAM",
+      "price": "$144",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "32 GB memory",
+        "4 vCPU",
+        "320 GB SSD",
+        "6 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$144 USD/mo 32 GB Memory 4 vCPUs 320 GB SSD Disk 6 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "64 GB RAM",
+      "price": "$294",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "64 GB memory",
+        "8 vCPU",
+        "640 GB SSD",
+        "7 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$294 USD/mo 64 GB Memory 8 vCPUs 640 GB SSD Disk 7 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "128 GB RAM",
+      "price": "$584",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "128 GB memory",
+        "16 vCPU",
+        "1280 GB SSD",
+        "8 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$584 USD/mo 128 GB Memory 16 vCPUs 1280 GB SSD Disk 8 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "256 GB RAM",
+      "price": "$1,174",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "256 GB memory",
+        "32 vCPU",
+        "1280 GB SSD",
+        "9 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$1,174 USD/mo 256 GB Memory 32 vCPUs 1280 GB SSD Disk 9 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "384 GB RAM",
+      "price": "$1,764",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "384 GB memory",
+        "48 vCPU",
+        "1280 GB SSD",
+        "10 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$1,764 USD/mo 384 GB Memory 48 vCPUs 1280 GB SSD Disk 10 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "512 GB RAM",
+      "price": "$2,344",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "512 GB memory",
+        "64 vCPU",
+        "1280 GB SSD",
+        "10 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$2,344 USD/mo 512 GB Memory 64 vCPUs 1280 GB SSD Disk 10 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "4 GB RAM",
+      "price": "$42",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "4 GB memory",
+        "2 vCPU",
+        "160 GB SSD",
+        "5 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$42 USD/mo 4 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*",
+      "source": "price-block"
+    },
+    {
+      "name": "8 GB RAM",
+      "price": "$84",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "8 GB memory",
+        "4 vCPU",
+        "320 GB SSD",
+        "6 TB transfer"
+      ],
+      "cta": null,
+      "rawText": "$84 USD/mo 8 GB Memory 4 vCPUs 320 GB SSD Disk 6 TB Transfer*",
+      "source": "price-block"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$5",
+      "section": null,
+      "context": "$5 USD/mo 0.5 GB Memory 2 vCPUs*** 20 GB SSD Disk 1 TB Transfer*"
+    },
+    {
+      "price": "$7",
+      "section": null,
+      "context": "$7 USD/mo 1 GB Memory 2 vCPUs*** 40 GB SSD Disk 2 TB Transfer*"
+    },
+    {
+      "price": "$12",
+      "section": null,
+      "context": "$12 USD/mo 2 GB Memory 2 vCPUs*** 60 GB SSD Disk 3 TB Transfer*"
+    },
+    {
+      "price": "$24",
+      "section": null,
+      "context": "$24 USD/mo 4 GB Memory 2 vCPUs 80 GB SSD Disk 4 TB Transfer*"
+    },
+    {
+      "price": "$44",
+      "section": null,
+      "context": "$44 USD/mo 8 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*"
+    },
+    {
+      "price": "$84",
+      "section": null,
+      "context": "$84 USD/mo 16 GB Memory 4 vCPUs 320 GB SSD Disk 6 TB Transfer*"
+    },
+    {
+      "price": "$164",
+      "section": null,
+      "context": "$164 USD/mo 32 GB Memory 8 vCPUs 640 GB SSD Disk 7 TB Transfer*"
+    },
+    {
+      "price": "$384",
+      "section": null,
+      "context": "$384 USD/mo 64 GB Memory 16 vCPUs 1280 GB SSD Disk 8 TB Transfer*"
+    },
+    {
+      "price": "$884",
+      "section": null,
+      "context": "$884 USD/mo 128 GB Memory 32 vCPUs 1280 GB SSD Disk 9 TB Transfer*"
+    },
+    {
+      "price": "$1,324",
+      "section": null,
+      "context": "$1,324 USD/mo 192 GB Memory 48 vCPUs 1280 GB SSD Disk 10 TB Transfer*"
+    },
+    {
+      "price": "$1,764",
+      "section": null,
+      "context": "$1,764 USD/mo 256 GB Memory 64 vCPUs 1280 GB SSD Disk 10 TB Transfer*"
+    },
+    {
+      "price": "$74",
+      "section": null,
+      "context": "$74 USD/mo 16 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*"
+    },
+    {
+      "price": "$144",
+      "section": null,
+      "context": "$144 USD/mo 32 GB Memory 4 vCPUs 320 GB SSD Disk 6 TB Transfer*"
+    },
+    {
+      "price": "$294",
+      "section": null,
+      "context": "$294 USD/mo 64 GB Memory 8 vCPUs 640 GB SSD Disk 7 TB Transfer*"
+    },
+    {
+      "price": "$584",
+      "section": null,
+      "context": "$584 USD/mo 128 GB Memory 16 vCPUs 1280 GB SSD Disk 8 TB Transfer*"
+    },
+    {
+      "price": "$1,174",
+      "section": null,
+      "context": "$1,174 USD/mo 256 GB Memory 32 vCPUs 1280 GB SSD Disk 9 TB Transfer*"
+    },
+    {
+      "price": "$1,764",
+      "section": null,
+      "context": "$1,764 USD/mo 384 GB Memory 48 vCPUs 1280 GB SSD Disk 10 TB Transfer*"
+    },
+    {
+      "price": "$2,344",
+      "section": null,
+      "context": "$2,344 USD/mo 512 GB Memory 64 vCPUs 1280 GB SSD Disk 10 TB Transfer*"
+    },
+    {
+      "price": "$42",
+      "section": null,
+      "context": "$42 USD/mo 4 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*"
+    },
+    {
+      "price": "$84",
+      "section": null,
+      "context": "$84 USD/mo 8 GB Memory 4 vCPUs 320 GB SSD Disk 6 TB Transfer*"
+    },
+    {
+      "price": "$168",
+      "section": null,
+      "context": "$168 USD/mo 16 GB Memory 8 vCPUs 640 GB SSD Disk 7 TB Transfer*"
+    },
+    {
+      "price": "$336",
+      "section": null,
+      "context": "$336 USD/mo 32 GB Memory 16 vCPUs 1280 GB SSD Disk 8 TB Transfer*"
+    },
+    {
+      "price": "$844",
+      "section": null,
+      "context": "$844 USD/mo 72 GB Memory 36 vCPUs 1280 GB SSD Disk 9 TB Transfer*"
+    },
+    {
+      "price": "$1,126",
+      "section": null,
+      "context": "$1,126 USD/mo 96 GB Memory 48 vCPUs 1280 GB SSD Disk 10 TB Transfer*"
+    },
+    {
+      "price": "$1,688",
+      "section": null,
+      "context": "$1,688 USD/mo 144 GB Memory 72 vCPUs 1280 GB SSD Disk 10 TB Transfer*"
+    },
+    {
+      "price": "$9.50",
+      "section": null,
+      "context": "$9.50 USD/mo 0.5 GB Memory 2 vCPUs*** 30 GB SSD Disk 1 TB Transfer*"
+    },
+    {
+      "price": "$14",
+      "section": null,
+      "context": "$14 USD/mo 1 GB Memory 2 vCPUs*** 40 GB SSD Disk 2 TB Transfer*"
+    },
+    {
+      "price": "$22",
+      "section": null,
+      "context": "$22 USD/mo 2 GB Memory 2 vCPUs*** 60 GB SSD Disk 3 TB Transfer*"
+    },
+    {
+      "price": "$44",
+      "section": null,
+      "context": "$44 USD/mo 4 GB Memory 2 vCPUs 80 GB SSD Disk 4 TB Transfer*"
+    },
+    {
+      "price": "$74",
+      "section": null,
+      "context": "$74 USD/mo 8 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*"
+    },
+    {
+      "price": "$124",
+      "section": null,
+      "context": "$124 USD/mo 16 GB Memory 4 vCPUs 320 GB SSD Disk 6 TB Transfer*"
+    },
+    {
+      "price": "$244",
+      "section": null,
+      "context": "$244 USD/mo 32 GB Memory 8 vCPUs 640 GB SSD Disk 7 TB Transfer*"
+    },
+    {
+      "price": "$574",
+      "section": null,
+      "context": "$574 USD/mo 64 GB Memory 16 vCPUs 1280 GB SSD Disk 8 TB Transfer*"
+    },
+    {
+      "price": "$1,254",
+      "section": null,
+      "context": "$1,254 USD/mo 128 GB Memory 32 vCPUs 1280 GB SSD Disk 9 TB Transfer*"
+    },
+    {
+      "price": "$1,884",
+      "section": null,
+      "context": "$1,884 USD/mo 192 GB Memory 48 vCPUs 1280 GB SSD Disk 10 TB Transfer*"
+    },
+    {
+      "price": "$2,504",
+      "section": null,
+      "context": "$2,504 USD/mo 256 GB Memory 64 vCPUs 1280 GB SSD Disk 10 TB Transfer*"
+    },
+    {
+      "price": "$134",
+      "section": null,
+      "context": "$134 USD/mo 16 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*"
+    },
+    {
+      "price": "$264",
+      "section": null,
+      "context": "$264 USD/mo 32 GB Memory4 vCPUs320 GB SSD Disk6 TB Transfer*"
+    },
+    {
+      "price": "$524",
+      "section": null,
+      "context": "$524 USD/mo 64 GB Memory8 vCPUs640 GB SSD Disk7 TB Transfer*"
+    },
+    {
+      "price": "$1,044",
+      "section": null,
+      "context": "$1,044 USD/mo 128 GB Memory16 vCPUs1280 GB SSD Disk8 TB Transfer*"
+    },
+    {
+      "price": "$2,104",
+      "section": null,
+      "context": "$2,104 USD/mo 256 GB Memory32 vCPUs1280 GB SSD Disk9 TB Transfer*"
+    },
+    {
+      "price": "$3,164",
+      "section": null,
+      "context": "$3,164 USD/mo 384 GB Memory48 vCPUs1280 GB SSD Disk10 TB Transfer*"
+    },
+    {
+      "price": "$4,204",
+      "section": null,
+      "context": "$4,204 USD/mo 512 GB Memory64 vCPUs1280 GB SSD Disk10 TB Transfer*"
+    },
+    {
+      "price": "$100",
+      "section": null,
+      "context": "$100 USD/mo 4 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*"
+    },
+    {
+      "price": "$200",
+      "section": null,
+      "context": "$200 USD/mo 8 GB Memory4 vCPUs320 GB SSD Disk6 TB Transfer*"
+    },
+    {
+      "price": "$400",
+      "section": null,
+      "context": "$400 USD/mo 16 GB Memory8 vCPUs640 GB SSD Disk7 TB Transfer*"
+    },
+    {
+      "price": "$800",
+      "section": null,
+      "context": "$800 USD/mo 32 GB Memory16 vCPUs1280 GB SSD Disk8 TB Transfer*"
+    },
+    {
+      "price": "$1,888",
+      "section": null,
+      "context": "$1,888 USD/mo 72 GB Memory36 vCPUs1280 GB SSD Disk9 TB Transfer*"
+    },
+    {
+      "price": "$2,518",
+      "section": null,
+      "context": "$2,518 USD/mo 96 GB Memory48 vCPUs1280 GB SSD Disk10 TB Transfer*"
+    },
+    {
+      "price": "$3,776",
+      "section": null,
+      "context": "$3,776 USD/mo 144 GB Memory72 vCPUs1280 GB SSD Disk10 TB Transfer*"
+    },
+    {
+      "price": "$3.50",
+      "section": null,
+      "context": "$3.50 USD/mo 512 MB Memory 2 vCPUs 20 GB SSD Disk 1 TB Transfer*"
+    },
+    {
+      "price": "$5",
+      "section": null,
+      "context": "$5 USD/mo 1 GB Memory 2 vCPUs 40 GB SSD Disk 2 TB Transfer*"
+    },
+    {
+      "price": "$10",
+      "section": null,
+      "context": "$10 USD/mo 2 GB Memory 2 vCPUs 60 GB SSD Disk 3 TB Transfer*"
+    },
+    {
+      "price": "$20",
+      "section": null,
+      "context": "$20 USD/mo 4 GB Memory 2 vCPUs 80 GB SSD Disk 4 TB Transfer*"
+    },
+    {
+      "price": "$40",
+      "section": null,
+      "context": "$40 USD/mo 8 GB Memory 2 vCPUs 160 GB SSD Disk 5 TB Transfer*"
+    },
+    {
+      "price": "$80",
+      "section": null,
+      "context": "$80 USD/mo 16 GB Memory 4 vCPUs 320 GB SSD Disk 6 TB Transfer*"
+    },
+    {
+      "price": "$160",
+      "section": null,
+      "context": "$160 USD/mo 32 GB Memory 8 vCPUs 640 GB SSD Disk 7 TB Transfer*"
+    },
+    {
+      "price": "$380",
+      "section": null,
+      "context": "$380 USD/mo 64 GB Memory 16 vCPUs 1280 GB SSD Disk 8 TB Transfer*"
+    },
+    {
+      "price": "$880",
+      "section": null,
+      "context": "$880 USD/mo 128GB Memory 32 vCPUs 1280 GB SSD Disk 9 TB Transfer*"
+    },
+    {
+      "price": "$1,320",
+      "section": null,
+      "context": "$1,320 USD/mo 192GB Memory 48 vCPUs 1280 GB SSD Disk 10 TB Transfer*"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "US East (N. Virginia)",
+        "US East (Ohio)",
+        "US West (Oregon)",
+        "Canada (Central)",
+        "Europe (Frankfurt)",
+        "Europe (Ireland)",
+        "Europe (London)",
+        "Europe (Paris)",
+        "Europe (Stockholm)",
+        "Asia Pacific (Jakarta)",
+        "Asia Pacific (Malaysia)",
+        "Asia Pacific (Mumbai)",
+        "Asia Pacific (Singapore)",
+        "Asia Pacific (Sydney)",
+        "Asia Pacific (Tokyo)",
+        "Asia Pacific (Seoul)",
+        "Asia Pacific (Hong Kong)",
+        "Europe (Spain)",
+        "South America (Sao Paulo)"
+      ],
+      [
+        "Storage",
+        "$0.023 USD/GB",
+        "$0.023 USD/GB",
+        "$0.023 USD/GB",
+        "$0.025 USD/GB",
+        "$0.0245 USD/GB",
+        "$0.023 USD/GB",
+        "$0.024 USD/GB",
+        "$0.024 USD/GB",
+        "$0.023 USD/GB",
+        "$0.023 USD/GB",
+        "$0.023 USD/GB",
+        "$0.025 USD/GB",
+        "$0.025 USD/GB",
+        "$0.025 USD/GB",
+        "$0.025 USD/GB",
+        "$0.025 USD/GB",
+        "$0.023 USD/GB",
+        "$0.023 USD/GB",
+        "$0.023 USD/GB"
+      ],
+      [
+        "Transfer",
+        "$0.09 USD/GB",
+        "$0.09 USD/GB",
+        "$0.09 USD/GB",
+        "$0.09 USD/GB",
+        "$0.09 USD/GB",
+        "$0.09 USD/GB",
+        "$0.09 USD/GB",
+        "$0.09 USD/GB",
+        "$0.09 USD/GB",
+        "$0.132 USD/GB",
+        "$0.108 USD/GB",
+        "$0.1093 USD/GB",
+        "$0.12 USD/GB",
+        "$0.114 USD/GB",
+        "$0.114 USD/GB",
+        "$0.126 USD/GB",
+        "$0.09 USD/GB",
+        "$0.12 USD/GB",
+        "$0.15 USD/GB"
+      ]
+    ],
+    [
+      [
+        "Memory",
+        "vCPU",
+        "Storage",
+        "Transfer*",
+        "Price"
+      ],
+      [
+        "Standard XL",
+        "8GB",
+        "4",
+        "50GB",
+        "0.5TB",
+        "$0.90 USD/hr"
+      ],
+      [
+        "Standard 2XL",
+        "16GB",
+        "8",
+        "50GB",
+        "0.5TB",
+        "$1.11 USD/hr"
+      ],
+      [
+        "Standard 4XL",
+        "32GB",
+        "16",
+        "50GB",
+        "0.5TB",
+        "$1.53 USD/hr"
+      ],
+      [
+        "GPU XL",
+        "16GB",
+        "4",
+        "50GB",
+        "1TB",
+        "$2.37 USD/hr"
+      ],
+      [
+        "GPU 2XL",
+        "32GB",
+        "8",
+        "50GB",
+        "1TB",
+        "$2.64 USD/hr"
+      ],
+      [
+        "GPU 4XL",
+        "64GB",
+        "16",
+        "50GB",
+        "1TB",
+        "$3.18 USD/hr"
+      ]
+    ]
+  ],
+  "offers": [
+    "Save preferences",
+    "Unable to save cookie preferences"
+  ],
+  "specs": [
+    {
+      "label": "vCPU",
+      "values": [
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "48",
+        "64",
+        "36",
+        "72",
+        "1"
+      ]
+    },
+    {
+      "label": "RAM",
+      "values": [
+        "0.5 GB",
+        "1 GB",
+        "2 GB",
+        "4 GB",
+        "8 GB",
+        "16 GB",
+        "32 GB",
+        "64 GB",
+        "128 GB",
+        "192 GB",
+        "256 GB",
+        "384 GB"
+      ]
+    },
+    {
+      "label": "Storage",
+      "values": [
+        "20 GB",
+        "40 GB",
+        "60 GB",
+        "80 GB",
+        "160 GB",
+        "320 GB",
+        "640 GB",
+        "1280 GB",
+        "120 GB",
+        "240 GB",
+        "480 GB",
+        "960 GB"
+      ]
+    },
+    {
+      "label": "Transfer",
+      "values": [
+        "1 TB",
+        "2 TB",
+        "3 TB",
+        "4 TB",
+        "5 TB",
+        "6 TB",
+        "7 TB",
+        "8 TB",
+        "9 TB",
+        "10 TB",
+        "5 GB",
+        "100 GB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/aws/home.jpg",
+    "logo": "media/providers/aws/logo.png",
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/aws/pricing.jpg"
+  },
+  "bodySample": "Skip to main content English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Sign in to console Create account Amazon Lightsail Overview Features Pricing Getting Started Resource Center FAQs Customers Partner with Lightsail Compute Amazon Lightsail Pricing Amazon Lightsail pricing Get started for free Request a pricing quote Why Amazon Lightsail? With Amazon Lightsail, you pay a low, predictable price. Lightsail bundles resources like memory, vCPU, and solid-state drive (SSD) storage into one plan, so budgeting is easy and straightforward. No-nonsense monthly pricing Focus on your code, not your bill. Lightsail bundles all the resources you need into a single, simple price. Get started with Lightsail for free Included in all Lightsail plans* Static IP address Intuitive management console DNS management One-click SSH terminal access (Linux/Unix) One-click RDP access (Windows) Powerful API Highly available SSD storage Server monitoring *Some features are not available in Lightsail for Research. Please visit Lightsail for Research FAQs to learn more. AWS Free Tier As part of the AWS Free Tier, you can get started with Am"
+}

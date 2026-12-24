@@ -1,0 +1,669 @@
+{
+  "id": "namecheap",
+  "name": "Namecheap",
+  "url": "https://www.namecheap.com",
+  "types": [
+    "domain",
+    "shared",
+    "wordpress",
+    "vps",
+    "dedicated"
+  ],
+  "regions": [
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:43:14.151Z",
+  "status": "partial",
+  "notes": [
+    "pricing page returned 403; fell back to home page",
+    "home page returned 403"
+  ],
+  "pricingUrl": "https://www.namecheap.com/hosting/",
+  "finalUrl": "https://www.namecheap.com/",
+  "homeStatus": 403,
+  "pricingStatus": 403,
+  "httpStatus": 403,
+  "currency": "USD",
+  "meta": {
+    "title": "Buy a domain name - Register cheap domain names from $0.99 - Namecheap",
+    "description": "Register domain names at Namecheap. Buy cheap domain names and enjoy 24/7 support. With over 18 million domains under management, you know you’re in good hands.",
+    "canonical": "https://www.namecheap.com/"
+  },
+  "headings": {
+    "h1": [],
+    "h2": [
+      "Make more online, for less",
+      "Check an overview of our products and offers",
+      "Trusted the world over",
+      "Every step to online success",
+      "Why Namecheap",
+      "Unleash your full potential",
+      "Stay inspired"
+    ]
+  },
+  "plans": [
+    {
+      "name": "Free LLC Registration",
+      "price": "$0.00",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": "Business Starter Kit",
+      "features": [
+        "Free",
+        "US Only",
+        "Business Starter Kit",
+        "Everything you need to start your business",
+        "LLC, domain, website, and marketing tools, all for FREE. It's never been easier to take the first step.",
+        "View offer details",
+        "Just pay state fees"
+      ],
+      "cta": {
+        "text": "Get Started",
+        "href": "https://www.namecheap.com/apps/business-starter-kit/?aff_sub2=homepage"
+      },
+      "rawText": "Free US Only Business Starter Kit Free LLC Registration Everything you need to start your business LLC, domain, website, and marketing tools, all for FREE. It's never been easier to take the first step. View offer details $0.00 Just pay state fees Get Started"
+    },
+    {
+      "name": "Pulsar",
+      "price": "$6.88",
+      "listPrice": "$82.56",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$82.56",
+        "$106.56",
+        "$8.88"
+      ],
+      "badge": "23% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/hosting/purchase/hosting-customization/?product=pulsar&addons=operating-system%3Doperating-system-almalinux%3Boperating-system-version%3Dalmalinux-9-blank-64bit%3Bweb-panel%3Dno%20cpanel%3Binterworx%3Dnone%3Bwebuzo%3Dnone%3Bsoftaculous%3Dno%20script%20installer%3Bserver-management-plan%3Dself%C2%ADmanaged%3Bvps-ram%3Dvps-ram-2gb%3Bvps-disk-space%3Dvps-disk-space-40gb%3Bcpguard%3Dnone%3Bweb-panel%3Dnone&duration=1&durationtype=year"
+      },
+      "rawText": "23% off VPS Hosting Pulsar Power growing projectsGrowing faster. More power without the hassle. Full control, reliable performance, expert support, affordable pricing. View all plans $6.88 /mo Billed yearly You pay $82.56 — renews at $106.56/year You pay $82.56 — renews at $106.56/year Was $8.88/mo Add to cart"
+    },
+    {
+      "name": "Spark",
+      "price": "$3.88",
+      "listPrice": "$46.56",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$46.56",
+        "$58.56",
+        "$4.88"
+      ],
+      "badge": "20% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/hosting/purchase/hosting-customization/?product=spark&addons=operating-system%3Doperating-system-almalinux%3Boperating-system-version%3Dalmalinux-9-blank-64bit%3Bweb-panel%3Dno%20cpanel%3Binterworx%3Dnone%3Bwebuzo%3Dnone%3Bsoftaculous%3Dno%20script%20installer%3Bserver-management-plan%3Dself%C2%ADmanaged%3Bvps-ram%3Dvps-ram-1gb%3Bvps-disk-space%3Dvps-disk-space-20gb%3Bcpguard%3Dnone%3Bweb-panel%3Dnone&duration=1&durationtype=year"
+      },
+      "rawText": "20% off New VPS Hosting Spark Start your server journeyPerfect entry point for developers and small projects. Get full control, reliable performance, and 24/7 support. Scale up anytime. View all plans $3.88 /mo Billed yearly You pay $46.56 — renews at $58.56/year You pay $46.56 — renews at $58.56/year Was $4.88/mo Add to cart"
+    },
+    {
+      "name": "Quasar",
+      "price": "$12.88",
+      "listPrice": "$154.56",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$154.56",
+        "$190.56",
+        "$15.88"
+      ],
+      "badge": "19% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/hosting/purchase/hosting-customization/?product=quasar&addons=operating-system%3Doperating-system-almalinux%3Boperating-system-version%3Dalmalinux-9-blank-64bit%3Bweb-panel%3Dno%20cpanel%3Binterworx%3Dnone%3Bwebuzo%3Dnone%3Bsoftaculous%3Dno%20script%20installer%3Bserver-management-plan%3Dself%C2%ADmanaged%3Bvps-ram%3Dvps-ram-6gb%3Bvps-disk-space%3Dvps-disk-space-120gb%3Bcpguard%3Dnone%3Bweb-panel%3Dnone&duration=1&durationtype=year"
+      },
+      "rawText": "19% off VPS Hosting Quasar Trusted by professionalsProfessional hosting you can trust. Complete control, root access and reliable performance. Built for business success. View all plans $12.88 /mo Billed yearly You pay $154.56 — renews at $190.56/year You pay $154.56 — renews at $190.56/year Was $15.88/mo Add to cart"
+    },
+    {
+      "name": "Magnetar",
+      "price": "$24.88",
+      "listPrice": "$298.56",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$298.56",
+        "$346.56",
+        "$28.88"
+      ],
+      "badge": "14% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/hosting/purchase/hosting-customization/?product=magnetar&addons=operating-system%3Doperating-system-almalinux%3Boperating-system-version%3Dalmalinux-9-blank-64bit%3Bweb-panel%3Dno%20cpanel%3Binterworx%3Dnone%3Bwebuzo%3Dnone%3Bsoftaculous%3Dno%20script%20installer%3Bserver-management-plan%3Dself%C2%ADmanaged%3Bvps-ram%3Dvps-ram-12gb%3Bvps-disk-space%3Dvps-disk-space-240gb%3Bcpguard%3Dnone%3Bweb-panel%3Dnone&duration=1&durationtype=year"
+      },
+      "rawText": "14% off VPS Hosting Magnetar High-traffic powerhouseHandle resource-intensive projects without breaking a sweat. Reliable, fast, and built for eCommerce and demanding applications. View all plans $24.88 /mo Billed yearly You pay $298.56 — renews at $346.56/year You pay $298.56 — renews at $346.56/year Was $28.88/mo Add to cart"
+    },
+    {
+      "name": "Hypernova",
+      "price": "$46.88",
+      "listPrice": "$562.56",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$562.56",
+        "$634.56",
+        "$52.88"
+      ],
+      "badge": "11% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/hosting/purchase/hosting-customization/?product=hypernova&addons=operating-system%3Doperating-system-almalinux%3Boperating-system-version%3Dalmalinux-9-blank-64bit%3Bweb-panel%3Dno%20cpanel%3Binterworx%3Dnone%3Bwebuzo%3Dnone%3Bsoftaculous%3Dno%20script%20installer%3Bserver-management-plan%3Dself%C2%ADmanaged%3Bvps-ram%3Dvps-ram-24gb%3Bvps-disk-space%3Dvps-disk-space-500gb%3Bcpguard%3Dnone%3Bweb-panel%3Dnone&duration=1&durationtype=year"
+      },
+      "rawText": "11% off New VPS Hosting Hypernova No limits, no compromiseEnterprise-grade reliability at a fraction of the cost. Maximum control, maximum performance, maximum peace of mind. View all plans $46.88 /mo Billed yearly You pay $562.56 — renews at $634.56/year You pay $562.56 — renews at $634.56/year Was $52.88/mo Add to cart"
+    },
+    {
+      "name": "EasyWP Turbo",
+      "price": "$5.16",
+      "listPrice": "$61.88",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$61.88",
+        "$114.88",
+        "$9.57"
+      ],
+      "badge": "46% off",
+      "tagline": null,
+      "features": [
+        "50 GB SSD"
+      ],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/wordpress/overview/?plan=turbo&cycle=yearly"
+      },
+      "rawText": "46% off Managed Hosting for WordPress EasyWP Turbo Best for growing sitesSave time with all the essentials included, from a free domain and business email to Brizy AI site builder, while giving your website room to grow with 50 GB NVMe storage and faster performance. View all plans $5.16 /mo Billed yearly You pay $61.88 — renews at $114.88/year You pay $61.88 — renews at $114.88/year Was $9.57/mo Add to cart"
+    },
+    {
+      "name": "EasyWP Supersonic",
+      "price": "$6.57",
+      "listPrice": "$78.88",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$78.88",
+        "$138.88",
+        "$11.57"
+      ],
+      "badge": "43% off",
+      "tagline": null,
+      "features": [
+        "100 GB SSD"
+      ],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/wordpress/overview/?plan=supersonic&cycle=yearly"
+      },
+      "rawText": "43% off Managed Hosting for WordPress EasyWP Supersonic Best for scaling your websiteScale your website with our most powerful EasyWP plan, featuring 100 GB NVMe storage, 99.99% uptime, and priority support View all plans $6.57 /mo Billed yearly You pay $78.88 — renews at $138.88/year You pay $78.88 — renews at $138.88/year Was $11.57/mo Add to cart"
+    },
+    {
+      "name": "Standard Wildcard SSL",
+      "price": "$39.99",
+      "listPrice": "$44.39",
+      "promoPrice": null,
+      "billingPeriod": "yr",
+      "otherPrices": [
+        "$44.39"
+      ],
+      "badge": "10% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/security/ssl-certificates/ssl-com/standard-wildcard-ssl/"
+      },
+      "rawText": "10% off SSL Standard Wildcard SSL Best for unlimited subdomainsSecure unlimited subdomains of your website with up to 256-bit encryption. View all plans $39.99 /yr 5-year purchase You pay $39.99/yr, renews at $44.39/yr You pay $39.99/yr, renews at $44.39/yr Was $44.39/yr Add to cart"
+    },
+    {
+      "name": "Standard SSL",
+      "price": "$5.99",
+      "listPrice": "$6.99",
+      "promoPrice": null,
+      "billingPeriod": "yr",
+      "otherPrices": [
+        "$6.99"
+      ],
+      "badge": "14% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/security/ssl-certificates/ssl-com/standard-ssl/"
+      },
+      "rawText": "14% off SSL Standard SSL Best for a single siteSecure one site with a basic, fast SSL certificate that covers both www.site and site.com variations. View all plans $5.99 /yr 5-year purchase You pay $5.99/yr, renews at $6.99/yr You pay $5.99/yr, renews at $6.99/yr Was $6.99/yr Add to cart"
+    },
+    {
+      "name": "SAN Certificate",
+      "price": "$19.50",
+      "listPrice": "$23.40",
+      "promoPrice": null,
+      "billingPeriod": "yr",
+      "otherPrices": [
+        "$23.40"
+      ],
+      "badge": "17% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/security/ssl-certificates/ssl-com/san-certificate/"
+      },
+      "rawText": "17% off SSL SAN Certificate Best for multiple sitesQuickly secure up to 100 sites with one SSL Certificate that's easy to manage and renew. View all plans $19.50 /yr 5-year purchase You pay $19.50/yr, renews at $23.40/yr You pay $19.50/yr, renews at $23.40/yr Was $23.40/yr Add to cart"
+    },
+    {
+      "name": "High Assurance SSL",
+      "price": "$19.99",
+      "listPrice": "$23.99",
+      "promoPrice": null,
+      "billingPeriod": "yr",
+      "otherPrices": [
+        "$23.99"
+      ],
+      "badge": "17% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/security/ssl-certificates/ssl-com/high-assurance-ssl/"
+      },
+      "rawText": "17% off SSL High Assurance SSL Best for businessesSecure one site with an affordable professional-level certificate - registered businesses only. View all plans $19.99 /yr 5-year purchase You pay $19.99/yr, renews at $23.99/yr You pay $19.99/yr, renews at $23.99/yr Was $23.99/yr Add to cart"
+    },
+    {
+      "name": "EV SSL",
+      "price": "$45.99",
+      "listPrice": "$55.19",
+      "promoPrice": null,
+      "billingPeriod": "yr",
+      "otherPrices": [
+        "$55.19"
+      ],
+      "badge": "17% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/security/ssl-certificates/ssl-com/ev-ssl/"
+      },
+      "rawText": "17% off SSL EV SSL Best for established firmsSecure one site with top-level business validation — best for established companies and large organizations. View all plans $45.99 /yr 5-year purchase You pay $45.99/yr, renews at $55.19/yr You pay $45.99/yr, renews at $55.19/yr Was $55.19/yr Add to cart"
+    },
+    {
+      "name": "FastVPN",
+      "price": "$0.82",
+      "listPrice": "$9.88",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$9.88",
+        "$34.56",
+        "$2.88"
+      ],
+      "badge": "71% off",
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/vpn.ncapi.io/nr?plan=yearly-fastvpn-nc"
+      },
+      "rawText": "71% off FastVPN FastVPN Best for private browsingConnect unlimited devices, encrypt browsing, and unlock geo-blocked content with FastVPN. Set up your TV by scanning the QR code. View all plans $0.82 /mo Billed yearly You pay $9.88 — renews at $34.56/year You pay $9.88 — renews at $34.56/year Was $2.88/mo Add to cart"
+    },
+    {
+      "name": "Supersonic CDN Basic",
+      "price": "$8.88",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Add to cart",
+        "href": "https://www.namecheap.com/supersonic-cdn/"
+      },
+      "rawText": "Supersonic CDN Supersonic CDN Basic Best for DDoS protectionGet powerful protection against DDoS attacks, easy to configure, with advanced WAF security. View all plans $8.88 /mo Add to cart"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": ".com $6.48",
+      "section": "Make more online, for less",
+      "context": "Make more online, for less Register Transfer Register a domain name to start Beast Mode Search .com $6.48 .online $0.98"
+    },
+    {
+      "price": ".online $0.98",
+      "section": "Make more online, for less",
+      "context": "Make more online, for less Register Transfer Register a domain name to start Beast Mode Search .com $6.48 .online $0.98"
+    },
+    {
+      "price": "$12.28",
+      "section": ".com transfer",
+      "context": "$12.28 /yr Billed yearly You pay $12.28 — renews at $19.98/year"
+    },
+    {
+      "price": "You pay $12.28 — renews at $19.98/year",
+      "section": ".com transfer",
+      "context": "Billed yearly You pay $12.28 — renews at $19.98/year"
+    },
+    {
+      "price": "$15.98/yr",
+      "section": ".com transfer",
+      "context": "$12.28 /yr Billed yearly You pay $12.28 — renews at $19.98/year Was $15.98/yr"
+    },
+    {
+      "price": "$0.00",
+      "section": "Free LLC Registration",
+      "context": "Free US Only Business Starter Kit Free LLC Registration Everything you need to start your business LLC, domain, website, and marketing tools, all for FREE. It's never been easier to take the first step. View offer details $0.00 Just pay state fees Get Started"
+    },
+    {
+      "price": "$0.00",
+      "section": "Stellar",
+      "context": "$0.00 for 30 days Then $2.28/mo 1st yr Get 30 Days Free"
+    },
+    {
+      "price": "Then $2.28/mo 1st yr",
+      "section": "Stellar",
+      "context": "$0.00 for 30 days Then $2.28/mo 1st yr Get 30 Days Free"
+    },
+    {
+      "price": "$11.68",
+      "section": ".net",
+      "context": "$11.68 /yr Billed yearly You pay $11.68 — renews at $18.58/year"
+    },
+    {
+      "price": "You pay $11.68 — renews at $18.58/year",
+      "section": ".net",
+      "context": "Billed yearly You pay $11.68 — renews at $18.58/year"
+    },
+    {
+      "price": "$14.98/yr",
+      "section": ".net",
+      "context": "$11.68 /yr Billed yearly You pay $11.68 — renews at $18.58/year Was $14.98/yr"
+    },
+    {
+      "price": "$0.00",
+      "section": "Expand",
+      "context": "$0.00 for 30 days Billed yearly Renews at $41.88/year"
+    },
+    {
+      "price": "Renews at $41.88/year",
+      "section": "Expand",
+      "context": "for 30 days Billed yearly Renews at $41.88/year"
+    },
+    {
+      "price": "Then $3.49/mo",
+      "section": "Expand",
+      "context": "$0.00 for 30 days Billed yearly Renews at $41.88/year Then $3.49/mo"
+    },
+    {
+      "price": "$0.00",
+      "section": "Simple Links",
+      "context": "$0.00 for 14 days Then $3.88/mo Get 14 Days Free"
+    },
+    {
+      "price": "Then $3.88/mo",
+      "section": "Simple Links",
+      "context": "$0.00 for 14 days Then $3.88/mo Get 14 Days Free"
+    },
+    {
+      "price": "$0.00",
+      "section": "Scale",
+      "context": "$0.00 for 30 days Billed yearly Renews at $71.88/year Renews at $71.88/year"
+    },
+    {
+      "price": "Renews at $71.88/year",
+      "section": "Scale",
+      "context": "Billed yearly Renews at $71.88/year Renews at $71.88/year"
+    },
+    {
+      "price": "Then $5.99/mo",
+      "section": "Scale",
+      "context": "$0.00 for 30 days Billed yearly Renews at $71.88/year Renews at $71.88/year Then $5.99/mo"
+    },
+    {
+      "price": "$6.88",
+      "section": "Pulsar",
+      "context": "$6.88 /mo Billed yearly You pay $82.56 — renews at $106.56/year You pay $82.56 — renews at $106.56/year"
+    },
+    {
+      "price": "You pay $82.56 — renews at $106.56/year",
+      "section": "Pulsar",
+      "context": "Billed yearly You pay $82.56 — renews at $106.56/year You pay $82.56 — renews at $106.56/year"
+    },
+    {
+      "price": "$8.88/mo",
+      "section": "Pulsar",
+      "context": "$6.88 /mo Billed yearly You pay $82.56 — renews at $106.56/year You pay $82.56 — renews at $106.56/year Was $8.88/mo"
+    },
+    {
+      "price": "$0.00",
+      "section": "Stellar Plus",
+      "context": "$0.00 for 30 days Then $2.98/mo 1st yr Get 30 Days Free"
+    },
+    {
+      "price": "Then $2.98/mo 1st yr",
+      "section": "Stellar Plus",
+      "context": "$0.00 for 30 days Then $2.98/mo 1st yr Get 30 Days Free"
+    },
+    {
+      "price": "$0.00",
+      "section": "Logo Maker",
+      "context": "Free Design Tools Logo Maker Best for instant logosBrowse 8000+ templates and create your free logo in minutes — unlimited combinations tailored to you via AI. View offer details $0.00 Try Now"
+    },
+    {
+      "price": "$0.00",
+      "section": "Business Site Maker",
+      "context": "$0.00 for 14 days Then $8.88/mo Get 14 Days Free"
+    },
+    {
+      "price": "Then $8.88/mo",
+      "section": "Business Site Maker",
+      "context": "$0.00 for 14 days Then $8.88/mo Get 14 Days Free"
+    },
+    {
+      "price": "$6.48",
+      "section": ".com",
+      "context": "$6.48 /yr Billed yearly You pay $6.48 — renews at $19.98/year You pay $6.48 — renews at $19.98/year"
+    },
+    {
+      "price": "You pay $6.48 — renews at $19.98/year",
+      "section": ".com",
+      "context": "Billed yearly You pay $6.48 — renews at $19.98/year You pay $6.48 — renews at $19.98/year"
+    },
+    {
+      "price": "$15.98/yr",
+      "section": ".com",
+      "context": "$6.48 /yr Billed yearly You pay $6.48 — renews at $19.98/year You pay $6.48 — renews at $19.98/year Was $15.98/yr"
+    },
+    {
+      "price": "$13.98",
+      "section": ".fly",
+      "context": "$13.98 /yr Billed yearly You pay $13.98 — renews at $19.98/year You pay $13.98 — renews at $19.98/year"
+    },
+    {
+      "price": "You pay $13.98 — renews at $19.98/year",
+      "section": ".fly",
+      "context": "Billed yearly You pay $13.98 — renews at $19.98/year You pay $13.98 — renews at $19.98/year"
+    },
+    {
+      "price": "$15.98/yr",
+      "section": ".fly",
+      "context": "$13.98 /yr Billed yearly You pay $13.98 — renews at $19.98/year You pay $13.98 — renews at $19.98/year Was $15.98/yr"
+    },
+    {
+      "price": "$11.98",
+      "section": ".global",
+      "context": "$11.98 /yr Billed yearly You pay $11.98 — renews at $143.48/year You pay $11.98 — renews at $143.48/year"
+    },
+    {
+      "price": "You pay $11.98 — renews at $143.48/year",
+      "section": ".global",
+      "context": "Billed yearly You pay $11.98 — renews at $143.48/year You pay $11.98 — renews at $143.48/year"
+    },
+    {
+      "price": "$115.48/yr",
+      "section": ".global",
+      "context": "$11.98 /yr Billed yearly You pay $11.98 — renews at $143.48/year You pay $11.98 — renews at $143.48/year Was $115.48/yr"
+    },
+    {
+      "price": "$3.98",
+      "section": ".art",
+      "context": "$3.98 /yr Billed yearly You pay $3.98 — renews at $32.98/year You pay $3.98 — renews at $32.98/year"
+    },
+    {
+      "price": "You pay $3.98 — renews at $32.98/year",
+      "section": ".art",
+      "context": "Billed yearly You pay $3.98 — renews at $32.98/year You pay $3.98 — renews at $32.98/year"
+    },
+    {
+      "price": "$25.98/yr",
+      "section": ".art",
+      "context": "$3.98 /yr Billed yearly You pay $3.98 — renews at $32.98/year You pay $3.98 — renews at $32.98/year Was $25.98/yr"
+    },
+    {
+      "price": "$11.68",
+      "section": ".net",
+      "context": "$11.68 /yr Billed yearly You pay $11.68 — renews at $18.58/year You pay $11.68 — renews at $18.58/year"
+    },
+    {
+      "price": "You pay $11.68 — renews at $18.58/year",
+      "section": ".net",
+      "context": "Billed yearly You pay $11.68 — renews at $18.58/year You pay $11.68 — renews at $18.58/year"
+    },
+    {
+      "price": "$14.98/yr",
+      "section": ".net",
+      "context": "$11.68 /yr Billed yearly You pay $11.68 — renews at $18.58/year You pay $11.68 — renews at $18.58/year Was $14.98/yr"
+    },
+    {
+      "price": "$12.28",
+      "section": ".com transfer",
+      "context": "$12.28 /yr Billed yearly You pay $12.28 — renews at $19.98/year You pay $12.28 — renews at $19.98/year"
+    },
+    {
+      "price": "You pay $12.28 — renews at $19.98/year",
+      "section": ".com transfer",
+      "context": "Billed yearly You pay $12.28 — renews at $19.98/year You pay $12.28 — renews at $19.98/year"
+    },
+    {
+      "price": "$15.98/yr",
+      "section": ".com transfer",
+      "context": "$12.28 /yr Billed yearly You pay $12.28 — renews at $19.98/year You pay $12.28 — renews at $19.98/year Was $15.98/yr"
+    },
+    {
+      "price": "$12.98",
+      "section": ".net transfer",
+      "context": "$12.98 /yr Billed yearly You pay $12.98 — renews at $18.58/year You pay $12.98 — renews at $18.58/year"
+    },
+    {
+      "price": "You pay $12.98 — renews at $18.58/year",
+      "section": ".net transfer",
+      "context": "Billed yearly You pay $12.98 — renews at $18.58/year You pay $12.98 — renews at $18.58/year"
+    },
+    {
+      "price": "$14.98/yr",
+      "section": ".net transfer",
+      "context": "$12.98 /yr Billed yearly You pay $12.98 — renews at $18.58/year You pay $12.98 — renews at $18.58/year Was $14.98/yr"
+    },
+    {
+      "price": "$12.28",
+      "section": ".org transfer",
+      "context": "$12.28 /yr Billed yearly You pay $12.28 — renews at $18.98/year You pay $12.28 — renews at $18.98/year"
+    },
+    {
+      "price": "You pay $12.28 — renews at $18.98/year",
+      "section": ".org transfer",
+      "context": "Billed yearly You pay $12.28 — renews at $18.98/year You pay $12.28 — renews at $18.98/year"
+    },
+    {
+      "price": "$14.48/yr",
+      "section": ".org transfer",
+      "context": "$12.28 /yr Billed yearly You pay $12.28 — renews at $18.98/year You pay $12.28 — renews at $18.98/year Was $14.48/yr"
+    },
+    {
+      "price": "$17.98",
+      "section": ".me transfer",
+      "context": "$17.98 /yr Billed yearly You pay $17.98 — renews at $23.98/year You pay $17.98 — renews at $23.98/year"
+    },
+    {
+      "price": "You pay $17.98 — renews at $23.98/year",
+      "section": ".me transfer",
+      "context": "Billed yearly You pay $17.98 — renews at $23.98/year You pay $17.98 — renews at $23.98/year"
+    },
+    {
+      "price": "$19.98/yr",
+      "section": ".me transfer",
+      "context": "$17.98 /yr Billed yearly You pay $17.98 — renews at $23.98/year You pay $17.98 — renews at $23.98/year Was $19.98/yr"
+    },
+    {
+      "price": "$26.98",
+      "section": ".info transfer",
+      "context": "$26.98 /yr Billed yearly You pay $26.98 — renews at $35.98/year You pay $26.98 — renews at $35.98/year"
+    },
+    {
+      "price": "You pay $26.98 — renews at $35.98/year",
+      "section": ".info transfer",
+      "context": "Billed yearly You pay $26.98 — renews at $35.98/year You pay $26.98 — renews at $35.98/year"
+    },
+    {
+      "price": "$28.98/yr",
+      "section": ".info transfer",
+      "context": "$26.98 /yr Billed yearly You pay $26.98 — renews at $35.98/year You pay $26.98 — renews at $35.98/year Was $28.98/yr"
+    },
+    {
+      "price": "$7.98",
+      "section": ".us transfer",
+      "context": "$7.98 /yr Billed yearly You pay $7.98 — renews at $10.98/year You pay $7.98 — renews at $10.98/year"
+    },
+    {
+      "price": "You pay $7.98 — renews at $10.98/year",
+      "section": ".us transfer",
+      "context": "Billed yearly You pay $7.98 — renews at $10.98/year You pay $7.98 — renews at $10.98/year"
+    },
+    {
+      "price": "$8.48/yr",
+      "section": ".us transfer",
+      "context": "$7.98 /yr Billed yearly You pay $7.98 — renews at $10.98/year You pay $7.98 — renews at $10.98/year Was $8.48/yr"
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "23% off",
+    "61% off after trial",
+    "22% off",
+    "62% off after trial",
+    "57% off",
+    "13% off",
+    "90% off",
+    "85% off",
+    "15% off",
+    "10% off",
+    "7% off",
+    "6% off",
+    "66% off",
+    "45% off",
+    "47% off"
+  ],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/namecheap/home.jpg",
+    "logo": null,
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/namecheap/pricing.jpg"
+  },
+  "bodySample": "Contact us Sign up Sign in $ USD Domains NEW Hosting WordPress Email Marketing Tools NEW Security NEW Transfer to Us TRY ME Help Center NEW Account NEW Want to start a business? Do it all for FREE with Business Starter Kit Make more online, for less Register Transfer Register a domain name to start Beast Mode Search .com $6.48 .online $0.98 Register Transfer Register a domain name to start Beast Mode Search Check an overview of our products and offers Featured Domains Hosting Email WordPress Security Build & Grow 23% off Domain Transfer .com transfer The King of domains Give your big .com idea a better home online. View offer details $12.28 /yr Billed yearly You pay $12.28 — renews at $19.98/year Was $15.98/yr Transfer Free US Only Business Starter Kit Free LLC Registration Everything you need to start your business LLC, domain, website, and marketing tools, all for FREE. It's never been easier to take the first step. View offer details $0.00 Just pay state fees Get Started 61% off after trial Free trial Shared Hosting Stellar Best for getting started Get hosting free for 30 days with AI website tools, multiple sites, cPanel, 30 mailboxes, and 50 free SSL certificates. View all pla"
+}

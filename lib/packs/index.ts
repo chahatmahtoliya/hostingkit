@@ -7,8 +7,9 @@ import { devPack } from "./dev";
 import { securityPack } from "./security";
 import { calcPack } from "./calc";
 import { mailPack } from "./mail";
+import { hostingPack } from "./hosting";
 
-const packs: Pack[] = [...seoPack, ...socialPack, ...textPack, ...devPack, ...securityPack, ...calcPack, ...mailPack];
+const packs: Pack[] = [...hostingPack, ...seoPack, ...socialPack, ...textPack, ...devPack, ...securityPack, ...calcPack, ...mailPack];
 
 export const packTools = packs.map(({ id, cat, run, name, inputs, what, when, read }) => ({ id, cat, run, name, inputs, what, when, read }));
 export const packWhy = Object.fromEntries(packs.map((p) => [p.id, p.why]));

@@ -1,0 +1,296 @@
+{
+  "id": "hostinger",
+  "name": "Hostinger",
+  "url": "https://www.hostinger.com/in?REFERRALCODE=PJFCHAHATM4D",
+  "types": [
+    "shared",
+    "wordpress",
+    "vps",
+    "domain"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:34:05.866Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://www.hostinger.com/pricing",
+  "finalUrl": "https://www.hostinger.com/pricing",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Hostinger pricing: AI Builder, web hosting & VPS plans",
+    "description": "Compare Hostinger plans: AI Builder, web hosting, VPS, and business email, with AI tools included to help you build, run, and grow online.",
+    "canonical": "https://www.hostinger.com/pricing"
+  },
+  "headings": {
+    "h1": [
+      "Get your Cyber Week deal before it ends"
+    ],
+    "h2": [
+      "Compare our plans",
+      "Compare CMS features",
+      "Websites FAQs",
+      "Not sure which plan to pick?"
+    ]
+  },
+  "plans": [
+    {
+      "name": "Premium",
+      "price": "$ 1.99",
+      "listPrice": "$ 12.99",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$ 12.99",
+        "$95.52",
+        "$10.99"
+      ],
+      "badge": "85% off",
+      "tagline": "Run websites smoothly. Great for creators and small brands.",
+      "features": [
+        "Run websites smoothly. Great for creators and small brands.",
+        "12.99",
+        "1.99",
+        "3 websites",
+        "Domain - free for 1 year",
+        "Ecommerce",
+        "20 GB SSD storage",
+        "Free weekly backups",
+        "CDN",
+        "Priority 24/7 expert support",
+        "Build with:",
+        "AI Builder",
+        "WordPress",
+        "AI coding tools",
+        "Custom code",
+        "Communicate & grow:",
+        "2 mailboxes per website - free for 1 year",
+        "AI email marketing",
+        "20 GB SSD"
+      ],
+      "cta": null,
+      "rawText": "85% off Premium Run websites smoothly. Great for creators and small brands. $ 12.99 $ 1.99 /mo Choose plan Today you pay $95.52 for 48 months. Renews at $10.99/mo for 12 months. Cancel anytime. Cyber Week: Get 2x Hostinger credits, 500 instead of 250 3 websites Domain - free for 1 year Ecommerce 20 GB SSD storage Free weekly backups CDN Priority 24/7 expert support Build with: AI Builder WordPress AI coding tools Custom code Communicate & grow: 2 mailboxes per website - free for 1 year AI email marketing"
+    },
+    {
+      "name": "Unlimited",
+      "price": "$ 2.79",
+      "listPrice": "$ 18.99",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$ 18.99",
+        "$133.92",
+        "$16.99"
+      ],
+      "badge": "Special offer • 85% off",
+      "tagline": "Unlimited websites and mailboxes, plus AI tools and priority support for maximum flexibility.",
+      "features": [
+        "Unlimited websites and mailboxes, plus AI tools and priority support for maximum flexibility.",
+        "18.99",
+        "2.79",
+        "Unlimited websites",
+        "Domain - free for 1 year",
+        "Ecommerce - free for 1 year",
+        "NEW",
+        "50 GB NVMe storage",
+        "Daily backups + easy data restore",
+        "CDN included",
+        "Priority 24/7 expert support",
+        "Build with:",
+        "AI Builder",
+        "WordPress",
+        "AI coding tools",
+        "Custom code",
+        "Communicate & grow:",
+        "Unlimited mailboxes per website - free for 1 year",
+        "AI email marketing - free for 1 year",
+        "Why this plan?"
+      ],
+      "cta": null,
+      "rawText": "Special offer • 85% off Unlimited Unlimited websites and mailboxes, plus AI tools and priority support for maximum flexibility. $ 18.99 $ 2.79 /mo Choose plan Today you pay $133.92 for 48 months. Renews at $16.99/mo for 48 months. Cancel anytime. Cyber Week: Get 2x Hostinger credits, 1000 instead of 500 Unlimited websites Domain - free for 1 year Ecommerce - free for 1 year NEW 50 GB NVMe storage Daily backups + easy data restore CDN included Priority 24/7 expert support Build with: AI Builder WordPress AI coding tools Custom code Communicate & grow: Unlimited mailboxes per website - free for "
+    },
+    {
+      "name": "Pro",
+      "price": "$25.99",
+      "listPrice": "$ 27.99",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$ 27.99",
+        "$ 7.99",
+        "$383.52"
+      ],
+      "badge": "71% off",
+      "tagline": "More resources. Slide to scale.",
+      "features": [
+        "More resources. Slide to scale.",
+        "27.99",
+        "7.99",
+        "Unlimited websites",
+        "Domain - free for 1 year",
+        "Ecommerce - free for 1 year",
+        "NEW",
+        "100 GB NVMe storage",
+        "Daily and on demand backups",
+        "CDN included",
+        "Priority 24/7 expert support",
+        "Build with:",
+        "AI Builder",
+        "WordPress",
+        "AI coding tools",
+        "Custom code",
+        "Communicate & grow:",
+        "Unlimited mailboxes per website - free for 1 year",
+        "AI email marketing - free for 1 year",
+        "100 GB SSD"
+      ],
+      "cta": null,
+      "rawText": "71% off Pro More resources. Slide to scale. $ 27.99 $ 7.99 5 6 7 . 7 8 9 7 8 9 /mo Choose plan Today you pay $383.52 for 48 months. Renews at $25.99/mo for 12 months. Cancel anytime. Cyber Week: Get 2x Hostinger credits, 2000 instead of 1000 Unlimited websites Domain - free for 1 year Ecommerce - free for 1 year NEW 100 GB NVMe storage Daily and on demand backups CDN included Priority 24/7 expert support Build with: AI Builder WordPress AI coding tools Custom code Communicate & grow: Unlimited mailboxes per website - free for 1 year AI email marketing - free for 1 year"
+    },
+    {
+      "name": "Pro",
+      "price": "$ 7.99",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "7.99"
+      ],
+      "cta": null,
+      "rawText": "Pro $ 7.99 /mo Get started"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$12.99",
+      "section": null,
+      "context": "$ 12.99 $ 1.99 /mo"
+    },
+    {
+      "price": "$1.99/mo",
+      "section": null,
+      "context": "85% off Premium Run websites smoothly. Great for creators and small brands. $ 12.99 $ 1.99 /mo Choose plan Today you pay $95.52 for 48 months. Renews at $10.99/mo for 12 months. Cancel anytime. Cyber Week: Get 2x Hostinger credits, 500 instead of 250 3 website"
+    },
+    {
+      "price": "$18.99",
+      "section": null,
+      "context": "$ 18.99 $ 2.79 /mo"
+    },
+    {
+      "price": "$2.79/mo",
+      "section": null,
+      "context": "Special offer • 85% off Unlimited Unlimited websites and mailboxes, plus AI tools and priority support for maximum flexibility. $ 18.99 $ 2.79 /mo Choose plan Today you pay $133.92 for 48 months. Renews at $16.99/mo for 48 months. Cancel anytime. Cyber Week: G"
+    },
+    {
+      "price": "$27.99",
+      "section": null,
+      "context": "$ 27.99 $ 7.99 5 6 7 . 7 8 9 7 8 9 /mo"
+    },
+    {
+      "price": "$7.997567.97899789/mo",
+      "section": null,
+      "context": "71% off Pro More resources. Slide to scale. $ 27.99 $ 7.99 5 6 7 . 7 8 9 7 8 9 /mo Choose plan Today you pay $383.52 for 48 months. Renews at $25.99/mo for 12 months. Cancel anytime. Cyber Week: Get 2x Hostinger credits, 2000 instead of 1000 Unlimited websites"
+    },
+    {
+      "price": "$69",
+      "section": "Agency Startup",
+      "context": "$6958% off$29/moChoose planToday you pay $696 for 24 months. Renews at $49/mo for 24 months. Cancel anytime.Cyber Week: Get 2x Hostinger credits, 2000 instead of 1000 Priority 24/7 expert support Full website isolationNEW Access sharing per siteNEW Unbranded c"
+    },
+    {
+      "price": "$29/mo",
+      "section": "Agency Startup",
+      "context": "$6958% off$29/moChoose planToday you pay $696 for 24 months. Renews at $49/mo for 24 months. Cancel anytime.Cyber Week: Get 2x Hostinger credits, 2000 instead of 1000 Priority 24/7 expert support Full website isolationNEW Access sharing per siteNEW Unbranded c"
+    },
+    {
+      "price": "$9.99",
+      "section": null,
+      "context": "Free domain WHOIS privacy protection value$9.99"
+    },
+    {
+      "price": "PHP workers40",
+      "section": "Compare our plans",
+      "context": "Websites3 GB storage20 GBDaily backups Not includedFree CDN IncludedWordPress IncludedAI Builder credits500250 bonusWeb Apps IncludedFree domain IncludedFree domain WHOIS privacy protection value$9.99Mailboxes per website - free for 1 year2AI email marketing -"
+    },
+    {
+      "price": "12.99 $1.99/mo (85% off)",
+      "section": "Compare our plans",
+      "context": "12.99 $1.99/mo (85% off)Choose PremiumCancel anytime"
+    },
+    {
+      "price": "$1.99/mo",
+      "section": "Compare our plans",
+      "context": "Premium $ 1.99 /mo Get started"
+    },
+    {
+      "price": "$2.79/mo",
+      "section": "Compare our plans",
+      "context": "Unlimited $ 2.79 /mo Get started"
+    },
+    {
+      "price": "$7.99/mo",
+      "section": "Compare our plans",
+      "context": "Pro $ 7.99 /mo Get started"
+    },
+    {
+      "price": "$9.99",
+      "section": null,
+      "context": "Free domain WHOIS privacy protection value $9.99 $9.99 $9.99"
+    },
+    {
+      "price": "PHP workers4060100",
+      "section": "Compare our plans",
+      "context": "Websites 3 Unlimited Unlimited GB storage 20 GB 50 GB 100 GB Daily backups Not included Included Included Free CDN Included Included Included WordPress Included Included Included AI Builder credits 500 250 bonus 1000 500 bonus 2000 1000 bonus Web Apps Included"
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "30-day money-back guarantee",
+    "Free domain",
+    "Get a free domain with selected hosting plans.",
+    "Save time by automating everyday tasks with AI.",
+    "Earn on referrals while your users save on hosting.",
+    "85% off",
+    "Special offer • 85% off",
+    "71% off",
+    "58% off",
+    "30-Day money-back guarantee",
+    "Custom discount codes",
+    "$1.99/mo (85% off)",
+    "How do I register the free domain included with annual hosting plans?",
+    "free domain page",
+    "Student discount"
+  ],
+  "specs": [
+    {
+      "label": "RAM",
+      "values": [
+        "6 GB"
+      ]
+    },
+    {
+      "label": "Storage",
+      "values": [
+        "20 GB",
+        "50 GB",
+        "100 GB",
+        "1 GB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/hostinger/home.jpg",
+    "logo": "media/providers/hostinger/logo.avif",
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/hostinger/pricing.jpg"
+  },
+  "bodySample": "Biggest deals of the year . 30-day money-back guarantee . Limited time deals . 24/7 support . Don't miss out . Pricing Products Solutions Developers Resources Ask AI EN Plans & pricing Get your Cyber Week deal before it ends 30-day money-back guarantee 24/7 support Cancel anytime Websites Ecommerce Domains AI Builder VPS hosting AI agents & automation Business email Email marketing Websites All plans include: Reliable hosting Custom domain Email Building tools Individuals & business Agency 48 months plan The 48-month plans give you x2 Hostinger credits. Ends in: 44 h : 25 m : 29 s 85% off Premium Run websites smoothly. Great for creators and small brands. $ 12.99 $ 1.99 /mo Choose plan Today you pay $95.52 for 48 months. Renews at $10.99/mo for 12 months. Cancel anytime. Cyber Week: Get 2x Hostinger credits, 500 instead of 250 3 websites Domain - free for 1 year Ecommerce 20 GB SSD storage Free weekly backups CDN Priority 24/7 expert support Build with: AI Builder WordPress AI coding tools Custom code Communicate & grow: 2 mailboxes per website - free for 1 year AI email marketing Special offer • 85% off Unlimited Unlimited websites and mailboxes, plus AI tools and priority support"
+}

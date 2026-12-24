@@ -1,0 +1,53 @@
+{
+  "id": "godaddy",
+  "name": "GoDaddy",
+  "url": "https://www.godaddy.com",
+  "types": [
+    "domain",
+    "shared",
+    "wordpress",
+    "vps"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:43:32.226Z",
+  "status": "error",
+  "notes": [
+    "pricing page returned 403; fell back to home page",
+    "no plan cards detected; pricing may be behind a quote form, a login or a canvas",
+    "home page returned 403"
+  ],
+  "pricingUrl": "https://www.godaddy.com/hosting/web-hosting",
+  "finalUrl": "https://www.godaddy.com/",
+  "homeStatus": 403,
+  "pricingStatus": 403,
+  "httpStatus": 403,
+  "currency": "USD",
+  "meta": {
+    "title": "Access Denied",
+    "description": "",
+    "canonical": "https://www.godaddy.com/"
+  },
+  "headings": {
+    "h1": [
+      "Access Denied"
+    ],
+    "h2": []
+  },
+  "plans": [],
+  "priceBlocks": [],
+  "tables": [],
+  "offers": [],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/godaddy/home.jpg",
+    "logo": null,
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/godaddy/pricing.jpg"
+  },
+  "bodySample": "Access Denied You don't have permission to access \"http://www.godaddy.com/\" on this server. Reference #18.cf10117.1796816615.327e1d4 https://errors.edgesuite.net/18.cf10117.1796816615.327e1d4"
+}

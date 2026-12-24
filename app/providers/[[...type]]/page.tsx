@@ -1,7 +1,24 @@
+import PageHead from "@/components/PageHead";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProviderDirectory from "@/components/ProviderDirectory";
+import Rows from "@/components/Rows";
 import { types } from "@/lib/data";
+import { guideById } from "@/lib/guides";
+
+// What to read before choosing each kind of hosting.
+const READ: Record<string, string[]> = {
+  "": ["hosting-types", "hosting-renewal-prices", "hosting-refund-policy", "unlimited-hosting-limits", "website-cost-india", "shared-vs-vps"],
+  domain: ["domain-renewal-cost", "in-vs-com-domain", "connect-domain-to-hosting", "transfer-domain"],
+  static: ["free-hosting", "vercel-vs-netlify-vs-cloudflare", "react-404-on-refresh", "deploy-nextjs"],
+  shared: ["hosting-renewal-prices", "unlimited-hosting-limits", "hostinger-vs-bluehost", "hostinger-vs-siteground", "hosting-refund-policy", "shared-vs-vps"],
+  wordpress: ["wordpress-hosting-need", "woocommerce-hosting", "kinsta-vs-wp-engine", "slow-website"],
+  platform: ["free-backend-hosting", "deploy-nextjs", "deploy-python-django", "vercel-bill"],
+  vps: ["choose-a-vps", "vps-in-india", "hetzner-vs-digitalocean", "contabo-vs-hetzner", "secure-linux-server", "vps-control-panel"],
+  cloud: ["digitalocean-vs-vultr-vs-linode", "vps-in-india", "smtp-port-25-blocked", "hosting-for-traffic"],
+  dedicated: ["hosting-for-traffic", "shared-vs-vps", "secure-linux-server"],
+  colocation: ["hosting-types", "uptime"],
+};
 
 type Props = { params: Promise<{ type?: string[] }> };
 
@@ -22,11 +39,14 @@ export default async function Page({ params }: Props) {
   const id = (await params).type?.[0] || "";
   const t = types.find((x) => x.id === id);
   if (id && !t) notFound();
+  const read = READ[id].map(guideById).filter((g) => !!g).slice(0, 4).map((g) => ({ href: `/guides/${g.id}`, name: g.title, text: g.description }));
   return (
-    <div className="wrap page">
-      <h1>{t ? `${t.name} providers` : "Hosting providers"}</h1>
-      <p className="lede">{t ? `${t.line} Good for: ${t.for}.` : "Filter by what you need and where your visitors are. Featured partners come first and are labelled; the rest are listed A to Z."}</p>
+    <>
+      <PageHead art={id === "domain" ? "domain" : "providers"} title={t ? `${t.name} providers` : "Hosting providers"} lede={t ? `${t.line} Good for: ${t.for}.` : "Filter by what you need and where your visitors are. The list is A to Z after featured partners, which are labelled."} />
+      <div className="wrap page">
       <ProviderDirectory type={id} key={id} />
-    </div>
+      {read.length > 0 && <section className="group"><h2>Read before you buy</h2><Rows two items={read} /></section>}
+      </div>
+    </>
   );
 }

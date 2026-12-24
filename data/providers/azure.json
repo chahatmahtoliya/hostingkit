@@ -1,0 +1,2200 @@
+{
+  "id": "azure",
+  "name": "Microsoft Azure",
+  "url": "https://azure.microsoft.com",
+  "types": [
+    "cloud",
+    "vps",
+    "platform",
+    "static",
+    "dedicated"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:40:17.282Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
+  "finalUrl": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "INR",
+  "meta": {
+    "title": "Pricing - Linux Virtual Machines | Microsoft Azure",
+    "description": "Azure offers many pricing options for Linux Virtual Machines. Choose from many different licensing categories to get started.",
+    "canonical": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/"
+  },
+  "headings": {
+    "h1": [
+      "Linux Virtual Machines Pricing"
+    ],
+    "h2": [
+      "Provision Windows and Linux Virtual Machines in seconds",
+      "Explore pricing options",
+      "General purpose",
+      "Compute optimized",
+      "Memory optimized",
+      "Storage optimized",
+      "GPU",
+      "High performance compute",
+      "IP address options",
+      "Get unique Virtual Machines capabilities on Azure",
+      "Azure pricing and purchasing options",
+      "Additional resources",
+      "Frequently asked questions",
+      "Explore Azure",
+      "Products and pricing",
+      "Solutions and support",
+      "Partners",
+      "Resources",
+      "Cloud computing"
+    ]
+  },
+  "plans": [
+    {
+      "name": "B2pts v2",
+      "price": "$6.1320",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 1 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $4.1099/month ~32% savings",
+        "3 year savings plan: $2.7594/month ~54% savings",
+        "Spot: $5.5188/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B2pts v2 | 2 | 1 GiB | 0 GiB | $6.1320/month | $4.1099/month ~32% savings | $2.7594/month ~54% savings | $5.5188/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B2pls v2",
+      "price": "$24.5280",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 4 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $16.4323/month ~33% savings",
+        "3 year savings plan: $11.0376/month ~54% savings",
+        "Spot: $22.0752/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B2pls v2 | 2 | 4 GiB | 0 GiB | $24.5280/month | $16.4323/month ~33% savings | $11.0376/month ~54% savings | $22.0752/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B2ps v2",
+      "price": "$49.0560",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 8 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $32.8646/month ~33% savings",
+        "3 year savings plan: $22.0752/month ~54% savings",
+        "Spot: $44.1504/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B2ps v2 | 2 | 8 GiB | 0 GiB | $49.0560/month | $32.8646/month ~33% savings | $22.0752/month ~54% savings | $44.1504/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B4pls v2",
+      "price": "$86.8700",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 4",
+        "RAM: 8 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $58.2029/month ~33% savings",
+        "3 year savings plan: $39.0915/month ~54% savings",
+        "Spot: $78.1830/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B4pls v2 | 4 | 8 GiB | 0 GiB | $86.8700/month | $58.2029/month ~33% savings | $39.0915/month ~54% savings | $78.1830/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B4ps v2",
+      "price": "$97.8200",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 4",
+        "RAM: 16 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $65.5394/month ~33% savings",
+        "3 year savings plan: $44.0190/month ~55% savings",
+        "Spot: $88.0380/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B4ps v2 | 4 | 16 GiB | 0 GiB | $97.8200/month | $65.5394/month ~33% savings | $44.0190/month ~55% savings | $88.0380/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B8pls v2",
+      "price": "$173.7400",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 8",
+        "RAM: 16 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $116.4058/month ~33% savings",
+        "3 year savings plan: $78.1830/month ~54% savings",
+        "Spot: $156.3660/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B8pls v2 | 8 | 16 GiB | 0 GiB | $173.7400/month | $116.4058/month ~33% savings | $78.1830/month ~54% savings | $156.3660/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B8ps v2",
+      "price": "$196.3700",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 8",
+        "RAM: 32 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $131.5679/month ~33% savings",
+        "3 year savings plan: $88.3665/month ~55% savings",
+        "Spot: $176.7330/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B8ps v2 | 8 | 32 GiB | 0 GiB | $196.3700/month | $131.5679/month ~33% savings | $88.3665/month ~55% savings | $176.7330/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B16pls v2",
+      "price": "$347.4800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 16",
+        "RAM: 32 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $232.8116/month ~33% savings",
+        "3 year savings plan: $156.3660/month ~54% savings",
+        "Spot: $312.7320/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B16pls v2 | 16 | 32 GiB | 0 GiB | $347.4800/month | $232.8116/month ~33% savings | $156.3660/month ~54% savings | $312.7320/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B16ps v2",
+      "price": "$392.7400",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 16",
+        "RAM: 64 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $263.1358/month ~33% savings",
+        "3 year savings plan: $176.7330/month ~55% savings",
+        "Spot: $353.4660/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B16ps v2 | 16 | 64 GiB | 0 GiB | $392.7400/month | $263.1358/month ~33% savings | $176.7330/month ~55% savings | $353.4660/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B2ts v2",
+      "price": "$7.5920",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 1 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $5.0881/month ~32% savings",
+        "3 year savings plan: $3.4164/month ~54% savings",
+        "Spot: $6.8328/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B2ts v2 | 2 | 1 GiB | 0 GiB | $7.5920/month | $5.0881/month ~32% savings | $3.4164/month ~54% savings | $6.8328/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B2ls v2",
+      "price": "$30.3680",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 4 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $20.3451/month ~33% savings",
+        "3 year savings plan: $13.6656/month ~54% savings",
+        "Spot: $27.3312/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B2ls v2 | 2 | 4 GiB | 0 GiB | $30.3680/month | $20.3451/month ~33% savings | $13.6656/month ~54% savings | $27.3312/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B2s v2",
+      "price": "$60.7360",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 8 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $40.6902/month ~33% savings",
+        "3 year savings plan: $27.3312/month ~54% savings",
+        "Spot: $54.6624/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B2s v2 | 2 | 8 GiB | 0 GiB | $60.7360/month | $40.6902/month ~33% savings | $27.3312/month ~54% savings | $54.6624/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B4ls v2",
+      "price": "$107.3100",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 4",
+        "RAM: 8 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $71.8977/month ~33% savings",
+        "3 year savings plan: $48.2895/month ~54% savings",
+        "Spot: $96.5790/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B4ls v2 | 4 | 8 GiB | 0 GiB | $107.3100/month | $71.8977/month ~33% savings | $48.2895/month ~54% savings | $96.5790/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B4s v2",
+      "price": "$121.1800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 4",
+        "RAM: 16 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $81.1906/month ~33% savings",
+        "3 year savings plan: $54.5310/month ~55% savings",
+        "Spot: $109.0620/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B4s v2 | 4 | 16 GiB | 0 GiB | $121.1800/month | $81.1906/month ~33% savings | $54.5310/month ~55% savings | $109.0620/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B8ls v2",
+      "price": "$215.3500",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 8",
+        "RAM: 16 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $144.2845/month ~33% savings",
+        "3 year savings plan: $96.9075/month ~54% savings",
+        "Spot: $193.8150/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B8ls v2 | 8 | 16 GiB | 0 GiB | $215.3500/month | $144.2845/month ~33% savings | $96.9075/month ~54% savings | $193.8150/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B8s v2",
+      "price": "$243.0900",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 8",
+        "RAM: 32 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $162.8703/month ~33% savings",
+        "3 year savings plan: $109.3905/month ~55% savings",
+        "Spot: $218.7810/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B8s v2 | 8 | 32 GiB | 0 GiB | $243.0900/month | $162.8703/month ~33% savings | $109.3905/month ~55% savings | $218.7810/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B16ls v2",
+      "price": "$429.9700",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 16",
+        "RAM: 32 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $288.0799/month ~33% savings",
+        "3 year savings plan: $193.4865/month ~54% savings",
+        "Spot: $386.9730/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B16ls v2 | 16 | 32 GiB | 0 GiB | $429.9700/month | $288.0799/month ~33% savings | $193.4865/month ~54% savings | $386.9730/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B16s v2",
+      "price": "$486.1800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 16",
+        "RAM: 64 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $325.7406/month ~33% savings",
+        "3 year savings plan: $218.7810/month ~55% savings",
+        "Spot: $437.5620/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B16s v2 | 16 | 64 GiB | 0 GiB | $486.1800/month | $325.7406/month ~33% savings | $218.7810/month ~55% savings | $437.5620/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B32ls v2",
+      "price": "$860.6700",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 32",
+        "RAM: 64 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $576.6489/month ~33% savings",
+        "3 year savings plan: $387.3015/month ~55% savings",
+        "Spot: $774.6030/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B32ls v2 | 32 | 64 GiB | 0 GiB | $860.6700/month | $576.6489/month ~33% savings | $387.3015/month ~55% savings | $774.6030/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B32s v2",
+      "price": "$971.6300",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 32",
+        "RAM: 128 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $650.9921/month ~33% savings",
+        "3 year savings plan: $437.2335/month ~55% savings",
+        "Spot: $874.4670/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B32s v2 | 32 | 128 GiB | 0 GiB | $971.6300/month | $650.9921/month ~33% savings | $437.2335/month ~55% savings | $874.4670/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B2ats v2",
+      "price": "$6.8620",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 1 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $4.5990/month ~32% savings",
+        "3 year savings plan: $3.0879/month ~55% savings",
+        "Spot: $6.1758/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B2ats v2 | 2 | 1 GiB | 0 GiB | $6.8620/month | $4.5990/month ~32% savings | $3.0879/month ~55% savings | $6.1758/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B2als v2",
+      "price": "$27.4480",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 4 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $18.3887/month ~33% savings",
+        "3 year savings plan: $12.3516/month ~55% savings",
+        "Spot: $24.7032/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B2als v2 | 2 | 4 GiB | 0 GiB | $27.4480/month | $18.3887/month ~33% savings | $12.3516/month ~55% savings | $24.7032/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B2as v2",
+      "price": "$54.8960",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 8 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $36.7774/month ~33% savings",
+        "3 year savings plan: $24.7032/month ~55% savings",
+        "Spot: $49.4064/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B2as v2 | 2 | 8 GiB | 0 GiB | $54.8960/month | $36.7774/month ~33% savings | $24.7032/month ~55% savings | $49.4064/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B4als v2",
+      "price": "$97.0900",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 4",
+        "RAM: 8 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $65.0503/month ~33% savings",
+        "3 year savings plan: $43.6905/month ~55% savings",
+        "Spot: $87.3810/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B4als v2 | 4 | 8 GiB | 0 GiB | $97.0900/month | $65.0503/month ~33% savings | $43.6905/month ~55% savings | $87.3810/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B4as v2",
+      "price": "$109.5000",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 4",
+        "RAM: 16 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $73.3650/month ~32% savings",
+        "3 year savings plan: $49.2750/month ~54% savings",
+        "Spot: $98.5500/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B4as v2 | 4 | 16 GiB | 0 GiB | $109.5000/month | $73.3650/month ~32% savings | $49.2750/month ~54% savings | $98.5500/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B8als v2",
+      "price": "$194.1800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 8",
+        "RAM: 16 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $130.1006/month ~33% savings",
+        "3 year savings plan: $87.3810/month ~55% savings",
+        "Spot: $174.7620/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B8als v2 | 8 | 16 GiB | 0 GiB | $194.1800/month | $130.1006/month ~33% savings | $87.3810/month ~55% savings | $174.7620/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B8as v2",
+      "price": "$219.7300",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 8",
+        "RAM: 32 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $147.2191/month ~33% savings",
+        "3 year savings plan: $98.8785/month ~55% savings",
+        "Spot: $197.7570/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B8as v2 | 8 | 32 GiB | 0 GiB | $219.7300/month | $147.2191/month ~33% savings | $98.8785/month ~55% savings | $197.7570/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B16als v2",
+      "price": "$389.0900",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 16",
+        "RAM: 32 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $260.6903/month ~33% savings",
+        "3 year savings plan: $175.0905/month ~55% savings",
+        "Spot: $350.1810/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B16als v2 | 16 | 32 GiB | 0 GiB | $389.0900/month | $260.6903/month ~33% savings | $175.0905/month ~55% savings | $350.1810/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B16as v2",
+      "price": "$439.4600",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 16",
+        "RAM: 64 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $294.4382/month ~33% savings",
+        "3 year savings plan: $197.7570/month ~55% savings",
+        "Spot: $395.5140/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B16as v2 | 16 | 64 GiB | 0 GiB | $439.4600/month | $294.4382/month ~33% savings | $197.7570/month ~55% savings | $395.5140/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "B32als v2",
+      "price": "$777.4500",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 32",
+        "RAM: 64 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $520.8915/month ~32% savings",
+        "3 year savings plan: $349.8525/month ~55% savings",
+        "Spot: $699.7050/month ~9% savings"
+      ],
+      "cta": null,
+      "rawText": "B32als v2 | 32 | 64 GiB | 0 GiB | $777.4500/month | $520.8915/month ~32% savings | $349.8525/month ~55% savings | $699.7050/month ~9% savings",
+      "source": "table"
+    },
+    {
+      "name": "B32as v2",
+      "price": "$878.1900",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 32",
+        "RAM: 128 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $588.3873/month ~33% savings",
+        "3 year savings plan: $395.1855/month ~55% savings",
+        "Spot: $790.3710/month ~10% savings"
+      ],
+      "cta": null,
+      "rawText": "B32as v2 | 32 | 128 GiB | 0 GiB | $878.1900/month | $588.3873/month ~33% savings | $395.1855/month ~55% savings | $790.3710/month ~10% savings",
+      "source": "table"
+    },
+    {
+      "name": "D2as v6",
+      "price": "$66.2840",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 8 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $45.7345/month ~31% savings",
+        "3 year savings plan: $30.4921/month ~53% savings",
+        "Spot: $13.9795/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D2as v6 | 2 | 8 GiB | 0 GiB | $66.2840/month | $45.7345/month ~31% savings | $30.4921/month ~53% savings | $13.9795/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D4as v6",
+      "price": "$132.8600",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 4",
+        "RAM: 16 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $91.6734/month ~31% savings",
+        "3 year savings plan: $61.1156/month ~53% savings",
+        "Spot: $28.0203/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D4as v6 | 4 | 16 GiB | 0 GiB | $132.8600/month | $91.6734/month ~31% savings | $61.1156/month ~53% savings | $28.0203/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D8as v6",
+      "price": "$264.9900",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 8",
+        "RAM: 32 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $182.8431/month ~30% savings",
+        "3 year savings plan: $121.8954/month ~54% savings",
+        "Spot: $55.8866/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D8as v6 | 8 | 32 GiB | 0 GiB | $264.9900/month | $182.8431/month ~30% savings | $121.8954/month ~54% savings | $55.8866/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D16as v6",
+      "price": "$529.9800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 16",
+        "RAM: 64 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $365.6862/month ~30% savings",
+        "3 year savings plan: $243.7908/month ~54% savings",
+        "Spot: $111.7725/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D16as v6 | 16 | 64 GiB | 0 GiB | $529.9800/month | $365.6862/month ~30% savings | $243.7908/month ~54% savings | $111.7725/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D32as v6",
+      "price": "$1,060.6900",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 32",
+        "RAM: 128 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $731.8761/month ~31% savings",
+        "3 year savings plan: $487.9174/month ~54% savings",
+        "Spot: $223.6997/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D32as v6 | 32 | 128 GiB | 0 GiB | $1,060.6900/month | $731.8761/month ~31% savings | $487.9174/month ~54% savings | $223.6997/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D48as v6",
+      "price": "$1,590.6700",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 48",
+        "RAM: 192 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $1,097.5623/month ~31% savings",
+        "3 year savings plan: $731.7082/month ~53% savings",
+        "Spot: $335.4722/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D48as v6 | 48 | 192 GiB | 0 GiB | $1,590.6700/month | $1,097.5623/month ~31% savings | $731.7082/month ~53% savings | $335.4722/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D64as v6",
+      "price": "$2,121.3800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 64",
+        "RAM: 256 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $1,463.7522/month ~31% savings",
+        "3 year savings plan: $975.8348/month ~54% savings",
+        "Spot: $447.3987/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D64as v6 | 64 | 256 GiB | 0 GiB | $2,121.3800/month | $1,463.7522/month ~31% savings | $975.8348/month ~54% savings | $447.3987/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D96as v6",
+      "price": "$3,181.3400",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 96",
+        "RAM: 384 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $2,195.1246/month ~31% savings",
+        "3 year savings plan: $1,463.4164/month ~53% savings",
+        "Spot: $670.9445/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D96as v6 | 96 | 384 GiB | 0 GiB | $3,181.3400/month | $2,195.1246/month ~31% savings | $1,463.4164/month ~53% savings | $670.9445/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D2as v7",
+      "price": "$66.2840",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 8 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $45.7345/month ~31% savings",
+        "3 year savings plan: $30.4921/month ~53% savings",
+        "Spot: $12.4085/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D2as v7 | 2 | 8 GiB | 0 GiB | $66.2840/month | $45.7345/month ~31% savings | $30.4921/month ~53% savings | $12.4085/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D4as v7",
+      "price": "$132.8600",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 4",
+        "RAM: 16 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $91.6734/month ~31% savings",
+        "3 year savings plan: $61.1156/month ~53% savings",
+        "Spot: $24.8711/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D4as v7 | 4 | 16 GiB | 0 GiB | $132.8600/month | $91.6734/month ~31% savings | $61.1156/month ~53% savings | $24.8711/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D8as v7",
+      "price": "$264.9900",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 8",
+        "RAM: 32 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $182.8431/month ~30% savings",
+        "3 year savings plan: $121.8954/month ~54% savings",
+        "Spot: $49.6064/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D8as v7 | 8 | 32 GiB | 0 GiB | $264.9900/month | $182.8431/month ~30% savings | $121.8954/month ~54% savings | $49.6064/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D16as v7",
+      "price": "$529.9800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 16",
+        "RAM: 64 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $365.6862/month ~30% savings",
+        "3 year savings plan: $243.7908/month ~54% savings",
+        "Spot: $99.2121/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D16as v7 | 16 | 64 GiB | 0 GiB | $529.9800/month | $365.6862/month ~30% savings | $243.7908/month ~54% savings | $99.2121/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D32as v7",
+      "price": "$1,060.6900",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 32",
+        "RAM: 128 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $731.8761/month ~31% savings",
+        "3 year savings plan: $487.9174/month ~54% savings",
+        "Spot: $198.5615/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D32as v7 | 32 | 128 GiB | 0 GiB | $1,060.6900/month | $731.8761/month ~31% savings | $487.9174/month ~54% savings | $198.5615/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D48as v7",
+      "price": "$1,590.6700",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 48",
+        "RAM: 192 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $1,097.5623/month ~31% savings",
+        "3 year savings plan: $731.7082/month ~53% savings",
+        "Spot: $297.7736/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D48as v7 | 48 | 192 GiB | 0 GiB | $1,590.6700/month | $1,097.5623/month ~31% savings | $731.7082/month ~53% savings | $297.7736/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D64as v7",
+      "price": "$2,121.3800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 64",
+        "RAM: 256 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $1,463.7522/month ~31% savings",
+        "3 year savings plan: $975.8348/month ~54% savings",
+        "Spot: $397.1222/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D64as v7 | 64 | 256 GiB | 0 GiB | $2,121.3800/month | $1,463.7522/month ~31% savings | $975.8348/month ~54% savings | $397.1222/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D96as v7",
+      "price": "$3,181.3400",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 96",
+        "RAM: 384 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $2,195.1246/month ~31% savings",
+        "3 year savings plan: $1,463.4164/month ~53% savings",
+        "Spot: $595.5471/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D96as v7 | 96 | 384 GiB | 0 GiB | $3,181.3400/month | $2,195.1246/month ~31% savings | $1,463.4164/month ~53% savings | $595.5471/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D128as v7",
+      "price": "$4,242.0300",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 128",
+        "RAM: 512 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $2,927.0007/month ~30% savings",
+        "3 year savings plan: $1,951.3338/month ~54% savings",
+        "Spot: $794.1079/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D128as v7 | 128 | 512 GiB | 0 GiB | $4,242.0300/month | $2,927.0007/month ~30% savings | $1,951.3338/month ~54% savings | $794.1079/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D160as v7",
+      "price": "$5,302.7200",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 160",
+        "RAM: 640 GiB",
+        "Temporary storage: 0 GiB",
+        "1 year savings plan: $3,658.8768/month ~31% savings",
+        "3 year savings plan: $2,439.2512/month ~54% savings",
+        "Spot: $992.6693/month ~81% savings"
+      ],
+      "cta": null,
+      "rawText": "D160as v7 | 160 | 640 GiB | 0 GiB | $5,302.7200/month | $3,658.8768/month ~31% savings | $2,439.2512/month ~54% savings | $992.6693/month ~81% savings",
+      "source": "table"
+    },
+    {
+      "name": "D2ads v6",
+      "price": "$83.2200",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 2",
+        "RAM: 8 GiB",
+        "Temporary storage: 110 GiB",
+        "1 year savings plan: $57.4218/month ~31% savings",
+        "3 year savings plan: $38.2812/month ~54% savings",
+        "Spot: $17.5426/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D2ads v6 | 2 | 8 GiB | 110 GiB | $83.2200/month | $57.4218/month ~31% savings | $38.2812/month ~54% savings | $17.5426/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D4ads v6",
+      "price": "$166.4400",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 4",
+        "RAM: 16 GiB",
+        "Temporary storage: 220 GiB",
+        "1 year savings plan: $114.8436/month ~31% savings",
+        "3 year savings plan: $76.5624/month ~54% savings",
+        "Spot: $35.0853/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D4ads v6 | 4 | 16 GiB | 220 GiB | $166.4400/month | $114.8436/month ~31% savings | $76.5624/month ~54% savings | $35.0853/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D8ads v6",
+      "price": "$332.8800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 8",
+        "RAM: 32 GiB",
+        "Temporary storage: 440 GiB",
+        "1 year savings plan: $229.6872/month ~31% savings",
+        "3 year savings plan: $153.1248/month ~54% savings",
+        "Spot: $70.1713/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D8ads v6 | 8 | 32 GiB | 440 GiB | $332.8800/month | $229.6872/month ~31% savings | $153.1248/month ~54% savings | $70.1713/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D16ads v6",
+      "price": "$665.7600",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 16",
+        "RAM: 64 GiB",
+        "Temporary storage: 880 GiB",
+        "1 year savings plan: $459.3744/month ~31% savings",
+        "3 year savings plan: $306.2496/month ~54% savings",
+        "Spot: $140.3425/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D16ads v6 | 16 | 64 GiB | 880 GiB | $665.7600/month | $459.3744/month ~31% savings | $306.2496/month ~54% savings | $140.3425/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D32ads v6",
+      "price": "$1,331.5200",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 32",
+        "RAM: 128 GiB",
+        "Temporary storage: 1,760 GiB",
+        "1 year savings plan: $918.7488/month ~31% savings",
+        "3 year savings plan: $612.4992/month ~54% savings",
+        "Spot: $280.6843/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D32ads v6 | 32 | 128 GiB | 1,760 GiB | $1,331.5200/month | $918.7488/month ~31% savings | $612.4992/month ~54% savings | $280.6843/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D48ads v6",
+      "price": "$1,997.2800",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 48",
+        "RAM: 192 GiB",
+        "Temporary storage: 2,640 GiB",
+        "1 year savings plan: $1,378.1232/month ~31% savings",
+        "3 year savings plan: $918.7488/month ~54% savings",
+        "Spot: $421.0268/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D48ads v6 | 48 | 192 GiB | 2,640 GiB | $1,997.2800/month | $1,378.1232/month ~31% savings | $918.7488/month ~54% savings | $421.0268/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D64ads v6",
+      "price": "$2,663.0400",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 64",
+        "RAM: 256 GiB",
+        "Temporary storage: 3,520 GiB",
+        "1 year savings plan: $1,837.4976/month ~31% savings",
+        "3 year savings plan: $1,224.9984/month ~54% savings",
+        "Spot: $561.3685/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D64ads v6 | 64 | 256 GiB | 3,520 GiB | $2,663.0400/month | $1,837.4976/month ~31% savings | $1,224.9984/month ~54% savings | $561.3685/month ~78% savings",
+      "source": "table"
+    },
+    {
+      "name": "D96ads v6",
+      "price": "$3,994.5600",
+      "listPrice": null,
+      "billingPeriod": null,
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "vCPU(s): 96",
+        "RAM: 384 GiB",
+        "Temporary storage: 5,280 GiB",
+        "1 year savings plan: $2,756.2464/month ~31% savings",
+        "3 year savings plan: $1,837.4976/month ~54% savings",
+        "Spot: $842.0535/month ~78% savings"
+      ],
+      "cta": null,
+      "rawText": "D96ads v6 | 96 | 384 GiB | 5,280 GiB | $3,994.5600/month | $2,756.2464/month ~31% savings | $1,837.4976/month ~54% savings | $842.0535/month ~78% savings",
+      "source": "table"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$6.1320",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2pts v2 2 1 GiB 0 GiB $6.1320/month $4.1099/month ~32% savings $2.7594/month ~54% savings $5.5188/month ~9% savings"
+    },
+    {
+      "price": "$4.1099",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2pts v2 2 1 GiB 0 GiB $6.1320/month $4.1099/month ~32% savings $2.7594/month ~54% savings $5.5188/month ~9% savings"
+    },
+    {
+      "price": "$2.7594",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2pts v2 2 1 GiB 0 GiB $6.1320/month $4.1099/month ~32% savings $2.7594/month ~54% savings $5.5188/month ~9% savings"
+    },
+    {
+      "price": "$5.5188",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2pts v2 2 1 GiB 0 GiB $6.1320/month $4.1099/month ~32% savings $2.7594/month ~54% savings $5.5188/month ~9% savings"
+    },
+    {
+      "price": "$24.5280",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2pls v2 2 4 GiB 0 GiB $24.5280/month $16.4323/month ~33% savings $11.0376/month ~54% savings $22.0752/month ~9% savings"
+    },
+    {
+      "price": "$16.4323",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2pls v2 2 4 GiB 0 GiB $24.5280/month $16.4323/month ~33% savings $11.0376/month ~54% savings $22.0752/month ~9% savings"
+    },
+    {
+      "price": "$11.0376",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2pls v2 2 4 GiB 0 GiB $24.5280/month $16.4323/month ~33% savings $11.0376/month ~54% savings $22.0752/month ~9% savings"
+    },
+    {
+      "price": "$22.0752",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2pls v2 2 4 GiB 0 GiB $24.5280/month $16.4323/month ~33% savings $11.0376/month ~54% savings $22.0752/month ~9% savings"
+    },
+    {
+      "price": "$49.0560",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2ps v2 2 8 GiB 0 GiB $49.0560/month $32.8646/month ~33% savings $22.0752/month ~54% savings $44.1504/month ~9% savings"
+    },
+    {
+      "price": "$32.8646",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2ps v2 2 8 GiB 0 GiB $49.0560/month $32.8646/month ~33% savings $22.0752/month ~54% savings $44.1504/month ~9% savings"
+    },
+    {
+      "price": "$22.0752",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2ps v2 2 8 GiB 0 GiB $49.0560/month $32.8646/month ~33% savings $22.0752/month ~54% savings $44.1504/month ~9% savings"
+    },
+    {
+      "price": "$44.1504",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B2ps v2 2 8 GiB 0 GiB $49.0560/month $32.8646/month ~33% savings $22.0752/month ~54% savings $44.1504/month ~9% savings"
+    },
+    {
+      "price": "$86.8700",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B4pls v2 4 8 GiB 0 GiB $86.8700/month $58.2029/month ~33% savings $39.0915/month ~54% savings $78.1830/month ~9% savings"
+    },
+    {
+      "price": "$58.2029",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B4pls v2 4 8 GiB 0 GiB $86.8700/month $58.2029/month ~33% savings $39.0915/month ~54% savings $78.1830/month ~9% savings"
+    },
+    {
+      "price": "$39.0915",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B4pls v2 4 8 GiB 0 GiB $86.8700/month $58.2029/month ~33% savings $39.0915/month ~54% savings $78.1830/month ~9% savings"
+    },
+    {
+      "price": "$78.1830",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B4pls v2 4 8 GiB 0 GiB $86.8700/month $58.2029/month ~33% savings $39.0915/month ~54% savings $78.1830/month ~9% savings"
+    },
+    {
+      "price": "$97.8200",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B4ps v2 4 16 GiB 0 GiB $97.8200/month $65.5394/month ~33% savings $44.0190/month ~55% savings $88.0380/month ~10% savings"
+    },
+    {
+      "price": "$65.5394",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B4ps v2 4 16 GiB 0 GiB $97.8200/month $65.5394/month ~33% savings $44.0190/month ~55% savings $88.0380/month ~10% savings"
+    },
+    {
+      "price": "$44.0190",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B4ps v2 4 16 GiB 0 GiB $97.8200/month $65.5394/month ~33% savings $44.0190/month ~55% savings $88.0380/month ~10% savings"
+    },
+    {
+      "price": "$88.0380",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B4ps v2 4 16 GiB 0 GiB $97.8200/month $65.5394/month ~33% savings $44.0190/month ~55% savings $88.0380/month ~10% savings"
+    },
+    {
+      "price": "$173.7400",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B8pls v2 8 16 GiB 0 GiB $173.7400/month $116.4058/month ~33% savings $78.1830/month ~54% savings $156.3660/month ~9% savings"
+    },
+    {
+      "price": "$116.4058",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B8pls v2 8 16 GiB 0 GiB $173.7400/month $116.4058/month ~33% savings $78.1830/month ~54% savings $156.3660/month ~9% savings"
+    },
+    {
+      "price": "$78.1830",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B8pls v2 8 16 GiB 0 GiB $173.7400/month $116.4058/month ~33% savings $78.1830/month ~54% savings $156.3660/month ~9% savings"
+    },
+    {
+      "price": "$156.3660",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B8pls v2 8 16 GiB 0 GiB $173.7400/month $116.4058/month ~33% savings $78.1830/month ~54% savings $156.3660/month ~9% savings"
+    },
+    {
+      "price": "$196.3700",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B8ps v2 8 32 GiB 0 GiB $196.3700/month $131.5679/month ~33% savings $88.3665/month ~55% savings $176.7330/month ~10% savings"
+    },
+    {
+      "price": "$131.5679",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B8ps v2 8 32 GiB 0 GiB $196.3700/month $131.5679/month ~33% savings $88.3665/month ~55% savings $176.7330/month ~10% savings"
+    },
+    {
+      "price": "$88.3665",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B8ps v2 8 32 GiB 0 GiB $196.3700/month $131.5679/month ~33% savings $88.3665/month ~55% savings $176.7330/month ~10% savings"
+    },
+    {
+      "price": "$176.7330",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B8ps v2 8 32 GiB 0 GiB $196.3700/month $131.5679/month ~33% savings $88.3665/month ~55% savings $176.7330/month ~10% savings"
+    },
+    {
+      "price": "$347.4800",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B16pls v2 16 32 GiB 0 GiB $347.4800/month $232.8116/month ~33% savings $156.3660/month ~54% savings $312.7320/month ~9% savings"
+    },
+    {
+      "price": "$232.8116",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B16pls v2 16 32 GiB 0 GiB $347.4800/month $232.8116/month ~33% savings $156.3660/month ~54% savings $312.7320/month ~9% savings"
+    },
+    {
+      "price": "$156.3660",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B16pls v2 16 32 GiB 0 GiB $347.4800/month $232.8116/month ~33% savings $156.3660/month ~54% savings $312.7320/month ~9% savings"
+    },
+    {
+      "price": "$312.7320",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B16pls v2 16 32 GiB 0 GiB $347.4800/month $232.8116/month ~33% savings $156.3660/month ~54% savings $312.7320/month ~9% savings"
+    },
+    {
+      "price": "$392.7400",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B16ps v2 16 64 GiB 0 GiB $392.7400/month $263.1358/month ~33% savings $176.7330/month ~55% savings $353.4660/month ~10% savings"
+    },
+    {
+      "price": "$263.1358",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B16ps v2 16 64 GiB 0 GiB $392.7400/month $263.1358/month ~33% savings $176.7330/month ~55% savings $353.4660/month ~10% savings"
+    },
+    {
+      "price": "$176.7330",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B16ps v2 16 64 GiB 0 GiB $392.7400/month $263.1358/month ~33% savings $176.7330/month ~55% savings $353.4660/month ~10% savings"
+    },
+    {
+      "price": "$353.4660",
+      "section": "Bps v2-series (latest generation)",
+      "context": "B16ps v2 16 64 GiB 0 GiB $392.7400/month $263.1358/month ~33% savings $176.7330/month ~55% savings $353.4660/month ~10% savings"
+    },
+    {
+      "price": "$7.5920",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2ts v2 2 1 GiB 0 GiB $7.5920/month $5.0881/month ~32% savings $3.4164/month ~54% savings $6.8328/month ~9% savings"
+    },
+    {
+      "price": "$5.0881",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2ts v2 2 1 GiB 0 GiB $7.5920/month $5.0881/month ~32% savings $3.4164/month ~54% savings $6.8328/month ~9% savings"
+    },
+    {
+      "price": "$3.4164",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2ts v2 2 1 GiB 0 GiB $7.5920/month $5.0881/month ~32% savings $3.4164/month ~54% savings $6.8328/month ~9% savings"
+    },
+    {
+      "price": "$6.8328",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2ts v2 2 1 GiB 0 GiB $7.5920/month $5.0881/month ~32% savings $3.4164/month ~54% savings $6.8328/month ~9% savings"
+    },
+    {
+      "price": "$30.3680",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2ls v2 2 4 GiB 0 GiB $30.3680/month $20.3451/month ~33% savings $13.6656/month ~54% savings $27.3312/month ~9% savings"
+    },
+    {
+      "price": "$20.3451",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2ls v2 2 4 GiB 0 GiB $30.3680/month $20.3451/month ~33% savings $13.6656/month ~54% savings $27.3312/month ~9% savings"
+    },
+    {
+      "price": "$13.6656",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2ls v2 2 4 GiB 0 GiB $30.3680/month $20.3451/month ~33% savings $13.6656/month ~54% savings $27.3312/month ~9% savings"
+    },
+    {
+      "price": "$27.3312",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2ls v2 2 4 GiB 0 GiB $30.3680/month $20.3451/month ~33% savings $13.6656/month ~54% savings $27.3312/month ~9% savings"
+    },
+    {
+      "price": "$60.7360",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2s v2 2 8 GiB 0 GiB $60.7360/month $40.6902/month ~33% savings $27.3312/month ~54% savings $54.6624/month ~9% savings"
+    },
+    {
+      "price": "$40.6902",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2s v2 2 8 GiB 0 GiB $60.7360/month $40.6902/month ~33% savings $27.3312/month ~54% savings $54.6624/month ~9% savings"
+    },
+    {
+      "price": "$27.3312",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2s v2 2 8 GiB 0 GiB $60.7360/month $40.6902/month ~33% savings $27.3312/month ~54% savings $54.6624/month ~9% savings"
+    },
+    {
+      "price": "$54.6624",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B2s v2 2 8 GiB 0 GiB $60.7360/month $40.6902/month ~33% savings $27.3312/month ~54% savings $54.6624/month ~9% savings"
+    },
+    {
+      "price": "$107.3100",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B4ls v2 4 8 GiB 0 GiB $107.3100/month $71.8977/month ~33% savings $48.2895/month ~54% savings $96.5790/month ~9% savings"
+    },
+    {
+      "price": "$71.8977",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B4ls v2 4 8 GiB 0 GiB $107.3100/month $71.8977/month ~33% savings $48.2895/month ~54% savings $96.5790/month ~9% savings"
+    },
+    {
+      "price": "$48.2895",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B4ls v2 4 8 GiB 0 GiB $107.3100/month $71.8977/month ~33% savings $48.2895/month ~54% savings $96.5790/month ~9% savings"
+    },
+    {
+      "price": "$96.5790",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B4ls v2 4 8 GiB 0 GiB $107.3100/month $71.8977/month ~33% savings $48.2895/month ~54% savings $96.5790/month ~9% savings"
+    },
+    {
+      "price": "$121.1800",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B4s v2 4 16 GiB 0 GiB $121.1800/month $81.1906/month ~33% savings $54.5310/month ~55% savings $109.0620/month ~10% savings"
+    },
+    {
+      "price": "$81.1906",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B4s v2 4 16 GiB 0 GiB $121.1800/month $81.1906/month ~33% savings $54.5310/month ~55% savings $109.0620/month ~10% savings"
+    },
+    {
+      "price": "$54.5310",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B4s v2 4 16 GiB 0 GiB $121.1800/month $81.1906/month ~33% savings $54.5310/month ~55% savings $109.0620/month ~10% savings"
+    },
+    {
+      "price": "$109.0620",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B4s v2 4 16 GiB 0 GiB $121.1800/month $81.1906/month ~33% savings $54.5310/month ~55% savings $109.0620/month ~10% savings"
+    },
+    {
+      "price": "$215.3500",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B8ls v2 8 16 GiB 0 GiB $215.3500/month $144.2845/month ~33% savings $96.9075/month ~54% savings $193.8150/month ~9% savings"
+    },
+    {
+      "price": "$144.2845",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B8ls v2 8 16 GiB 0 GiB $215.3500/month $144.2845/month ~33% savings $96.9075/month ~54% savings $193.8150/month ~9% savings"
+    },
+    {
+      "price": "$96.9075",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B8ls v2 8 16 GiB 0 GiB $215.3500/month $144.2845/month ~33% savings $96.9075/month ~54% savings $193.8150/month ~9% savings"
+    },
+    {
+      "price": "$193.8150",
+      "section": "Bs v2-series (latest generation)",
+      "context": "B8ls v2 8 16 GiB 0 GiB $215.3500/month $144.2845/month ~33% savings $96.9075/month ~54% savings $193.8150/month ~9% savings"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Instance",
+        "vCPU(s)",
+        "RAM",
+        "Temporary storage",
+        "Pay as you go",
+        "1 year savings plan",
+        "3 year savings plan",
+        "Spot",
+        "Add to estimate"
+      ],
+      [
+        "B2pts v2",
+        "2",
+        "1 GiB",
+        "0 GiB",
+        "$6.1320/month",
+        "$4.1099/month ~32% savings",
+        "$2.7594/month ~54% savings",
+        "$5.5188/month ~9% savings"
+      ],
+      [
+        "B2pls v2",
+        "2",
+        "4 GiB",
+        "0 GiB",
+        "$24.5280/month",
+        "$16.4323/month ~33% savings",
+        "$11.0376/month ~54% savings",
+        "$22.0752/month ~9% savings"
+      ],
+      [
+        "B2ps v2",
+        "2",
+        "8 GiB",
+        "0 GiB",
+        "$49.0560/month",
+        "$32.8646/month ~33% savings",
+        "$22.0752/month ~54% savings",
+        "$44.1504/month ~9% savings"
+      ],
+      [
+        "B4pls v2",
+        "4",
+        "8 GiB",
+        "0 GiB",
+        "$86.8700/month",
+        "$58.2029/month ~33% savings",
+        "$39.0915/month ~54% savings",
+        "$78.1830/month ~9% savings"
+      ],
+      [
+        "B4ps v2",
+        "4",
+        "16 GiB",
+        "0 GiB",
+        "$97.8200/month",
+        "$65.5394/month ~33% savings",
+        "$44.0190/month ~55% savings",
+        "$88.0380/month ~10% savings"
+      ],
+      [
+        "B8pls v2",
+        "8",
+        "16 GiB",
+        "0 GiB",
+        "$173.7400/month",
+        "$116.4058/month ~33% savings",
+        "$78.1830/month ~54% savings",
+        "$156.3660/month ~9% savings"
+      ],
+      [
+        "B8ps v2",
+        "8",
+        "32 GiB",
+        "0 GiB",
+        "$196.3700/month",
+        "$131.5679/month ~33% savings",
+        "$88.3665/month ~55% savings",
+        "$176.7330/month ~10% savings"
+      ],
+      [
+        "B16pls v2",
+        "16",
+        "32 GiB",
+        "0 GiB",
+        "$347.4800/month",
+        "$232.8116/month ~33% savings",
+        "$156.3660/month ~54% savings",
+        "$312.7320/month ~9% savings"
+      ],
+      [
+        "B16ps v2",
+        "16",
+        "64 GiB",
+        "0 GiB",
+        "$392.7400/month",
+        "$263.1358/month ~33% savings",
+        "$176.7330/month ~55% savings",
+        "$353.4660/month ~10% savings"
+      ]
+    ],
+    [
+      [
+        "Instance",
+        "vCPU(s)",
+        "RAM",
+        "Temporary storage",
+        "Pay as you go",
+        "1 year savings plan",
+        "3 year savings plan",
+        "Spot",
+        "Add to estimate"
+      ],
+      [
+        "B2ts v2",
+        "2",
+        "1 GiB",
+        "0 GiB",
+        "$7.5920/month",
+        "$5.0881/month ~32% savings",
+        "$3.4164/month ~54% savings",
+        "$6.8328/month ~9% savings"
+      ],
+      [
+        "B2ls v2",
+        "2",
+        "4 GiB",
+        "0 GiB",
+        "$30.3680/month",
+        "$20.3451/month ~33% savings",
+        "$13.6656/month ~54% savings",
+        "$27.3312/month ~9% savings"
+      ],
+      [
+        "B2s v2",
+        "2",
+        "8 GiB",
+        "0 GiB",
+        "$60.7360/month",
+        "$40.6902/month ~33% savings",
+        "$27.3312/month ~54% savings",
+        "$54.6624/month ~9% savings"
+      ],
+      [
+        "B4ls v2",
+        "4",
+        "8 GiB",
+        "0 GiB",
+        "$107.3100/month",
+        "$71.8977/month ~33% savings",
+        "$48.2895/month ~54% savings",
+        "$96.5790/month ~9% savings"
+      ],
+      [
+        "B4s v2",
+        "4",
+        "16 GiB",
+        "0 GiB",
+        "$121.1800/month",
+        "$81.1906/month ~33% savings",
+        "$54.5310/month ~55% savings",
+        "$109.0620/month ~10% savings"
+      ],
+      [
+        "B8ls v2",
+        "8",
+        "16 GiB",
+        "0 GiB",
+        "$215.3500/month",
+        "$144.2845/month ~33% savings",
+        "$96.9075/month ~54% savings",
+        "$193.8150/month ~9% savings"
+      ],
+      [
+        "B8s v2",
+        "8",
+        "32 GiB",
+        "0 GiB",
+        "$243.0900/month",
+        "$162.8703/month ~33% savings",
+        "$109.3905/month ~55% savings",
+        "$218.7810/month ~9% savings"
+      ],
+      [
+        "B16ls v2",
+        "16",
+        "32 GiB",
+        "0 GiB",
+        "$429.9700/month",
+        "$288.0799/month ~33% savings",
+        "$193.4865/month ~54% savings",
+        "$386.9730/month ~9% savings"
+      ],
+      [
+        "B16s v2",
+        "16",
+        "64 GiB",
+        "0 GiB",
+        "$486.1800/month",
+        "$325.7406/month ~33% savings",
+        "$218.7810/month ~55% savings",
+        "$437.5620/month ~9% savings"
+      ],
+      [
+        "B32ls v2",
+        "32",
+        "64 GiB",
+        "0 GiB",
+        "$860.6700/month",
+        "$576.6489/month ~33% savings",
+        "$387.3015/month ~55% savings",
+        "$774.6030/month ~10% savings"
+      ],
+      [
+        "B32s v2",
+        "32",
+        "128 GiB",
+        "0 GiB",
+        "$971.6300/month",
+        "$650.9921/month ~33% savings",
+        "$437.2335/month ~55% savings",
+        "$874.4670/month ~10% savings"
+      ]
+    ],
+    [
+      [
+        "Instance",
+        "vCPU(s)",
+        "RAM",
+        "Temporary storage",
+        "Pay as you go",
+        "1 year savings plan",
+        "3 year savings plan",
+        "Spot",
+        "Add to estimate"
+      ],
+      [
+        "B2ats v2",
+        "2",
+        "1 GiB",
+        "0 GiB",
+        "$6.8620/month",
+        "$4.5990/month ~32% savings",
+        "$3.0879/month ~55% savings",
+        "$6.1758/month ~9% savings"
+      ],
+      [
+        "B2als v2",
+        "2",
+        "4 GiB",
+        "0 GiB",
+        "$27.4480/month",
+        "$18.3887/month ~33% savings",
+        "$12.3516/month ~55% savings",
+        "$24.7032/month ~9% savings"
+      ],
+      [
+        "B2as v2",
+        "2",
+        "8 GiB",
+        "0 GiB",
+        "$54.8960/month",
+        "$36.7774/month ~33% savings",
+        "$24.7032/month ~55% savings",
+        "$49.4064/month ~9% savings"
+      ],
+      [
+        "B4als v2",
+        "4",
+        "8 GiB",
+        "0 GiB",
+        "$97.0900/month",
+        "$65.0503/month ~33% savings",
+        "$43.6905/month ~55% savings",
+        "$87.3810/month ~10% savings"
+      ],
+      [
+        "B4as v2",
+        "4",
+        "16 GiB",
+        "0 GiB",
+        "$109.5000/month",
+        "$73.3650/month ~32% savings",
+        "$49.2750/month ~54% savings",
+        "$98.5500/month ~9% savings"
+      ],
+      [
+        "B8als v2",
+        "8",
+        "16 GiB",
+        "0 GiB",
+        "$194.1800/month",
+        "$130.1006/month ~33% savings",
+        "$87.3810/month ~55% savings",
+        "$174.7620/month ~10% savings"
+      ],
+      [
+        "B8as v2",
+        "8",
+        "32 GiB",
+        "0 GiB",
+        "$219.7300/month",
+        "$147.2191/month ~33% savings",
+        "$98.8785/month ~55% savings",
+        "$197.7570/month ~10% savings"
+      ],
+      [
+        "B16als v2",
+        "16",
+        "32 GiB",
+        "0 GiB",
+        "$389.0900/month",
+        "$260.6903/month ~33% savings",
+        "$175.0905/month ~55% savings",
+        "$350.1810/month ~10% savings"
+      ],
+      [
+        "B16as v2",
+        "16",
+        "64 GiB",
+        "0 GiB",
+        "$439.4600/month",
+        "$294.4382/month ~33% savings",
+        "$197.7570/month ~55% savings",
+        "$395.5140/month ~10% savings"
+      ],
+      [
+        "B32als v2",
+        "32",
+        "64 GiB",
+        "0 GiB",
+        "$777.4500/month",
+        "$520.8915/month ~32% savings",
+        "$349.8525/month ~55% savings",
+        "$699.7050/month ~9% savings"
+      ],
+      [
+        "B32as v2",
+        "32",
+        "128 GiB",
+        "0 GiB",
+        "$878.1900/month",
+        "$588.3873/month ~33% savings",
+        "$395.1855/month ~55% savings",
+        "$790.3710/month ~10% savings"
+      ]
+    ],
+    [
+      [
+        "Instance",
+        "vCPU(s)",
+        "RAM",
+        "Temporary storage",
+        "Pay as you go",
+        "1 year savings plan",
+        "3 year savings plan",
+        "Spot",
+        "Add to estimate"
+      ],
+      [
+        "D2as v6",
+        "2",
+        "8 GiB",
+        "0 GiB",
+        "$66.2840/month",
+        "$45.7345/month ~31% savings",
+        "$30.4921/month ~53% savings",
+        "$13.9795/month ~78% savings"
+      ],
+      [
+        "D4as v6",
+        "4",
+        "16 GiB",
+        "0 GiB",
+        "$132.8600/month",
+        "$91.6734/month ~31% savings",
+        "$61.1156/month ~53% savings",
+        "$28.0203/month ~78% savings"
+      ],
+      [
+        "D8as v6",
+        "8",
+        "32 GiB",
+        "0 GiB",
+        "$264.9900/month",
+        "$182.8431/month ~30% savings",
+        "$121.8954/month ~54% savings",
+        "$55.8866/month ~78% savings"
+      ],
+      [
+        "D16as v6",
+        "16",
+        "64 GiB",
+        "0 GiB",
+        "$529.9800/month",
+        "$365.6862/month ~30% savings",
+        "$243.7908/month ~54% savings",
+        "$111.7725/month ~78% savings"
+      ],
+      [
+        "D32as v6",
+        "32",
+        "128 GiB",
+        "0 GiB",
+        "$1,060.6900/month",
+        "$731.8761/month ~31% savings",
+        "$487.9174/month ~54% savings",
+        "$223.6997/month ~78% savings"
+      ],
+      [
+        "D48as v6",
+        "48",
+        "192 GiB",
+        "0 GiB",
+        "$1,590.6700/month",
+        "$1,097.5623/month ~31% savings",
+        "$731.7082/month ~53% savings",
+        "$335.4722/month ~78% savings"
+      ],
+      [
+        "D64as v6",
+        "64",
+        "256 GiB",
+        "0 GiB",
+        "$2,121.3800/month",
+        "$1,463.7522/month ~31% savings",
+        "$975.8348/month ~54% savings",
+        "$447.3987/month ~78% savings"
+      ],
+      [
+        "D96as v6",
+        "96",
+        "384 GiB",
+        "0 GiB",
+        "$3,181.3400/month",
+        "$2,195.1246/month ~31% savings",
+        "$1,463.4164/month ~53% savings",
+        "$670.9445/month ~78% savings"
+      ]
+    ],
+    [
+      [
+        "Instance",
+        "vCPU(s)",
+        "RAM",
+        "Temporary storage",
+        "Pay as you go",
+        "1 year savings plan",
+        "3 year savings plan",
+        "Spot",
+        "Add to estimate"
+      ],
+      [
+        "D2as v7",
+        "2",
+        "8 GiB",
+        "0 GiB",
+        "$66.2840/month",
+        "$45.7345/month ~31% savings",
+        "$30.4921/month ~53% savings",
+        "$12.4085/month ~81% savings"
+      ],
+      [
+        "D4as v7",
+        "4",
+        "16 GiB",
+        "0 GiB",
+        "$132.8600/month",
+        "$91.6734/month ~31% savings",
+        "$61.1156/month ~53% savings",
+        "$24.8711/month ~81% savings"
+      ],
+      [
+        "D8as v7",
+        "8",
+        "32 GiB",
+        "0 GiB",
+        "$264.9900/month",
+        "$182.8431/month ~30% savings",
+        "$121.8954/month ~54% savings",
+        "$49.6064/month ~81% savings"
+      ],
+      [
+        "D16as v7",
+        "16",
+        "64 GiB",
+        "0 GiB",
+        "$529.9800/month",
+        "$365.6862/month ~30% savings",
+        "$243.7908/month ~54% savings",
+        "$99.2121/month ~81% savings"
+      ],
+      [
+        "D32as v7",
+        "32",
+        "128 GiB",
+        "0 GiB",
+        "$1,060.6900/month",
+        "$731.8761/month ~31% savings",
+        "$487.9174/month ~54% savings",
+        "$198.5615/month ~81% savings"
+      ],
+      [
+        "D48as v7",
+        "48",
+        "192 GiB",
+        "0 GiB",
+        "$1,590.6700/month",
+        "$1,097.5623/month ~31% savings",
+        "$731.7082/month ~53% savings",
+        "$297.7736/month ~81% savings"
+      ],
+      [
+        "D64as v7",
+        "64",
+        "256 GiB",
+        "0 GiB",
+        "$2,121.3800/month",
+        "$1,463.7522/month ~31% savings",
+        "$975.8348/month ~54% savings",
+        "$397.1222/month ~81% savings"
+      ],
+      [
+        "D96as v7",
+        "96",
+        "384 GiB",
+        "0 GiB",
+        "$3,181.3400/month",
+        "$2,195.1246/month ~31% savings",
+        "$1,463.4164/month ~53% savings",
+        "$595.5471/month ~81% savings"
+      ],
+      [
+        "D128as v7",
+        "128",
+        "512 GiB",
+        "0 GiB",
+        "$4,242.0300/month",
+        "$2,927.0007/month ~30% savings",
+        "$1,951.3338/month ~54% savings",
+        "$794.1079/month ~81% savings"
+      ],
+      [
+        "D160as v7",
+        "160",
+        "640 GiB",
+        "0 GiB",
+        "$5,302.7200/month",
+        "$3,658.8768/month ~31% savings",
+        "$2,439.2512/month ~54% savings",
+        "$992.6693/month ~81% savings"
+      ]
+    ],
+    [
+      [
+        "Instance",
+        "vCPU(s)",
+        "RAM",
+        "Temporary storage",
+        "Pay as you go",
+        "1 year savings plan",
+        "3 year savings plan",
+        "Spot",
+        "Add to estimate"
+      ],
+      [
+        "D2ads v6",
+        "2",
+        "8 GiB",
+        "110 GiB",
+        "$83.2200/month",
+        "$57.4218/month ~31% savings",
+        "$38.2812/month ~54% savings",
+        "$17.5426/month ~78% savings"
+      ],
+      [
+        "D4ads v6",
+        "4",
+        "16 GiB",
+        "220 GiB",
+        "$166.4400/month",
+        "$114.8436/month ~31% savings",
+        "$76.5624/month ~54% savings",
+        "$35.0853/month ~78% savings"
+      ],
+      [
+        "D8ads v6",
+        "8",
+        "32 GiB",
+        "440 GiB",
+        "$332.8800/month",
+        "$229.6872/month ~31% savings",
+        "$153.1248/month ~54% savings",
+        "$70.1713/month ~78% savings"
+      ],
+      [
+        "D16ads v6",
+        "16",
+        "64 GiB",
+        "880 GiB",
+        "$665.7600/month",
+        "$459.3744/month ~31% savings",
+        "$306.2496/month ~54% savings",
+        "$140.3425/month ~78% savings"
+      ],
+      [
+        "D32ads v6",
+        "32",
+        "128 GiB",
+        "1,760 GiB",
+        "$1,331.5200/month",
+        "$918.7488/month ~31% savings",
+        "$612.4992/month ~54% savings",
+        "$280.6843/month ~78% savings"
+      ],
+      [
+        "D48ads v6",
+        "48",
+        "192 GiB",
+        "2,640 GiB",
+        "$1,997.2800/month",
+        "$1,378.1232/month ~31% savings",
+        "$918.7488/month ~54% savings",
+        "$421.0268/month ~78% savings"
+      ],
+      [
+        "D64ads v6",
+        "64",
+        "256 GiB",
+        "3,520 GiB",
+        "$2,663.0400/month",
+        "$1,837.4976/month ~31% savings",
+        "$1,224.9984/month ~54% savings",
+        "$561.3685/month ~78% savings"
+      ],
+      [
+        "D96ads v6",
+        "96",
+        "384 GiB",
+        "5,280 GiB",
+        "$3,994.5600/month",
+        "$2,756.2464/month ~31% savings",
+        "$1,837.4976/month ~54% savings",
+        "$842.0535/month ~78% savings"
+      ]
+    ]
+  ],
+  "offers": [],
+  "specs": [
+    {
+      "label": "vCPU",
+      "values": [
+        "96",
+        "128",
+        "192",
+        "84",
+        "896",
+        "80",
+        "8",
+        "160",
+        "32",
+        "16"
+      ]
+    },
+    {
+      "label": "RAM",
+      "values": [
+        "1 TB",
+        "32 TB",
+        "4 TB",
+        "24 TB",
+        "94 GB",
+        "16 GB",
+        "880 GB",
+        "32 GB",
+        "8 GB",
+        "4 GB",
+        "448 GB",
+        "704 GB"
+      ]
+    },
+    {
+      "label": "Storage",
+      "values": [
+        "1.92 TB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/azure/home.jpg",
+    "logo": "media/providers/azure/logo.svg",
+    "ogImage": null,
+    "pricingScreenshot": "media/providers/azure/pricing.jpg"
+  },
+  "bodySample": "Skip to main content Azure Explore Products Solutions Pricing More Search Learn Support Contact Sales Get started with Azure Sign in Home Azure pricing Virtual Machines pricing Linux Virtual Machines Pricing Request a pricing quote Try Azure for free Overview Pricing table Purchase options Resources FAQ Virtual Machines Free account Provision Windows and Linux Virtual Machines in seconds Azure Virtual Machines gives you the flexibility of virtualization for a wide range of computing solutions with support for Linux, Windows Server, SQL Server, Oracle, IBM, SAP, and more. All current generation Virtual Machines include load balancing and auto-scaling at no cost. For optimal performance, we recommend pairing your Virtual Machines with Managed Disks. Standard egress charges apply. Explore pricing options Pay as you go Pay for compute capacity by the second, with no long-term commitments or upfront payments. Increase or decrease consumption on demand. Learn more Azure savings plan for compute Save money across select compute services globally by committing to spend a fixed hourly amount for 1 or 3 years, unlocking lower prices until you reach your hourly commitment. Suited for dynamic "
+}

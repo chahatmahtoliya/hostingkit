@@ -1,0 +1,595 @@
+{
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "url": "https://www.cloudflare.com",
+  "types": [
+    "domain",
+    "static",
+    "platform"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:41:21.197Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://www.cloudflare.com/plans/",
+  "finalUrl": "https://www.cloudflare.com/plans/",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Pricing",
+    "description": "Transparent pricing for Cloudflare compute, storage, AI, and more — pay for what you use.",
+    "canonical": "https://www.cloudflare.com/plans/"
+  },
+  "headings": {
+    "h1": [
+      "Scale predictably",
+      "Build without boundaries"
+    ],
+    "h2": [
+      "Get more from Cloudflare",
+      "Cloudflare powers 1 in 5 sites on the Internet"
+    ]
+  },
+  "plans": [
+    {
+      "name": "Free",
+      "price": "$0",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": "For personal or hobby projects that aren't business-critical.",
+      "features": [
+        "For personal or hobby projects that aren't business-critical."
+      ],
+      "cta": {
+        "text": "Get started",
+        "href": "https://dash.cloudflare.com/sign-up"
+      },
+      "rawText": "Free For personal or hobby projects that aren't business-critical. $0 /month Get started"
+    },
+    {
+      "name": "Pro",
+      "price": "$20",
+      "listPrice": "$25",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$25"
+      ],
+      "badge": null,
+      "tagline": "For professional websites that aren't business-critical.",
+      "features": [
+        "For professional websites that aren't business-critical."
+      ],
+      "cta": {
+        "text": "Get started",
+        "href": "https://dash.cloudflare.com/sign-up?pt=p"
+      },
+      "rawText": "Pro For professional websites that aren't business-critical. $20 /mo billed annually, or $25/mo billed monthly Get started"
+    },
+    {
+      "name": "Business",
+      "price": "$200",
+      "listPrice": "$250",
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "$250"
+      ],
+      "badge": null,
+      "tagline": "For small businesses operating online.",
+      "features": [
+        "For small businesses operating online."
+      ],
+      "cta": {
+        "text": "Get started",
+        "href": "https://dash.cloudflare.com/sign-up?pt=b"
+      },
+      "rawText": "Business For small businesses operating online. $200 /mo billed annually, or $250/mo billed monthly Get started"
+    },
+    {
+      "name": "Pay-as-you-go",
+      "price": "$7",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": "Teams over 50 solving narrow SSE use cases without enterprise support.",
+      "features": [
+        "Teams over 50 solving narrow SSE use cases without enterprise support."
+      ],
+      "cta": {
+        "text": "Get started",
+        "href": "https://dash.cloudflare.com/sign-up/teams"
+      },
+      "rawText": "Pay-as-you-go Teams over 50 solving narrow SSE use cases without enterprise support. $7 /user/month Get started"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$0",
+      "section": "Free",
+      "context": "Free For personal or hobby projects that aren't business-critical. $0 /month Get started"
+    },
+    {
+      "price": "$20",
+      "section": "Pro",
+      "context": "$20 /mo billed annually, or $25/mo billed monthly"
+    },
+    {
+      "price": "/mo billed annually, or $25/mo billed monthly",
+      "section": "Pro",
+      "context": "$20 /mo billed annually, or $25/mo billed monthly"
+    },
+    {
+      "price": "$200",
+      "section": "Business",
+      "context": "$200 /mo billed annually, or $250/mo billed monthly"
+    },
+    {
+      "price": "/mo billed annually, or $250/mo billed monthly",
+      "section": "Business",
+      "context": "$200 /mo billed annually, or $250/mo billed monthly"
+    },
+    {
+      "price": "$0",
+      "section": "Free",
+      "context": "Free Teams under 50 users or enterprise proof-of-concept tests. $0 forever Get started"
+    },
+    {
+      "price": "$7",
+      "section": "Pay-as-you-go",
+      "context": "Pay-as-you-go Teams over 50 solving narrow SSE use cases without enterprise support. $7 /user/month Get started"
+    },
+    {
+      "price": "$0.30 / million requests",
+      "section": "Workers",
+      "context": "Requests 100k / day $0.30 / million requests"
+    },
+    {
+      "price": "$0.02 / million CPU ms",
+      "section": "Workers",
+      "context": "CPU Time 10 ms / request $0.02 / million CPU ms"
+    },
+    {
+      "price": "$0.30 / million requests",
+      "section": "Workers",
+      "context": "Free100k / dayPaid$0.30 / million requests"
+    },
+    {
+      "price": "$0.02 / million CPU ms",
+      "section": "Workers",
+      "context": "Free10 ms / requestPaid$0.02 / million CPU ms"
+    },
+    {
+      "price": "$0.0000025 / GiB-second",
+      "section": "Containers",
+      "context": "Memory 25 GiB-hrs included $0.0000025 / GiB-second"
+    },
+    {
+      "price": "$0.000020 / vCPU-second",
+      "section": "Containers",
+      "context": "CPU 375 vCPU-min included $0.000020 / vCPU-second"
+    },
+    {
+      "price": "$0.00000007 / GB-second",
+      "section": "Containers",
+      "context": "Disk 200 GB-hrs included $0.00000007 / GB-second"
+    },
+    {
+      "price": "$0.025 / GB",
+      "section": "Containers",
+      "context": "Network Egress (NA/EU) 1 TB included $0.025 / GB"
+    },
+    {
+      "price": "$0.0000025 / GiB-second",
+      "section": "Containers",
+      "context": "Free25 GiB-hrs includedPaid$0.0000025 / GiB-second"
+    },
+    {
+      "price": "$0.000020 / vCPU-second",
+      "section": "Containers",
+      "context": "Free375 vCPU-min includedPaid$0.000020 / vCPU-second"
+    },
+    {
+      "price": "$0.00000007 / GB-second",
+      "section": "Containers",
+      "context": "Free200 GB-hrs includedPaid$0.00000007 / GB-second"
+    },
+    {
+      "price": "$0.025 / GB",
+      "section": "Containers",
+      "context": "Network Egress (NA/EU)Free1 TB includedPaid$0.025 / GB"
+    },
+    {
+      "price": "$0.30 / million requests",
+      "section": "Workers for Platforms",
+      "context": "Requests Not available — $0.30 / million requests"
+    },
+    {
+      "price": "$0.02 / million CPU ms",
+      "section": "Workers for Platforms",
+      "context": "CPU Time Not available — $0.02 / million CPU ms"
+    },
+    {
+      "price": "$0.02 / script",
+      "section": "Workers for Platforms",
+      "context": "Scripts Deployed Not available — $0.02 / script"
+    },
+    {
+      "price": "$0.30 / million requests",
+      "section": "Workers for Platforms",
+      "context": "RequestsFree—Paid$0.30 / million requests"
+    },
+    {
+      "price": "$0.02 / million CPU ms",
+      "section": "Workers for Platforms",
+      "context": "RequestsFree—Paid$0.30 / million requestsCPU TimeFree—Paid$0.02 / million CPU msScripts DeployedFree—Paid$0.02 / script"
+    },
+    {
+      "price": "$0.02 / script",
+      "section": "Workers for Platforms",
+      "context": "RequestsFree—Paid$0.30 / million requestsCPU TimeFree—Paid$0.02 / million CPU msScripts DeployedFree—Paid$0.02 / script"
+    },
+    {
+      "price": "$0.15 / million requests",
+      "section": "Durable Objects",
+      "context": "Requests 100,000 requests / day $0.15 / million requests"
+    },
+    {
+      "price": "$12.50 / million GB-s",
+      "section": "Durable Objects",
+      "context": "Duration 13,000 GB-s / day $12.50 / million GB-s"
+    },
+    {
+      "price": "$0.001 / million rows",
+      "section": "Durable Objects",
+      "context": "SQL Rows Read 50M / day $0.001 / million rows"
+    },
+    {
+      "price": "$1.00 / million rows",
+      "section": "Durable Objects",
+      "context": "SQL Rows Written 100K / day $1.00 / million rows"
+    },
+    {
+      "price": "$0.20 / GB-month",
+      "section": "Durable Objects",
+      "context": "Requests 100,000 requests / day $0.15 / million requests Duration 13,000 GB-s / day $12.50 / million GB-s SQL Rows Read 50M / day $0.001 / million rows SQL Rows Written 100K / day $1.00 / million rows SQL Stored Data 5 GB $0.20 / GB-month Read Request Units (K"
+    },
+    {
+      "price": "$0.20 / million rows",
+      "section": "Durable Objects",
+      "context": "Read Request Units (KV Storage Backend) Not available — $0.20 / million rows"
+    },
+    {
+      "price": "$1.00 / million rows",
+      "section": "Durable Objects",
+      "context": "Write Request Units (KV Storage Backend) Not available — $1.00 / million rows"
+    },
+    {
+      "price": "$1.00 / million rows",
+      "section": "Durable Objects",
+      "context": "Delete Request Units (KV Storage Backend) Not available — $1.00 / million rows"
+    },
+    {
+      "price": "$0.20 / GB-month",
+      "section": "Durable Objects",
+      "context": "Stored Data (KV Storage Backend) 1 GB $0.20 / GB-month"
+    },
+    {
+      "price": "$0.15 / million requests",
+      "section": "Durable Objects",
+      "context": "Free100,000 requests / dayPaid$0.15 / million requests"
+    },
+    {
+      "price": "$12.50 / million GB-s",
+      "section": "Durable Objects",
+      "context": "Free13,000 GB-s / dayPaid$12.50 / million GB-s"
+    },
+    {
+      "price": "$0.001 / million rows",
+      "section": "Durable Objects",
+      "context": "SQL Rows ReadFree50M / dayPaid$0.001 / million rows"
+    },
+    {
+      "price": "$1.00 / million rows",
+      "section": "Durable Objects",
+      "context": "SQL Rows WrittenFree100K / dayPaid$1.00 / million rows"
+    },
+    {
+      "price": "$0.20 / GB-month",
+      "section": "Durable Objects",
+      "context": "SQL Stored DataFree5 GBPaid$0.20 / GB-month"
+    },
+    {
+      "price": "$0.20 / million rows",
+      "section": "Durable Objects",
+      "context": "Read Request Units (KV Storage Backend)Free—Paid$0.20 / million rows"
+    },
+    {
+      "price": "$1.00 / million rows",
+      "section": "Durable Objects",
+      "context": "Write Request Units (KV Storage Backend)Free—Paid$1.00 / million rows"
+    },
+    {
+      "price": "$1.00 / million rows",
+      "section": "Durable Objects",
+      "context": "Delete Request Units (KV Storage Backend)Free—Paid$1.00 / million rows"
+    },
+    {
+      "price": "$0.20 / GB-month",
+      "section": "Durable Objects",
+      "context": "Stored Data (KV Storage Backend)Free1 GBPaid$0.20 / GB-month"
+    },
+    {
+      "price": "$0.09 / hour",
+      "section": "Browser Rendering",
+      "context": "Browser Hours 10 min / day $0.09 / hour Concurrent Browsers 3 browsers $2.00 / browser"
+    },
+    {
+      "price": "$2.00 / browser",
+      "section": "Browser Rendering",
+      "context": "Concurrent Browsers 3 browsers $2.00 / browser"
+    },
+    {
+      "price": "$0.09 / hour",
+      "section": "Browser Rendering",
+      "context": "Browser HoursFree10 min / dayPaid$0.09 / hour"
+    },
+    {
+      "price": "$2.00 / browser",
+      "section": "Browser Rendering",
+      "context": "Concurrent BrowsersFree3 browsersPaid$2.00 / browser"
+    },
+    {
+      "price": "$0.02 / million CPU ms",
+      "section": "Workflows",
+      "context": "CPU Time 10 ms / invocation $0.02 / million CPU ms"
+    },
+    {
+      "price": "$0.20 / GB-month",
+      "section": "Workflows",
+      "context": "Requests 100k / day $0.30 / million requests CPU Time 10 ms / invocation $0.02 / million CPU ms Storage 1 GB $0.20 / GB-month"
+    },
+    {
+      "price": "$0.02 / million CPU ms",
+      "section": "Workflows",
+      "context": "Free10 ms / invocationPaid$0.02 / million CPU ms"
+    },
+    {
+      "price": "$0.20 / GB-month",
+      "section": "Workflows",
+      "context": "RequestsFree100k / dayPaid$0.30 / million requestsCPU TimeFree10 ms / invocationPaid$0.02 / million CPU msStorageFree1 GBPaid$0.20 / GB-month"
+    },
+    {
+      "price": "$0.002 / Dynamic Worker",
+      "section": "Dynamic Workers",
+      "context": "Dynamic Workers — $0.002 / Dynamic Worker"
+    },
+    {
+      "price": "$0.002 / Dynamic Worker",
+      "section": "Dynamic Workers",
+      "context": "Dynamic WorkersFree—Paid$0.002 / Dynamic Worker"
+    },
+    {
+      "price": "$0.015 / GB-month",
+      "section": "R2",
+      "context": "Standard Storage 10 GB-month $0.015 / GB-month"
+    },
+    {
+      "price": "$4.50 / million requests",
+      "section": "R2",
+      "context": "Standard Class A operations 1 million $4.50 / million requests"
+    },
+    {
+      "price": "$0.36 / million requests",
+      "section": "R2",
+      "context": "Standard Class B operations 10 million $0.36 / million requests"
+    },
+    {
+      "price": "$0.01 / GB-month",
+      "section": "R2",
+      "context": "Infrequent Access Storage Not available — $0.01 / GB-month"
+    },
+    {
+      "price": "$9.00 / million requests",
+      "section": "R2",
+      "context": "Infrequent Access Class A operations Not available — $9.00 / million requests"
+    },
+    {
+      "price": "$0.90 / million requests",
+      "section": "R2",
+      "context": "Infrequent Access Class B operations Not available — $0.90 / million requests"
+    },
+    {
+      "price": "$0.01 / GB",
+      "section": "R2",
+      "context": "Infrequent Access Data Retrieval Not available — $0.01 / GB"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Component",
+        "Free",
+        "Paid"
+      ],
+      [
+        "Requests",
+        "100k / day",
+        "$0.30 / million requests"
+      ],
+      [
+        "CPU Time",
+        "10 ms / request",
+        "$0.02 / million CPU ms"
+      ]
+    ],
+    [
+      [
+        "Component",
+        "Free",
+        "Paid"
+      ],
+      [
+        "Memory",
+        "25 GiB-hrs included",
+        "$0.0000025 / GiB-second"
+      ],
+      [
+        "CPU",
+        "375 vCPU-min included",
+        "$0.000020 / vCPU-second"
+      ],
+      [
+        "Disk",
+        "200 GB-hrs included",
+        "$0.00000007 / GB-second"
+      ],
+      [
+        "Network Egress (NA/EU)",
+        "1 TB included",
+        "$0.025 / GB"
+      ]
+    ],
+    [
+      [
+        "Component",
+        "Free",
+        "Paid"
+      ],
+      [
+        "Requests",
+        "Not available —",
+        "$0.30 / million requests"
+      ],
+      [
+        "CPU Time",
+        "Not available —",
+        "$0.02 / million CPU ms"
+      ],
+      [
+        "Scripts Deployed",
+        "Not available —",
+        "$0.02 / script"
+      ]
+    ],
+    [
+      [
+        "Component",
+        "Free",
+        "Paid"
+      ],
+      [
+        "Requests",
+        "100,000 requests / day",
+        "$0.15 / million requests"
+      ],
+      [
+        "Duration",
+        "13,000 GB-s / day",
+        "$12.50 / million GB-s"
+      ],
+      [
+        "SQL Rows Read",
+        "50M / day",
+        "$0.001 / million rows"
+      ],
+      [
+        "SQL Rows Written",
+        "100K / day",
+        "$1.00 / million rows"
+      ],
+      [
+        "SQL Stored Data",
+        "5 GB",
+        "$0.20 / GB-month"
+      ],
+      [
+        "Read Request Units (KV Storage Backend)",
+        "Not available —",
+        "$0.20 / million rows"
+      ],
+      [
+        "Write Request Units (KV Storage Backend)",
+        "Not available —",
+        "$1.00 / million rows"
+      ],
+      [
+        "Delete Request Units (KV Storage Backend)",
+        "Not available —",
+        "$1.00 / million rows"
+      ],
+      [
+        "Stored Data (KV Storage Backend)",
+        "1 GB",
+        "$0.20 / GB-month"
+      ]
+    ],
+    [
+      [
+        "Component",
+        "Free",
+        "Paid"
+      ],
+      [
+        "Browser Hours",
+        "10 min / day",
+        "$0.09 / hour"
+      ],
+      [
+        "Concurrent Browsers",
+        "3 browsers",
+        "$2.00 / browser"
+      ]
+    ],
+    [
+      [
+        "Component",
+        "Free",
+        "Paid"
+      ],
+      [
+        "Requests",
+        "100k / day",
+        "$0.30 / million requests"
+      ],
+      [
+        "CPU Time",
+        "10 ms / invocation",
+        "$0.02 / million CPU ms"
+      ],
+      [
+        "Storage",
+        "1 GB",
+        "$0.20 / GB-month"
+      ]
+    ]
+  ],
+  "offers": [],
+  "specs": [
+    {
+      "label": "vCPU",
+      "values": [
+        "375"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/cloudflare/home.jpg",
+    "logo": "media/providers/cloudflare/logo.ico",
+    "ogImage": "media/providers/cloudflare/og.png",
+    "pricingScreenshot": "media/providers/cloudflare/pricing.jpg"
+  },
+  "bodySample": "Products Solutions Resources Pricing Login Contact sales Start building Scale predictably Pay only for what you use. Simple, transparent pricing for all Cloudflare products Network & CDN SASE / Zero Trust Compute & Storage Network & CDN SASE / Zero Trust Compute & Storage Free For personal or hobby projects that aren't business-critical. $0 /month Get started Pro For professional websites that aren't business-critical. $20 /mo billed annually, or $25/mo billed monthly Get started Business For small businesses operating online. $200 /mo billed annually, or $250/mo billed monthly Get started Contract For mission-critical applications that are core to your business. Custom Billed annually See plans Compare all features Expand all Free Pro Business Contract Core Features Fast, Easy-to-use DNS Unmetered DDoS Protection CDN Universal SSL Certificate Free Managed Ruleset Web Application Firewall (WAF) Lossless Image Optimization — Accelerated Mobile Pages (AMP) — PCI DSS 4.0 Compliance — — Uptime SLA — — 100% 100% Uptime Service Credits — — 1x 10x (Standard); 25x (Premium) Single-Sign-On (SSO) Support Network Prioritization — — — Role-based Account Control Support Rules & Routing Security"
+}

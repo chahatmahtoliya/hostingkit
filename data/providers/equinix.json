@@ -1,0 +1,58 @@
+{
+  "id": "equinix",
+  "name": "Equinix",
+  "url": "https://www.equinix.com",
+  "types": [
+    "colocation"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:40:57.954Z",
+  "status": "error",
+  "notes": [
+    "pricing page returned 403; fell back to home page",
+    "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+  ],
+  "pricingUrl": "https://www.equinix.com/solutions/colocation",
+  "finalUrl": "https://www.equinix.com/",
+  "homeStatus": 200,
+  "pricingStatus": 403,
+  "httpStatus": 403,
+  "currency": "USD",
+  "meta": {
+    "title": "Data Center Company & Enterprise Network Technologies | Equinix",
+    "description": "Equinix is the largest global data center and colocation provider for enterprise network and cloud computing. Secure datacenter management technologies and systems.",
+    "canonical": "https://www.equinix.com/"
+  },
+  "headings": {
+    "h1": [
+      "The future doesn't need another cloud. It needs every cloud, connected"
+    ],
+    "h2": [
+      "Enterprise AI is distributed everywhere. That's why you need Equinix.",
+      "The ecosystem that connects everything.",
+      "Your business (co)located everywhere your data is.",
+      "Qubit Pharmaceuticals scales quantum-level simulation with Equinix",
+      "Built for the people who build enterprise AI",
+      "Resources to get you connected.",
+      "Your Choices Regarding Cookies on this Site",
+      "Your Choices Regarding Cookies on this Site"
+    ]
+  },
+  "plans": [],
+  "priceBlocks": [],
+  "tables": [],
+  "offers": [],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/equinix/home.jpg",
+    "logo": "media/providers/equinix/logo.jpg",
+    "ogImage": "media/providers/equinix/og.png",
+    "pricingScreenshot": "media/providers/equinix/pricing.jpg"
+  },
+  "bodySample": "Skip to main content Products & Solutions Insights Industries & Teams Data Centers Partners English Login Contact The future doesn't need another cloud. It needs every cloud, connected From powering enterprise AI to protecting data sovereignty, your clouds, data and AI workloads must work as one—privately, at scale and free from lock-in. Explore Connectivity Solutions Talk to Equinix Enterprise AI is distributed everywhere. That's why you need Equinix. The global infrastructure that connects your clouds, your data and your AI. Everywhere it runs. Explore Distributed AI Talk to an expert AI demands more than a single cloud AI runs where data lives Sovereignty is non-negotiable Intelligence can't wait EXPLORE OTHER SOLUTIONS Cloud Deploy mission-critical applications across any cloud with on-demand private connectivity. Choose your providers, switch when needed. Scale without constraints. Data Center Equinix operates data centers engineered for reliability at global scale for more than 300 Global Fortune 500 companies. Networking Modernize with a complete stack: physical connectivity, software-defined orchestration, observability and security. THE EQUINIX MARKETPLACE The ecosystem th"
+}

@@ -1,0 +1,976 @@
+{
+  "id": "render",
+  "name": "Render",
+  "url": "https://render.com",
+  "types": [
+    "platform",
+    "static"
+  ],
+  "regions": [
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:42:47.914Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://render.com/pricing",
+  "finalUrl": "https://render.com/pricing",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "Pricing | Render",
+    "description": "Render's Pricing",
+    "canonical": "https://render.com/pricing"
+  },
+  "headings": {
+    "h1": [
+      "Predictable pricing that scales with you."
+    ],
+    "h2": [
+      "Start for free",
+      "Compute",
+      "Frequently Asked Questions",
+      "Start building with Render"
+    ]
+  },
+  "plans": [
+    {
+      "name": "1 GB RAM",
+      "price": "$20/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "1 GB memory",
+        "2.5 GB SSD"
+      ],
+      "cta": null,
+      "rawText": "Standard CPU $20/month 1 GB RAM 2.5 GB storage 250 connections 1G",
+      "source": "price-block"
+    },
+    {
+      "name": "3 GB RAM",
+      "price": "$60/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "3 GB memory",
+        "3 GB SSD"
+      ],
+      "cta": null,
+      "rawText": "Standard CPU $60/month 3 GB RAM 3 GB storage 3,000 connections 3G",
+      "source": "price-block"
+    },
+    {
+      "name": "5 GB RAM",
+      "price": "$100/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "5 GB memory",
+        "5 GB SSD"
+      ],
+      "cta": null,
+      "rawText": "Standard CPU $100/month 5 GB RAM 5 GB storage 5,000 connections 5G",
+      "source": "price-block"
+    },
+    {
+      "name": "10 GB RAM",
+      "price": "$200/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "10 GB memory",
+        "10 GB SSD"
+      ],
+      "cta": null,
+      "rawText": "Standard CPU $200/month 10 GB RAM 10 GB storage 10,000 connections 10G",
+      "source": "price-block"
+    },
+    {
+      "name": "20 GB RAM",
+      "price": "$350/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "20 GB memory",
+        "20 GB SSD"
+      ],
+      "cta": null,
+      "rawText": "High CPU $350/month 20 GB RAM 20 GB storage 20,000 connections 20G",
+      "source": "price-block"
+    },
+    {
+      "name": "40 GB RAM",
+      "price": "$600/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "40 GB memory",
+        "40 GB SSD"
+      ],
+      "cta": null,
+      "rawText": "High CPU $600/month 40 GB RAM 40 GB storage 40,000 connections 40G",
+      "source": "price-block"
+    },
+    {
+      "name": "50 GB RAM",
+      "price": "$750/month",
+      "listPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [],
+      "badge": null,
+      "tagline": null,
+      "features": [
+        "50 GB memory",
+        "50 GB SSD"
+      ],
+      "cta": null,
+      "rawText": "High CPU $750/month 50 GB RAM 50 GB storage 50,000 connections 50G",
+      "source": "price-block"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "$0/mo",
+      "section": "Start for free",
+      "context": "For individuals building personal projects and prototypes. $0/mo + compute"
+    },
+    {
+      "price": "$25/mo",
+      "section": "Start for free",
+      "context": "For teams deploying production-grade apps and agents. $25/mo + compute"
+    },
+    {
+      "price": "$499/mo",
+      "section": "Start for free",
+      "context": "For teams that need advanced governance and compliance. $499/mo + compute"
+    },
+    {
+      "price": "$0/mo",
+      "section": null,
+      "context": "For individuals building personal projects and prototypes.$0/mo+ compute"
+    },
+    {
+      "price": "$25/mo",
+      "section": null,
+      "context": "For teams deploying production-grade apps and agents.$25/mo+ compute"
+    },
+    {
+      "price": "$499/mo",
+      "section": null,
+      "context": "For teams that need advanced governance and compliance.$499/mo+ compute"
+    },
+    {
+      "price": "SSDs for $0.25/GB per month",
+      "section": "Compute",
+      "context": "Private services Web services with HTTP/2 and full TLS Background workers Node, Python, Go, Rust, Ruby, and Elixir Custom Docker containers SSDs for $0.25/GB per month"
+    },
+    {
+      "price": "$0/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE"
+    },
+    {
+      "price": "$7/month",
+      "section": null,
+      "context": "Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB"
+    },
+    {
+      "price": "$25/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$85/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$135/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$200/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$175/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$225/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$350/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$300/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$450/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$1,000/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$800/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "$1,500/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 512 MB RAM FREE Less than 1 CPU $7/month 512 MB RAM 0.5C-512MB 1 CPU $25/month 2 GB RAM 1C-2G 2 CPU $85/month 4 GB RAM 2C-4G 2 CPU $135/month 8 GB RAM 2C-8G 2 CPU $200/month 16 GB RAM 2C-16G 4 CPU $175/month 8 GB RAM 4C-8G 4 "
+    },
+    {
+      "price": "Expandable storage ($0.30/GB)",
+      "section": "Compute",
+      "context": "Fully managed PostgreSQL Logical exports for paid instances Connect from anywhere Expandable storage ($0.30/GB) Connection pooling Point-in-time-recovery (PITR)"
+    },
+    {
+      "price": "$0/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 256 MB RAM 100 connections FREE"
+    },
+    {
+      "price": "$6/month",
+      "section": null,
+      "context": "Less than 1 CPU $6/month 256 MB RAM 100 connections 0.1C-256MB"
+    },
+    {
+      "price": "$19/month",
+      "section": null,
+      "context": "Less than 1 CPU $19/month 1 GB RAM 100 connections 0.5C-1G"
+    },
+    {
+      "price": "$40/month",
+      "section": null,
+      "context": "1 CPU $40/month 2GB RAM 100 connections 1C-2G"
+    },
+    {
+      "price": "$55/month",
+      "section": null,
+      "context": "1 CPU $55/month 4GB RAM 100 connections 1C-4G"
+    },
+    {
+      "price": "$75/month",
+      "section": null,
+      "context": "2 CPU $75/month 4GB RAM 100 connections 2C-4G"
+    },
+    {
+      "price": "$100/month",
+      "section": null,
+      "context": "2 CPU $100/month 8GB RAM 200 connections 2C-8G"
+    },
+    {
+      "price": "$160/month",
+      "section": null,
+      "context": "2 CPU $160/month 16GB RAM 400 connections 2C-16G"
+    },
+    {
+      "price": "$200/month",
+      "section": null,
+      "context": "4 CPU $200/month 16GB RAM 400 connections 4C-16G"
+    },
+    {
+      "price": "$350/month",
+      "section": null,
+      "context": "4 CPU $350/month 32GB RAM 500 connections 4C-32G"
+    },
+    {
+      "price": "$400/month",
+      "section": null,
+      "context": "8 CPU $400/month 32GB RAM 500 connections 8C-32G"
+    },
+    {
+      "price": "$750/month",
+      "section": null,
+      "context": "8 CPU $750/month 64GB RAM 500 connections 8C-64G"
+    },
+    {
+      "price": "$800/month",
+      "section": null,
+      "context": "16 CPU $800/month 64GB RAM 500 connections 16C-64G"
+    },
+    {
+      "price": "$1,500/month",
+      "section": null,
+      "context": "16 CPU $1,500/month 128GB RAM 500 connections 16C-128G"
+    },
+    {
+      "price": "$1,700/month",
+      "section": null,
+      "context": "32 CPU $1,700/month 128GB RAM 500 connections 32C-128G"
+    },
+    {
+      "price": "$2,500/month",
+      "section": null,
+      "context": "32 CPU $2,500/month 256GB RAM 500 connections 32C-256G"
+    },
+    {
+      "price": "$2,500/month",
+      "section": null,
+      "context": "48 CPU $2,500/month 192GB RAM 500 connections 48C-192G"
+    },
+    {
+      "price": "$4,500/month",
+      "section": null,
+      "context": "48 CPU $4,500/month 384GB RAM 500 connections 48C-384G"
+    },
+    {
+      "price": "$3,000/month",
+      "section": null,
+      "context": "64 CPU $3,000/month 256GB RAM 500 connections 64C-256G"
+    },
+    {
+      "price": "$6,000/month",
+      "section": null,
+      "context": "64 CPU $6,000/month 512GB RAM 500 connections 64C-512G"
+    },
+    {
+      "price": "$4,600/month",
+      "section": null,
+      "context": "96 CPU $4,600/month 384GB RAM 500 connections 96C-384G"
+    },
+    {
+      "price": "$9,000/month",
+      "section": null,
+      "context": "96 CPU $9,000/month 768GB RAM 500 connections 96-768G"
+    },
+    {
+      "price": "$6,200/month",
+      "section": null,
+      "context": "128 CPU $6,200/month 512GB RAM 500 connections 128C-512G"
+    },
+    {
+      "price": "$11,000/month",
+      "section": null,
+      "context": "128 CPU $11,000/month 1024GB RAM 500 connections 128C-1024G"
+    },
+    {
+      "price": "$0/month",
+      "section": null,
+      "context": "Free (limitations apply ) $0/month 25 MB RAM -- 50 connections FREE"
+    },
+    {
+      "price": "$10/month",
+      "section": null,
+      "context": "Standard CPU $10/month 256 MB RAM 256 MB storage 200 connections 256MB"
+    },
+    {
+      "price": "$20/month",
+      "section": null,
+      "context": "Standard CPU $20/month 1 GB RAM 2.5 GB storage 250 connections 1G"
+    },
+    {
+      "price": "$60/month",
+      "section": null,
+      "context": "Standard CPU $60/month 3 GB RAM 3 GB storage 3,000 connections 3G"
+    },
+    {
+      "price": "$100/month",
+      "section": null,
+      "context": "Standard CPU $100/month 5 GB RAM 5 GB storage 5,000 connections 5G"
+    },
+    {
+      "price": "$200/month",
+      "section": null,
+      "context": "Standard CPU $200/month 10 GB RAM 10 GB storage 10,000 connections 10G"
+    },
+    {
+      "price": "$350/month",
+      "section": null,
+      "context": "High CPU $350/month 20 GB RAM 20 GB storage 20,000 connections 20G"
+    },
+    {
+      "price": "$600/month",
+      "section": null,
+      "context": "High CPU $600/month 40 GB RAM 40 GB storage 40,000 connections 40G"
+    },
+    {
+      "price": "$750/month",
+      "section": null,
+      "context": "High CPU $750/month 50 GB RAM 50 GB storage 50,000 connections 50G"
+    },
+    {
+      "price": "$0.00016/minute",
+      "section": null,
+      "context": "Less than 1 CPU $0.00016/minute 512 MB RAM 0.5C-512MB"
+    },
+    {
+      "price": "$0.00058/minute",
+      "section": null,
+      "context": "Less than 1 CPU $0.00016/minute 512 MB RAM 0.5C-512MB 1 CPU $0.00058/minute 2 GB RAM 1C-2G 2 CPU $0.00197/minute 4 GB RAM 2C-4G 2 CPU $0.00313/minute 8 GB RAM 2C-8G 2 CPU $0.00463/minute 16 GB RAM 2C-16G 4 CPU $0.00405/minute 8 GB RAM 4C-8G 4 CPU $0.00521/minu"
+    },
+    {
+      "price": "$0.00197/minute",
+      "section": null,
+      "context": "Less than 1 CPU $0.00016/minute 512 MB RAM 0.5C-512MB 1 CPU $0.00058/minute 2 GB RAM 1C-2G 2 CPU $0.00197/minute 4 GB RAM 2C-4G 2 CPU $0.00313/minute 8 GB RAM 2C-8G 2 CPU $0.00463/minute 16 GB RAM 2C-16G 4 CPU $0.00405/minute 8 GB RAM 4C-8G 4 CPU $0.00521/minu"
+    },
+    {
+      "price": "$0.00313/minute",
+      "section": null,
+      "context": "Less than 1 CPU $0.00016/minute 512 MB RAM 0.5C-512MB 1 CPU $0.00058/minute 2 GB RAM 1C-2G 2 CPU $0.00197/minute 4 GB RAM 2C-4G 2 CPU $0.00313/minute 8 GB RAM 2C-8G 2 CPU $0.00463/minute 16 GB RAM 2C-16G 4 CPU $0.00405/minute 8 GB RAM 4C-8G 4 CPU $0.00521/minu"
+    },
+    {
+      "price": "$0.00463/minute",
+      "section": null,
+      "context": "Less than 1 CPU $0.00016/minute 512 MB RAM 0.5C-512MB 1 CPU $0.00058/minute 2 GB RAM 1C-2G 2 CPU $0.00197/minute 4 GB RAM 2C-4G 2 CPU $0.00313/minute 8 GB RAM 2C-8G 2 CPU $0.00463/minute 16 GB RAM 2C-16G 4 CPU $0.00405/minute 8 GB RAM 4C-8G 4 CPU $0.00521/minu"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Free (limitations apply )",
+        "$0/month",
+        "512 MB RAM",
+        "FREE"
+      ],
+      [
+        "Less than 1 CPU",
+        "$7/month",
+        "512 MB RAM",
+        "0.5C-512MB"
+      ],
+      [
+        "1 CPU",
+        "$25/month",
+        "2 GB RAM",
+        "1C-2G"
+      ],
+      [
+        "2 CPU",
+        "$85/month",
+        "4 GB RAM",
+        "2C-4G"
+      ],
+      [
+        "2 CPU",
+        "$135/month",
+        "8 GB RAM",
+        "2C-8G"
+      ],
+      [
+        "2 CPU",
+        "$200/month",
+        "16 GB RAM",
+        "2C-16G"
+      ],
+      [
+        "4 CPU",
+        "$175/month",
+        "8 GB RAM",
+        "4C-8G"
+      ],
+      [
+        "4 CPU",
+        "$225/month",
+        "16 GB RAM",
+        "4C-16G"
+      ],
+      [
+        "4 CPU",
+        "$350/month",
+        "32 GB RAM",
+        "4C-32G"
+      ],
+      [
+        "8 CPU",
+        "$300/month",
+        "16 GB RAM",
+        "8C-16G"
+      ],
+      [
+        "8 CPU",
+        "$450/month",
+        "32 GB RAM",
+        "8C-32G"
+      ],
+      [
+        "8 CPU",
+        "$1,000/month",
+        "64 GB RAM",
+        "8C-64G"
+      ],
+      [
+        "12 CPU",
+        "$450/month",
+        "24 GB RAM",
+        "12C-24G"
+      ],
+      [
+        "12 CPU",
+        "$800/month",
+        "48 GB RAM",
+        "12C-48G"
+      ],
+      [
+        "12 CPU",
+        "$1,500/month",
+        "96 GB RAM",
+        "12C-96G"
+      ]
+    ],
+    [
+      [
+        "Free (limitations apply )",
+        "$0/month",
+        "256 MB RAM",
+        "100 connections",
+        "FREE"
+      ],
+      [
+        "Less than 1 CPU",
+        "$6/month",
+        "256 MB RAM",
+        "100 connections",
+        "0.1C-256MB"
+      ],
+      [
+        "Less than 1 CPU",
+        "$19/month",
+        "1 GB RAM",
+        "100 connections",
+        "0.5C-1G"
+      ],
+      [
+        "1 CPU",
+        "$40/month",
+        "2GB RAM",
+        "100 connections",
+        "1C-2G"
+      ],
+      [
+        "1 CPU",
+        "$55/month",
+        "4GB RAM",
+        "100 connections",
+        "1C-4G"
+      ],
+      [
+        "2 CPU",
+        "$75/month",
+        "4GB RAM",
+        "100 connections",
+        "2C-4G"
+      ],
+      [
+        "2 CPU",
+        "$100/month",
+        "8GB RAM",
+        "200 connections",
+        "2C-8G"
+      ],
+      [
+        "2 CPU",
+        "$160/month",
+        "16GB RAM",
+        "400 connections",
+        "2C-16G"
+      ],
+      [
+        "4 CPU",
+        "$200/month",
+        "16GB RAM",
+        "400 connections",
+        "4C-16G"
+      ],
+      [
+        "4 CPU",
+        "$350/month",
+        "32GB RAM",
+        "500 connections",
+        "4C-32G"
+      ],
+      [
+        "8 CPU",
+        "$400/month",
+        "32GB RAM",
+        "500 connections",
+        "8C-32G"
+      ],
+      [
+        "8 CPU",
+        "$750/month",
+        "64GB RAM",
+        "500 connections",
+        "8C-64G"
+      ],
+      [
+        "16 CPU",
+        "$800/month",
+        "64GB RAM",
+        "500 connections",
+        "16C-64G"
+      ],
+      [
+        "16 CPU",
+        "$1,500/month",
+        "128GB RAM",
+        "500 connections",
+        "16C-128G"
+      ],
+      [
+        "32 CPU",
+        "$1,700/month",
+        "128GB RAM",
+        "500 connections",
+        "32C-128G"
+      ],
+      [
+        "32 CPU",
+        "$2,500/month",
+        "256GB RAM",
+        "500 connections",
+        "32C-256G"
+      ],
+      [
+        "48 CPU",
+        "$2,500/month",
+        "192GB RAM",
+        "500 connections",
+        "48C-192G"
+      ],
+      [
+        "48 CPU",
+        "$4,500/month",
+        "384GB RAM",
+        "500 connections",
+        "48C-384G"
+      ],
+      [
+        "64 CPU",
+        "$3,000/month",
+        "256GB RAM",
+        "500 connections",
+        "64C-256G"
+      ],
+      [
+        "64 CPU",
+        "$6,000/month",
+        "512GB RAM",
+        "500 connections",
+        "64C-512G"
+      ],
+      [
+        "96 CPU",
+        "$4,600/month",
+        "384GB RAM",
+        "500 connections",
+        "96C-384G"
+      ],
+      [
+        "96 CPU",
+        "$9,000/month",
+        "768GB RAM",
+        "500 connections",
+        "96-768G"
+      ],
+      [
+        "128 CPU",
+        "$6,200/month",
+        "512GB RAM",
+        "500 connections",
+        "128C-512G"
+      ],
+      [
+        "128 CPU",
+        "$11,000/month",
+        "1024GB RAM",
+        "500 connections",
+        "128C-1024G"
+      ]
+    ],
+    [
+      [
+        "Free (limitations apply )",
+        "$0/month",
+        "25 MB RAM",
+        "--",
+        "50 connections",
+        "FREE"
+      ],
+      [
+        "Standard CPU",
+        "$10/month",
+        "256 MB RAM",
+        "256 MB storage",
+        "200 connections",
+        "256MB"
+      ],
+      [
+        "Standard CPU",
+        "$20/month",
+        "1 GB RAM",
+        "2.5 GB storage",
+        "250 connections",
+        "1G"
+      ],
+      [
+        "Standard CPU",
+        "$60/month",
+        "3 GB RAM",
+        "3 GB storage",
+        "3,000 connections",
+        "3G"
+      ],
+      [
+        "Standard CPU",
+        "$100/month",
+        "5 GB RAM",
+        "5 GB storage",
+        "5,000 connections",
+        "5G"
+      ],
+      [
+        "Standard CPU",
+        "$200/month",
+        "10 GB RAM",
+        "10 GB storage",
+        "10,000 connections",
+        "10G"
+      ],
+      [
+        "High CPU",
+        "$350/month",
+        "20 GB RAM",
+        "20 GB storage",
+        "20,000 connections",
+        "20G"
+      ],
+      [
+        "High CPU",
+        "$600/month",
+        "40 GB RAM",
+        "40 GB storage",
+        "40,000 connections",
+        "40G"
+      ],
+      [
+        "High CPU",
+        "$750/month",
+        "50 GB RAM",
+        "50 GB storage",
+        "50,000 connections",
+        "50G"
+      ]
+    ],
+    [
+      [
+        "Less than 1 CPU",
+        "$0.00016/minute",
+        "512 MB RAM",
+        "0.5C-512MB"
+      ],
+      [
+        "1 CPU",
+        "$0.00058/minute",
+        "2 GB RAM",
+        "1C-2G"
+      ],
+      [
+        "2 CPU",
+        "$0.00197/minute",
+        "4 GB RAM",
+        "2C-4G"
+      ],
+      [
+        "2 CPU",
+        "$0.00313/minute",
+        "8 GB RAM",
+        "2C-8G"
+      ],
+      [
+        "2 CPU",
+        "$0.00463/minute",
+        "16 GB RAM",
+        "2C-16G"
+      ],
+      [
+        "4 CPU",
+        "$0.00405/minute",
+        "8 GB RAM",
+        "4C-8G"
+      ],
+      [
+        "4 CPU",
+        "$0.00521/minute",
+        "16 GB RAM",
+        "4C-16G"
+      ],
+      [
+        "4 CPU",
+        "$0.00810/minute",
+        "32 GB RAM",
+        "4C-32G"
+      ],
+      [
+        "8 CPU",
+        "$0.00694/minute",
+        "16 GB RAM",
+        "8C-16G"
+      ],
+      [
+        "8 CPU",
+        "$0.01042/minute",
+        "32 GB RAM",
+        "8C-32G"
+      ],
+      [
+        "8 CPU",
+        "$0.02315/minute",
+        "64 GB RAM",
+        "8C-64G"
+      ]
+    ],
+    [
+      [
+        "Up to 1 CPU",
+        "$0.20 / active CPU hour; $0.05 / active GB hour",
+        "Up to 4GB RAM",
+        "FLEX"
+      ],
+      [
+        "2 CPU",
+        "$0.40/hour",
+        "4 GB RAM",
+        "2C-4G"
+      ],
+      [
+        "2 CPU",
+        "$0.70/hour",
+        "8 GB RAM",
+        "2C-8G"
+      ],
+      [
+        "4 CPU",
+        "$1.00/hour",
+        "8 GB RAM",
+        "4C-8G"
+      ],
+      [
+        "4 CPU",
+        "$1.50/hour",
+        "16 GB RAM",
+        "4C-16G"
+      ],
+      [
+        "8 CPU",
+        "$2.50/hour",
+        "32 GB RAM",
+        "8C-32G"
+      ]
+    ],
+    [
+      [
+        "1 CPU",
+        "$0.12 / active CPU hour",
+        "2 GB RAM",
+        "$0.038/hour for provisioned memory",
+        "1C-2G"
+      ],
+      [
+        "2 CPU",
+        "$0.12 / active CPU hour",
+        "4 GB RAM",
+        "$0.076/hour for provisioned memory",
+        "2C-4G"
+      ],
+      [
+        "4 CPU",
+        "$0.12 / active CPU hour",
+        "8 GB RAM",
+        "$0.152/hour for provisioned memory",
+        "4C-8G"
+      ],
+      [
+        "8 CPU",
+        "$0.12 / active CPU hour",
+        "16 GB RAM",
+        "$0.304/hour for provisioned memory",
+        "8C-16G"
+      ]
+    ]
+  ],
+  "offers": [],
+  "specs": [
+    {
+      "label": "RAM",
+      "values": [
+        "96 GB",
+        "2 GB",
+        "4 GB",
+        "8 GB",
+        "16 GB",
+        "32 GB",
+        "64 GB",
+        "24 GB",
+        "48 GB",
+        "1024 GB",
+        "1 GB",
+        "128 GB"
+      ]
+    },
+    {
+      "label": "Storage",
+      "values": [
+        "2.5 GB",
+        "3 GB",
+        "5 GB",
+        "10 GB",
+        "20 GB",
+        "40 GB",
+        "50 GB"
+      ]
+    },
+    {
+      "label": "Transfer",
+      "values": [
+        "5 GB",
+        "25 GB",
+        "1 TB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/render/home.jpg",
+    "logo": "media/providers/render/logo.svg",
+    "ogImage": "media/providers/render/og.avif",
+    "pricingScreenshot": "media/providers/render/pricing.jpg"
+  },
+  "bodySample": "Introducing Render Sandboxes: a computer for every agent. Learn more Product Solutions Resources Docs Pricing Migrate to Render Sign in Get started Predictable pricing that scales with you. Workspace Plans Start for free Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting. Deploy for free Deploy for free Hobby Pro Scale Enterprise For individuals building personal projects and prototypes. $0/mo + compute For teams deploying production-grade apps and agents. $25/mo + compute For teams that need advanced governance and compliance. $499/mo + compute For teams that need dedicated support and uptime SLAs. Custom pricing Deploy for free Deploy for free Start with Pro Start with Pro Start with Scale Start with Scale Get in touch Get in touch Connect your repo, and go Deploy up to 25 services 5 GB of bandwidth included Single-service previews Global regions & CDN Custom domains Firewall & DDoS mitigation Chat support All Hobby features, plus: Unlimited users & services 25 GB bandwidth included Full-stack previews Horizontal autoscaling Isolated environments OIDC authentication AWS Private Links Workspace audit logs All Pro features, plus: Mu"
+}

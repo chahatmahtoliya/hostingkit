@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { providers, types, regions } from "@/lib/data";
 import ProviderList from "./Providers";
@@ -14,13 +15,11 @@ export default function ProviderDirectory({ type }: { type: string }) {
 
   return (
     <>
+      <nav className="tabs" aria-label="Hosting type">
+        <Link href="/providers" aria-current={type ? undefined : "page"} scroll={false}>All types</Link>
+        {types.map((t) => <Link key={t.id} href={`/providers/${t.id}`} aria-current={type === t.id ? "page" : undefined} scroll={false}>{t.short}</Link>)}
+      </nav>
       <div className="filters">
-        <label className="field">Hosting type
-          <select value={type} onChange={(e) => router.push(e.target.value ? `/providers/${e.target.value}` : "/providers")}>
-            <option value="">All types</option>
-            {types.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}
-          </select>
-        </label>
         <label className="field">Server location
           <select value={region} onChange={(e) => setRegion(e.target.value)}>
             <option value="">Anywhere</option>
@@ -28,9 +27,9 @@ export default function ProviderDirectory({ type }: { type: string }) {
           </select>
         </label>
         <label className="field">Provider name<input type="search" value={name} onChange={(e) => setName(e.target.value)} /></label>
+        <p role="status">{list.length} {list.length === 1 ? "provider" : "providers"}</p>
       </div>
-      <p role="status">{list.length} {list.length === 1 ? "provider" : "providers"}</p>
-      <ProviderList list={list} empty={<li className="empty"><h3>No providers match these filters</h3><p>Try another location or hosting type.</p><button type="button" className="btn" onClick={() => { setRegion(""); setName(""); if (type) router.push("/providers"); }}>Clear filters</button></li>} />
+      <ProviderList list={list} empty={<div className="empty"><h2>No providers match these filters</h2><p>Try another location or hosting type.</p><button type="button" className="btn light" onClick={() => { setRegion(""); setName(""); if (type) router.push("/providers"); }}>Clear filters</button></div>} />
     </>
   );
 }

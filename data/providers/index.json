@@ -1,0 +1,400 @@
+{
+  "generatedAt": "2026-12-09T11:44:22.993Z",
+  "durationSeconds": 617,
+  "providers": [
+    {
+      "id": "hostinger",
+      "name": "Hostinger",
+      "status": "ok",
+      "pricingUrl": "https://www.hostinger.com/pricing",
+      "plans": 4,
+      "offers": 15,
+      "logo": "media/providers/hostinger/logo.avif",
+      "screenshots": [
+        "media/providers/hostinger/home.jpg",
+        "media/providers/hostinger/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bluehost",
+      "name": "Bluehost",
+      "status": "error",
+      "pricingUrl": "https://www.bluehost.com/hosting/shared",
+      "plans": 0,
+      "offers": 8,
+      "logo": "media/providers/bluehost/logo.png",
+      "screenshots": [
+        "media/providers/bluehost/home.jpg",
+        "media/providers/bluehost/pricing.jpg"
+      ],
+      "notes": [
+        "pricing page returned 403; fell back to home page",
+        "no plan cards detected; pricing may be behind a quote form, a login or a canvas",
+        "home page returned 403"
+      ]
+    },
+    {
+      "id": "siteground",
+      "name": "SiteGround",
+      "status": "ok",
+      "pricingUrl": "https://www.siteground.com/web-hosting.htm",
+      "plans": 3,
+      "offers": 4,
+      "logo": "media/providers/siteground/logo.png",
+      "screenshots": [
+        "media/providers/siteground/home.jpg",
+        "media/providers/siteground/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "dreamhost",
+      "name": "DreamHost",
+      "status": "ok",
+      "pricingUrl": "https://www.dreamhost.com/hosting/shared/",
+      "plans": 4,
+      "offers": 3,
+      "logo": "media/providers/dreamhost/logo.png",
+      "screenshots": [
+        "media/providers/dreamhost/home.jpg",
+        "media/providers/dreamhost/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "hostgator",
+      "name": "HostGator",
+      "status": "partial",
+      "pricingUrl": "https://www.hostgator.com/pricing",
+      "plans": 4,
+      "offers": 7,
+      "logo": "media/providers/hostgator/logo.ico",
+      "screenshots": [
+        "media/providers/hostgator/home.jpg",
+        "media/providers/hostgator/pricing.jpg"
+      ],
+      "notes": [
+        "home page returned 403"
+      ]
+    },
+    {
+      "id": "kinsta",
+      "name": "Kinsta",
+      "status": "ok",
+      "pricingUrl": "https://kinsta.com/pricing/",
+      "plans": 2,
+      "offers": 15,
+      "logo": "media/providers/kinsta/logo.svg",
+      "screenshots": [
+        "media/providers/kinsta/home.jpg",
+        "media/providers/kinsta/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "wpengine",
+      "name": "WP Engine",
+      "status": "ok",
+      "pricingUrl": "https://wpengine.com/plans/",
+      "plans": 2,
+      "offers": 6,
+      "logo": "media/providers/wpengine/logo.svg",
+      "screenshots": [
+        "media/providers/wpengine/home.jpg",
+        "media/providers/wpengine/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "status": "ok",
+      "pricingUrl": "https://www.digitalocean.com/pricing/droplets",
+      "plans": 32,
+      "offers": 1,
+      "logo": "media/providers/digitalocean/logo.svg",
+      "screenshots": [
+        "media/providers/digitalocean/home.jpg",
+        "media/providers/digitalocean/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "linode",
+      "name": "Akamai Cloud (Linode)",
+      "status": "error",
+      "pricingUrl": "https://www.linode.com/pricing/",
+      "plans": 0,
+      "offers": 0,
+      "logo": "media/providers/linode/logo.png",
+      "screenshots": [
+        "media/providers/linode/home.jpg",
+        "media/providers/linode/pricing.jpg"
+      ],
+      "notes": [
+        "pricing page returned 403; fell back to home page",
+        "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+      ]
+    },
+    {
+      "id": "vultr",
+      "name": "Vultr",
+      "status": "partial",
+      "pricingUrl": "https://www.vultr.com/pricing/",
+      "plans": 20,
+      "offers": 0,
+      "logo": "media/providers/vultr/logo.webp",
+      "screenshots": [
+        "media/providers/vultr/home.jpg",
+        "media/providers/vultr/pricing.jpg"
+      ],
+      "notes": [
+        "home page returned 403"
+      ]
+    },
+    {
+      "id": "hetzner",
+      "name": "Hetzner",
+      "status": "partial",
+      "pricingUrl": "https://www.hetzner.com/cloud/",
+      "plans": 0,
+      "offers": 4,
+      "logo": "media/providers/hetzner/logo.svg",
+      "screenshots": [
+        "media/providers/hetzner/home.jpg",
+        "media/providers/hetzner/pricing.jpg"
+      ],
+      "notes": [
+        "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+      ]
+    },
+    {
+      "id": "ovhcloud",
+      "name": "OVHcloud",
+      "status": "ok",
+      "pricingUrl": "https://www.ovhcloud.com/en/web-hosting/",
+      "plans": 10,
+      "offers": 1,
+      "logo": "media/providers/ovhcloud/logo.webp",
+      "screenshots": [
+        "media/providers/ovhcloud/home.jpg",
+        "media/providers/ovhcloud/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "contabo",
+      "name": "Contabo",
+      "status": "ok",
+      "pricingUrl": "https://contabo.com/en/vps/",
+      "plans": 6,
+      "offers": 2,
+      "logo": "media/providers/contabo/logo.svg",
+      "screenshots": [
+        "media/providers/contabo/home.jpg",
+        "media/providers/contabo/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "e2e",
+      "name": "E2E Networks",
+      "status": "ok",
+      "pricingUrl": "https://www.e2enetworks.com/pricing",
+      "plans": 49,
+      "offers": 3,
+      "logo": "media/providers/e2e/logo.ico",
+      "screenshots": [
+        "media/providers/e2e/home.jpg",
+        "media/providers/e2e/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "aws",
+      "name": "Amazon Web Services",
+      "status": "ok",
+      "pricingUrl": "https://aws.amazon.com/lightsail/pricing/",
+      "plans": 20,
+      "offers": 2,
+      "logo": "media/providers/aws/logo.png",
+      "screenshots": [
+        "media/providers/aws/home.jpg",
+        "media/providers/aws/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "gcp",
+      "name": "Google Cloud",
+      "status": "partial",
+      "pricingUrl": "https://cloud.google.com/pricing",
+      "plans": 0,
+      "offers": 3,
+      "logo": "media/providers/gcp/logo.png",
+      "screenshots": [
+        "media/providers/gcp/home.jpg",
+        "media/providers/gcp/pricing.jpg"
+      ],
+      "notes": [
+        "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+      ]
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "status": "ok",
+      "pricingUrl": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
+      "plans": 57,
+      "offers": 0,
+      "logo": "media/providers/azure/logo.svg",
+      "screenshots": [
+        "media/providers/azure/home.jpg",
+        "media/providers/azure/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "equinix",
+      "name": "Equinix",
+      "status": "error",
+      "pricingUrl": "https://www.equinix.com/solutions/colocation",
+      "plans": 0,
+      "offers": 0,
+      "logo": "media/providers/equinix/logo.jpg",
+      "screenshots": [
+        "media/providers/equinix/home.jpg",
+        "media/providers/equinix/pricing.jpg"
+      ],
+      "notes": [
+        "pricing page returned 403; fell back to home page",
+        "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "status": "ok",
+      "pricingUrl": "https://www.cloudflare.com/plans/",
+      "plans": 4,
+      "offers": 0,
+      "logo": "media/providers/cloudflare/logo.ico",
+      "screenshots": [
+        "media/providers/cloudflare/home.jpg",
+        "media/providers/cloudflare/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "status": "ok",
+      "pricingUrl": "https://vercel.com/pricing",
+      "plans": 2,
+      "offers": 0,
+      "logo": "media/providers/vercel/logo.png",
+      "screenshots": [
+        "media/providers/vercel/home.jpg",
+        "media/providers/vercel/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "status": "ok",
+      "pricingUrl": "https://www.netlify.com/pricing/",
+      "plans": 3,
+      "offers": 2,
+      "logo": "media/providers/netlify/logo.png",
+      "screenshots": [
+        "media/providers/netlify/home.jpg",
+        "media/providers/netlify/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "github-pages",
+      "name": "GitHub Pages",
+      "status": "partial",
+      "pricingUrl": "https://github.com/pricing",
+      "plans": 0,
+      "offers": 0,
+      "logo": "media/providers/github-pages/logo.png",
+      "screenshots": [
+        "media/providers/github-pages/home.jpg",
+        "media/providers/github-pages/pricing.jpg"
+      ],
+      "notes": [
+        "GitHub Pages is free for public repositories; github.com/pricing lists GitHub Enterprise, not Pages plans",
+        "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+      ]
+    },
+    {
+      "id": "render",
+      "name": "Render",
+      "status": "ok",
+      "pricingUrl": "https://render.com/pricing",
+      "plans": 7,
+      "offers": 0,
+      "logo": "media/providers/render/logo.svg",
+      "screenshots": [
+        "media/providers/render/home.jpg",
+        "media/providers/render/pricing.jpg"
+      ],
+      "notes": []
+    },
+    {
+      "id": "namecheap",
+      "name": "Namecheap",
+      "status": "partial",
+      "pricingUrl": "https://www.namecheap.com/hosting/",
+      "plans": 15,
+      "offers": 15,
+      "logo": null,
+      "screenshots": [
+        "media/providers/namecheap/home.jpg",
+        "media/providers/namecheap/pricing.jpg"
+      ],
+      "notes": [
+        "pricing page returned 403; fell back to home page",
+        "home page returned 403"
+      ]
+    },
+    {
+      "id": "godaddy",
+      "name": "GoDaddy",
+      "status": "error",
+      "pricingUrl": "https://www.godaddy.com/hosting/web-hosting",
+      "plans": 0,
+      "offers": 0,
+      "logo": null,
+      "screenshots": [
+        "media/providers/godaddy/home.jpg",
+        "media/providers/godaddy/pricing.jpg"
+      ],
+      "notes": [
+        "pricing page returned 403; fell back to home page",
+        "no plan cards detected; pricing may be behind a quote form, a login or a canvas",
+        "home page returned 403"
+      ]
+    },
+    {
+      "id": "porkbun",
+      "name": "Porkbun",
+      "status": "partial",
+      "pricingUrl": "https://porkbun.com/products/domains",
+      "plans": 0,
+      "offers": 9,
+      "logo": "media/providers/porkbun/logo.png",
+      "screenshots": [
+        "media/providers/porkbun/home.jpg",
+        "media/providers/porkbun/pricing.jpg"
+      ],
+      "notes": [
+        "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+      ]
+    }
+  ]
+}

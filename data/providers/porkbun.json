@@ -1,0 +1,376 @@
+{
+  "id": "porkbun",
+  "name": "Porkbun",
+  "url": "https://porkbun.com",
+  "types": [
+    "domain"
+  ],
+  "regions": [
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:43:46.025Z",
+  "status": "partial",
+  "notes": [
+    "no plan cards detected; pricing may be behind a quote form, a login or a canvas"
+  ],
+  "pricingUrl": "https://porkbun.com/products/domains",
+  "finalUrl": "https://porkbun.com/products/domains",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "USD",
+  "meta": {
+    "title": "porkbun.com | Domain Name Pricing",
+    "description": "Porkbun offers a wide selection of domains at great prices.",
+    "canonical": "https://porkbun.com/products/domains"
+  },
+  "headings": {
+    "h1": [
+      "SEARCH FOR YOUR NEW DOMAIN NAME",
+      "SAVE MONEY WITH FREE DOMAIN FEATURES",
+      "ALL-IN-ONE DOMAIN MANAGEMENT TOOLS",
+      "DOMAIN MANAGEMENT",
+      "YOU'RE IN GOOD HOOVES",
+      "WE STAND BEHIND YOU"
+    ],
+    "h2": [
+      "AMAZING PRICES, ALWAYS AND FOREVER",
+      "Free WHOIS Privacy",
+      "Free SSL Certificates",
+      "URL Forwarding",
+      "Email Forwarding",
+      "Cloudflare DNS Management",
+      "API & MCP",
+      "Domains",
+      "Web Hosting",
+      "Email Hosting",
+      "Transfer",
+      "Phone Support",
+      "Knowledge Base",
+      "Email and Chat"
+    ]
+  },
+  "plans": [],
+  "priceBlocks": [
+    {
+      "price": ".COM from $11.81",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".COM from $11.81 .NET from $12.52 .ORG from $7.98"
+    },
+    {
+      "price": ".NET from $12.52",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".COM from $11.81 .NET from $12.52 .ORG from $7.98"
+    },
+    {
+      "price": ".ORG from $7.98",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".COM from $11.81 .NET from $12.52 .ORG from $7.98"
+    },
+    {
+      "price": "$2,060.25",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".inc 257.98first year sale $2,060.25regular price"
+    },
+    {
+      "price": "$21.11",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".cloud 3.88first year sale $21.11regular price"
+    },
+    {
+      "price": "$14.21",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".xyz 2.04first year sale $14.21regular price"
+    },
+    {
+      "price": "$20.08",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".one 4.63first year sale $20.08regular price"
+    },
+    {
+      "price": "$21.11",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".blog 2.57first year sale $21.11regular price"
+    },
+    {
+      "price": "$50.98",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".tech 6.99first year sale $50.98regular price"
+    },
+    {
+      "price": "$34.50",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".llc 10.81first year sale $34.50regular price"
+    },
+    {
+      "price": "$28.84",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".online 1.96first year sale $28.84regular price"
+    },
+    {
+      "price": "$51.80",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".io 28.12first year sale $51.80regular price"
+    },
+    {
+      "price": "$17.30",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".us.com 4.43first year sale $17.30regular price"
+    },
+    {
+      "price": "$12.87",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".dev 8.75first year sale $12.87regular price"
+    },
+    {
+      "price": "$14.93",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".app 8.75first year sale $14.93regular price"
+    },
+    {
+      "price": "$22.14",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".info 3.60first year sale $22.14regular price"
+    },
+    {
+      "price": "$22.14",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".pro 3.09first year sale $22.14regular price"
+    },
+    {
+      "price": "$25.23",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".shop 2.06first year sale $25.23regular price"
+    },
+    {
+      "price": "$41.71",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".studio 11.84first year sale $41.71regular price"
+    },
+    {
+      "price": "$21.11",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".art 3.60first year sale $21.11regular price"
+    },
+    {
+      "price": "$19.05",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".biz 6.69first year sale $19.05regular price"
+    },
+    {
+      "price": "$15.96",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".vip 4.12first year sale $15.96regular price"
+    },
+    {
+      "price": "$15.96",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".sbs 1.80first year sale $15.96regular price"
+    },
+    {
+      "price": "$46.86",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".design 10.81first year sale $46.86regular price"
+    },
+    {
+      "price": "$26.26",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".lat 1.54first year sale $26.26regular price"
+    },
+    {
+      "price": "$14.21",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".homes 1.54first year sale $14.21regular price"
+    },
+    {
+      "price": "$103.50",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".ceo 9.78first year sale $103.50regular price"
+    },
+    {
+      "price": "$26.06",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".my 2.37first year sale $26.06regular price"
+    },
+    {
+      "price": "$26.26",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".help 1.54first year sale $26.26regular price"
+    },
+    {
+      "price": "$31.41",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".locker 5.66first year sale $31.41regular price"
+    },
+    {
+      "price": "$1,804.02",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".rich 78.99first year sale $1,804.02regular price"
+    },
+    {
+      "price": "$26.26",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".lol 1.54first year sale $26.26regular price"
+    },
+    {
+      "price": "$18.49",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".eu.com 5.16first year sale $18.49regular price"
+    },
+    {
+      "price": "$23.17",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".love 8.75first year sale $23.17regular price"
+    },
+    {
+      "price": "$24.34",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".uk.com 5.80first year sale $24.34regular price"
+    },
+    {
+      "price": "$26.26",
+      "section": "AMAZING PRICES, ALWAYS AND FOREVER",
+      "context": ".buzz 2.05first year sale $26.26regular price"
+    },
+    {
+      "price": "$26.26",
+      "section": null,
+      "context": "A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1"
+    },
+    {
+      "price": "$46.65",
+      "section": null,
+      "context": ".ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65"
+    },
+    {
+      "price": "$14.98",
+      "section": null,
+      "context": "A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1"
+    },
+    {
+      "price": "$15.68",
+      "section": null,
+      "context": "A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1"
+    },
+    {
+      "price": "$43.77",
+      "section": null,
+      "context": ".academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77"
+    },
+    {
+      "price": "$21.09",
+      "section": null,
+      "context": "A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1"
+    },
+    {
+      "price": "$102.47",
+      "section": null,
+      "context": ".accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47"
+    },
+    {
+      "price": "$39.65",
+      "section": null,
+      "context": ".actor $39.65 1st Yr Sale! $10.81 $39.65 $39.65"
+    },
+    {
+      "price": "$98.35",
+      "section": null,
+      "context": ".adult $98.35 1st Yr Sale! $52.01 $98.35 $98.35"
+    },
+    {
+      "price": "$18.33",
+      "section": null,
+      "context": ".ae.org $18.33 1st Yr Sale! $4.43 $18.33 $18.33"
+    },
+    {
+      "price": "$77.55",
+      "section": null,
+      "context": "A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1"
+    },
+    {
+      "price": "$27.29",
+      "section": null,
+      "context": ".agency $27.29 1st Yr Sale! $3.60 $27.29 $27.29"
+    },
+    {
+      "price": "$82.70",
+      "section": null,
+      "context": "A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1"
+    },
+    {
+      "price": "$165.09",
+      "section": null,
+      "context": "A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1"
+    },
+    {
+      "price": "$92.17",
+      "section": null,
+      "context": ".airforce $92.17 $92.17 $92.17 10 / User Sale! $91.26"
+    },
+    {
+      "price": "$36.35",
+      "section": null,
+      "context": "A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1"
+    },
+    {
+      "price": "$50.98",
+      "section": null,
+      "context": ".apartments $50.98 1st Yr Sale! $10.81 $50.98 $50.98"
+    },
+    {
+      "price": "$14.93",
+      "section": null,
+      "context": ".app $14.93 1st Yr Sale! $8.75 $14.93 $14.93"
+    },
+    {
+      "price": "$92.17",
+      "section": null,
+      "context": ".archi $92.17 1st Yr Sale! $13.39 $92.17 $92.17"
+    },
+    {
+      "price": "$34.50",
+      "section": null,
+      "context": ".army $34.50 1st Yr Sale! $10.81 $34.50 $34.50"
+    },
+    {
+      "price": "$21.11",
+      "section": null,
+      "context": ".art $21.11 1st Yr Sale! $3.60 $21.11 $21.11"
+    },
+    {
+      "price": "$51.80",
+      "section": null,
+      "context": "A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1"
+    },
+    {
+      "price": "$11.84",
+      "section": null,
+      "context": ".asia $11.84 1st Yr Sale! $1.03 $11.84 $11.84"
+    },
+    {
+      "price": "$34.50",
+      "section": null,
+      "context": ".associates $34.50 1st Yr Sale! $11.84 $34.50 $34.50"
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "Save Choices",
+    "coupons",
+    "discount",
+    "off.ai",
+    ".coupons",
+    ".discount",
+    ".off.ai",
+    "Save Money With Free Domain Features",
+    "Turn off Auto-Renew"
+  ],
+  "specs": [],
+  "media": {
+    "homeScreenshot": "media/providers/porkbun/home.jpg",
+    "logo": "media/providers/porkbun/logo.png",
+    "ogImage": "media/providers/porkbun/og.png",
+    "pricingScreenshot": "media/providers/porkbun/pricing.jpg"
+  },
+  "bodySample": "porkbun PRODUCTS TRANSFER SALE! ABOUT RESOURCES $0.00 (0) SIGN IN SEARCH FOR YOUR NEW DOMAIN NAME bulk search AI Search | Auction Search | Marketplace Search AMAZING PRICES, ALWAYS AND FOREVER .COM from $11.81 .NET from $12.52 .ORG from $7.98 Trending All Extensions All prices are in USD. Prices shown are for non-premium single year registrations, renewals and transfers. Most transfers include a one year domain renewal. All prices include ICANN and any other fees. To find domains we have the lowest prices on check out our Greatest Deals page. A B C D E F G H I J K L M N O P Q R S T U V W X Y Z - IDN EXTENSION REGISTRATION RENEWAL TRANSFER A .abogado $26.26 $26.26 $26.26 .ac $46.65 1st Yr Sale! $26.06 $46.65 $46.65 .ac.nz $14.98 $15.68 $15.68 .academy $43.77 1st Yr Sale! $11.84 $43.77 $43.77 .accountant $21.09 $21.09 $21.09 .accountants $102.47 1st Yr Sale! $23.17 $102.47 $102.47 .actor $39.65 1st Yr Sale! $10.81 $39.65 $39.65 .adult $98.35 1st Yr Sale! $52.01 $98.35 $98.35 .ae.org $18.33 1st Yr Sale! $4.43 $18.33 $18.33 .ag $77.55 $77.55 $77.55 .agency $27.29 1st Yr Sale! $3.60 $27.29 $27.29 .ai $82.70 $82.70 $165.09 .airforce $92.17 $92.17 $92.17 10 / User Sale! $91.26 .am $36.35 "
+}

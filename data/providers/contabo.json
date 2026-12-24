@@ -1,0 +1,403 @@
+{
+  "id": "contabo",
+  "name": "Contabo",
+  "url": "https://contabo.com",
+  "types": [
+    "vps",
+    "dedicated"
+  ],
+  "regions": [
+    "in",
+    "apac",
+    "eu",
+    "na"
+  ],
+  "scrapedAt": "2026-12-09T11:38:46.982Z",
+  "status": "ok",
+  "notes": [],
+  "pricingUrl": "https://contabo.com/en/vps/",
+  "finalUrl": "https://contabo.com/en/vps/",
+  "homeStatus": 200,
+  "pricingStatus": 200,
+  "httpStatus": 200,
+  "currency": "EUR",
+  "meta": {
+    "title": "The Best Value Cloud VPS On Earth",
+    "description": "Reliable Cloud VPS for web hosting, email servers, and dev environments. Proven infrastructure, plenty of RAM and storage. From {vps-category-lowest-price}/month at Contabo.",
+    "canonical": "https://contabo.com/en/vps/"
+  },
+  "headings": {
+    "h1": [
+      "Core VPS"
+    ],
+    "h2": [
+      "Cloud VPS 4",
+      "Cloud VPS 6",
+      "Cloud VPS 8",
+      "Cloud VPS 12",
+      "Cloud VPS 16",
+      "Cloud VPS 18",
+      "Cloud VPS 4",
+      "Cloud VPS 6",
+      "Cloud VPS 8",
+      "Cloud VPS 12",
+      "Cloud VPS 16",
+      "Cloud VPS 18",
+      "Let the market move. Your price doesn’t have to.",
+      "Cloud VPS Built for what Your Workload Actually Needs",
+      "Core VPS vs. Performance VPS: When to Choose Which",
+      "Core VPS",
+      "Performance VPS",
+      "Cloud VPS Plans from €5.76/Month",
+      "Trusted by Thousands Worldwide",
+      "Customize Your VPS Your Way with Operating Systems, Apps, and Deployment Options",
+      "What Makes Core VPS from Contabo the Best-Priced VPS on the Market?",
+      "9 Regions, 11 Locations, Global Availability",
+      "Core VPS FAQs",
+      "Cloud VPS Guides",
+      "Keep in touch",
+      "Leave your details here and we'll notify you when GPU VPS becomes available."
+    ]
+  },
+  "plans": [
+    {
+      "name": "VPS 4 6",
+      "price": "€6.40",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "€5.76"
+      ],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Get Started",
+        "href": "https://contabo.com/en/upsell-vps-4-6"
+      },
+      "rawText": "€6.40 5 76 € / month €5.76 for the first 24 months Get Started"
+    },
+    {
+      "name": "Cloud VPS Core 6",
+      "price": "€8.30",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "€7.06"
+      ],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Get Started",
+        "href": "https://contabo.com/en/vps/cloud-vps-core-6"
+      },
+      "rawText": "€8.30 7 06 € / month €7.06 for the first 24 months Get Started"
+    },
+    {
+      "name": "VPS 8 Plus 8",
+      "price": "€15.50",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "€12.70"
+      ],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Get Started",
+        "href": "https://contabo.com/en/upsell-vps-8-plus-8"
+      },
+      "rawText": "€15.50 12 70 € / month €12.70 for the first 24 months Get Started"
+    },
+    {
+      "name": "Cloud VPS Core 12",
+      "price": "€27.00",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "€21.60"
+      ],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Get Started",
+        "href": "https://contabo.com/en/vps/cloud-vps-core-12"
+      },
+      "rawText": "€27.00 21 60 € / month €21.60 for the first 24 months Get Started"
+    },
+    {
+      "name": "Cloud VPS Core 16",
+      "price": "€40.00",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "€32.00"
+      ],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Get Started",
+        "href": "https://contabo.com/en/vps/cloud-vps-core-16"
+      },
+      "rawText": "€40.00 32 00 € / month €32.00 for the first 24 months Get Started"
+    },
+    {
+      "name": "Cloud VPS Core 18",
+      "price": "€52.00",
+      "listPrice": null,
+      "promoPrice": null,
+      "billingPeriod": "mo",
+      "otherPrices": [
+        "€39.00"
+      ],
+      "badge": null,
+      "tagline": null,
+      "features": [],
+      "cta": {
+        "text": "Get Started",
+        "href": "https://contabo.com/en/vps/cloud-vps-core-18"
+      },
+      "rawText": "€52.00 39 00 € / month €39.00 for the first 24 months Get Started"
+    }
+  ],
+  "priceBlocks": [
+    {
+      "price": "€6.40",
+      "section": "Cloud VPS 4",
+      "context": "€6.40 5 76 € / month €5.76 for the first 24 months Get Started"
+    },
+    {
+      "price": "76 € / month",
+      "section": "Cloud VPS 4",
+      "context": "€6.40 5 76 € / month €5.76 for the first 24 months Get Started"
+    },
+    {
+      "price": "€5.76",
+      "section": "Cloud VPS 4",
+      "context": "€6.40 5 76 € / month €5.76 for the first 24 months Get Started"
+    },
+    {
+      "price": "€8.30",
+      "section": "Cloud VPS 6",
+      "context": "€8.30 7 06 € / month €7.06 for the first 24 months Get Started"
+    },
+    {
+      "price": "06 € / month",
+      "section": "Cloud VPS 6",
+      "context": "€8.30 7 06 € / month €7.06 for the first 24 months Get Started"
+    },
+    {
+      "price": "€7.06",
+      "section": "Cloud VPS 6",
+      "context": "€8.30 7 06 € / month €7.06 for the first 24 months Get Started"
+    },
+    {
+      "price": "€15.50",
+      "section": "Cloud VPS 8",
+      "context": "€15.50 12 70 € / month €12.70 for the first 24 months Get Started"
+    },
+    {
+      "price": "70 € / month",
+      "section": "Cloud VPS 8",
+      "context": "€15.50 12 70 € / month €12.70 for the first 24 months Get Started"
+    },
+    {
+      "price": "€12.70",
+      "section": "Cloud VPS 8",
+      "context": "€15.50 12 70 € / month €12.70 for the first 24 months Get Started"
+    },
+    {
+      "price": "€27.00",
+      "section": "Cloud VPS 12",
+      "context": "€27.00 21 60 € / month €21.60 for the first 24 months Get Started"
+    },
+    {
+      "price": "60 € / month",
+      "section": "Cloud VPS 12",
+      "context": "€27.00 21 60 € / month €21.60 for the first 24 months Get Started"
+    },
+    {
+      "price": "€21.60",
+      "section": "Cloud VPS 12",
+      "context": "€27.00 21 60 € / month €21.60 for the first 24 months Get Started"
+    },
+    {
+      "price": "€40.00",
+      "section": "Cloud VPS 16",
+      "context": "€40.00 32 00 € / month €32.00 for the first 24 months Get Started"
+    },
+    {
+      "price": "00 € / month",
+      "section": "Cloud VPS 16",
+      "context": "€40.00 32 00 € / month €32.00 for the first 24 months Get Started"
+    },
+    {
+      "price": "€32.00",
+      "section": "Cloud VPS 16",
+      "context": "€40.00 32 00 € / month €32.00 for the first 24 months Get Started"
+    },
+    {
+      "price": "€52.00",
+      "section": "Cloud VPS 18",
+      "context": "€52.00 39 00 € / month €39.00 for the first 24 months Get Started"
+    },
+    {
+      "price": "00 € / month",
+      "section": "Cloud VPS 18",
+      "context": "€52.00 39 00 € / month €39.00 for the first 24 months Get Started"
+    },
+    {
+      "price": "€39.00",
+      "section": "Cloud VPS 18",
+      "context": "€52.00 39 00 € / month €39.00 for the first 24 months Get Started"
+    },
+    {
+      "price": "€6.40",
+      "section": "Cloud VPS 4",
+      "context": "€6.40 € 5 76 € / month €5.76 Including VAT Excluding VAT"
+    },
+    {
+      "price": "76 € / month",
+      "section": "Cloud VPS 4",
+      "context": "€6.40 € 5 76 € / month €5.76 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€5.76",
+      "section": "Cloud VPS 4",
+      "context": "€6.40 € 5 76 € / month €5.76 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€8.30",
+      "section": "Cloud VPS 6",
+      "context": "€8.30 € 7 06 € / month €7.06 Including VAT Excluding VAT"
+    },
+    {
+      "price": "06 € / month",
+      "section": "Cloud VPS 6",
+      "context": "€8.30 € 7 06 € / month €7.06 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€7.06",
+      "section": "Cloud VPS 6",
+      "context": "€8.30 € 7 06 € / month €7.06 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€15.50",
+      "section": "Cloud VPS 8",
+      "context": "€15.50 € 12 70 € / month €12.70 Including VAT Excluding VAT"
+    },
+    {
+      "price": "70 € / month",
+      "section": "Cloud VPS 8",
+      "context": "€15.50 € 12 70 € / month €12.70 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€12.70",
+      "section": "Cloud VPS 8",
+      "context": "€15.50 € 12 70 € / month €12.70 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€27.00",
+      "section": "Cloud VPS 12",
+      "context": "€27.00 € 21 60 € / month €21.60 Including VAT Excluding VAT"
+    },
+    {
+      "price": "60 € / month",
+      "section": "Cloud VPS 12",
+      "context": "€27.00 € 21 60 € / month €21.60 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€21.60",
+      "section": "Cloud VPS 12",
+      "context": "€27.00 € 21 60 € / month €21.60 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€40.00",
+      "section": "Cloud VPS 16",
+      "context": "€40.00 € 32 00 € / month €32.00 Including VAT Excluding VAT"
+    },
+    {
+      "price": "00 € / month",
+      "section": "Cloud VPS 16",
+      "context": "€40.00 € 32 00 € / month €32.00 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€32.00",
+      "section": "Cloud VPS 16",
+      "context": "€40.00 € 32 00 € / month €32.00 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€52.00",
+      "section": "Cloud VPS 18",
+      "context": "€52.00 € 39 00 € / month €39.00 Including VAT Excluding VAT"
+    },
+    {
+      "price": "00 € / month",
+      "section": "Cloud VPS 18",
+      "context": "€52.00 € 39 00 € / month €39.00 Including VAT Excluding VAT"
+    },
+    {
+      "price": "€39.00",
+      "section": "Cloud VPS 18",
+      "context": "€52.00 € 39 00 € / month €39.00 Including VAT Excluding VAT"
+    }
+  ],
+  "tables": [],
+  "offers": [
+    "Save Settings",
+    "Discounted Dedicated Servers"
+  ],
+  "specs": [
+    {
+      "label": "vCPU",
+      "values": [
+        "4",
+        "6",
+        "8",
+        "12",
+        "16",
+        "18"
+      ]
+    },
+    {
+      "label": "RAM",
+      "values": [
+        "8 GB",
+        "12 GB",
+        "24 GB",
+        "48 GB",
+        "64 GB",
+        "96 GB"
+      ]
+    },
+    {
+      "label": "Storage",
+      "values": [
+        "100 GB",
+        "200 GB",
+        "300 GB",
+        "150 GB",
+        "400 GB",
+        "500 GB",
+        "250 GB",
+        "600 GB"
+      ]
+    }
+  ],
+  "media": {
+    "homeScreenshot": "media/providers/contabo/home.jpg",
+    "logo": "media/providers/contabo/logo.svg",
+    "ogImage": "media/providers/contabo/og.webp",
+    "pricingScreenshot": "media/providers/contabo/pricing.jpg"
+  },
+  "bodySample": "New Performance VPS: AI-ready power at VPS prices, with AMD EPYC CPUs and NVMe storage. Cloud VPS and Bare Metal Servers for Less € / EN Help Log in Sign up VPS Dedicated Server GPU VPS Apps & Panels More Pricing Company Core VPS The Best Value Cloud VPS on Earth Free Firewall & DDoS Protection Unlimited Traffic 99.9% Uptime Core Performance Max Performance VPS VPS with Auto Backup Cores Memory Storage Extension Available Snapshots Port Speeds Traffic Cloud VPS 4 €6.40 5 76 € / month €5.76 for the first 24 months Get Started Cloud VPS 6 €8.30 7 06 € / month €7.06 for the first 24 months Get Started Cloud VPS 8 €15.50 12 70 € / month €12.70 for the first 24 months Get Started Cloud VPS 12 €27.00 21 60 € / month €21.60 for the first 24 months Get Started Cloud VPS 16 €40.00 32 00 € / month €32.00 for the first 24 months Get Started Cloud VPS 18 €52.00 39 00 € / month €39.00 for the first 24 months Get Started 4 vCPU Cores 6 vCPU Cores 8 vCPU Cores 12 vCPU Cores 16 vCPU Cores 18 vCPU Cores 8 GB RAM 12 GB RAM 24 GB RAM 48 GB RAM 64 GB RAM 96 GB RAM 100 GB SSD More storage available 200GB SSD / 100GB NVMe More storage available 300GB SSD / 150GB NVMe More storage available 400GB SSD / 2"
+}

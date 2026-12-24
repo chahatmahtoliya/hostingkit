@@ -1,5 +1,6 @@
 // Site search, shared by the suggestions box and the results page.
-import { types, providers, guides, glossary } from "./data";
+import { types, providers, glossary } from "./data";
+import index from "@/lib/index";
 import { tools, cats } from "./catalog";
 
 // Words that express intent but don't narrow the results.
@@ -34,9 +35,18 @@ export function search(raw: string) {
   if (!named.length && !BUY.test(q) && !generic && !region && /\b(check|checker|lookup|test|calculator|generator|validator|decoder|encoder|finder|scanner)\b/.test(q)) found = [];
   if (region) found = found.filter((p) => p.regions.includes(region));
 
+  // Guides are found by whole words, or by the start of a longer one ("renew" finds "renewal").
+  const near = (text: string, w: string) => hasWord(text, w) || (w.length > 3 && new RegExp(`(^|[^a-z0-9])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`).test(text));
+  const guides = index.guides.map((g) => {
+    const title = g.title.toLowerCase(), text = `${g.tags} ${g.summary}`.toLowerCase();
+    const hits = tokens.map((w) => (near(title, w) ? 3 : near(text, w) ? 2 : 0));
+    // Matching more of the words counts for more than one strong match.
+    return [hits.reduce<number>((a, b) => a + b, 0) + hits.filter(Boolean).length * 3, g] as const;
+  }).filter(([n]) => n > 0).sort((a, b) => b[0] - a[0]).map(([, g]) => g);
+
   return {
     region, types: matched, providers: found, buying: BUY.test(q),
-    guides: rank(guides, (g) => g.title, (g) => `${g.tags} ${g.summary}`),
+    guides,
     tools: foundTools,
     terms: glossary.filter(([term]) => term.toLowerCase().split(/[^a-z0-9]+/).some((w) => w && tokens.includes(w))),
   };
@@ -45,9 +55,9 @@ export function search(raw: string) {
 export function suggestions(q: string): { label: string; kind: string; href: string }[] {
   const r = search(q);
   return [
-    ...r.tools.slice(0, 3).map((t) => ({ label: t.name, kind: "Tool", href: `/tools/${t.id}` })),
-    ...r.types.slice(0, 2).map((t) => ({ label: t.name, kind: "Hosting type", href: `/providers/${t.id}` })),
-    ...r.providers.slice(0, 3).map((p) => ({ label: p.name, kind: "Provider", href: `/search?q=${encodeURIComponent(p.name)}` })),
-    ...r.guides.slice(0, 2).map((g) => ({ label: g.title, kind: "Guide", href: `/guides/${g.id}` })),
+    ...r.tools.slice(0, 2).map((t) => ({ label: t.name, kind: "Tool", href: `/tools/${t.id}` })),
+    ...r.guides.slice(0, 3).map((g) => ({ label: g.title, kind: "Guide", href: `/guides/${g.id}` })),
+    ...r.types.slice(0, 1).map((t) => ({ label: t.name, kind: "Hosting type", href: `/providers/${t.id}` })),
+    ...r.providers.slice(0, 2).map((p) => ({ label: p.name, kind: "Provider", href: index.hosts.includes(p.id) ? `/hosts/${p.id}` : `/search?q=${encodeURIComponent(p.name)}` })),
   ].slice(0, 7);
 }

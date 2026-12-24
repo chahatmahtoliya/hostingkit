@@ -343,7 +343,7 @@ export const localTools: Record<string, (input: Input) => Result | Promise<Resul
     const t = need(text, "some JSON");
     try {
       const value = JSON.parse(t);
-      const kind = Array.isArray(value) ? `a list of ${value.length} items` : value && typeof value === "object" ? `an object with ${Object.keys(value).length} keys` : `a ${value === null ? "null" : typeof value}`;
+      const kind = Array.isArray(value) ? `a list of ${value.length} ${value.length === 1 ? "item" : "items"}` : value && typeof value === "object" ? `an object with ${Object.keys(value).length} ${Object.keys(value).length === 1 ? "key" : "keys"}` : `a ${value === null ? "null" : typeof value}`;
       return result("good", `Valid JSON: ${kind}.`, pre(JSON.stringify(value, null, 2), "Formatted"), pre(JSON.stringify(value), "Minified"));
     } catch (e) {
       const msg = (e as Error).message;
