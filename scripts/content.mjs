@@ -11,7 +11,9 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const checkOnly = process.argv[2] === "check";
 const only = checkOnly ? process.argv.slice(3) : [];
-const ids = async (dir) => (await readdir(join(ROOT, "content", dir))).filter((f) => f.endsWith(".ts")).map((f) => f.slice(0, -3)).sort();
+// Git does not keep empty folders, so a folder with no pages yet is missing in a fresh clone.
+const list = (dir) => (existsSync(dir) ? readdir(dir) : []);
+const ids = async (dir) => (await list(join(ROOT, "content", dir))).filter((f) => f.endsWith(".ts")).map((f) => f.slice(0, -3)).sort();
 const [guideIds, hostIds] = await Promise.all([ids("guides"), ids("hosts")]);
 
 const tmp = await mkdtemp(join(tmpdir(), "content-"));
