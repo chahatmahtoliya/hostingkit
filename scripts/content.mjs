@@ -25,7 +25,7 @@ async function load(code, name) {
 
 const problems = [];
 const warnings = [];
-const site = await load(`export { tools } from "./lib/catalog"; export { providers, types } from "./lib/data";`, "site");
+const site = await load(`export { tools } from "./lib/catalog"; export { providers, types } from "./lib/data"; export { topics } from "./lib/topics"; export { beforeBuying, toolGuides } from "./lib/reading";`, "site");
 const toolSet = new Set(site.tools.map((t) => t.id));
 const providerSet = new Set(site.providers.map((p) => p.id));
 const typeSet = new Set(site.types.map((t) => t.id));
@@ -109,6 +109,25 @@ for (const key of ["seoTitle", "description"]) {
   const seen = new Map();
   for (const [id, x] of [...guides, ...hosts]) { if (seen.has(x[key])) problems.push(`${id} and ${seen.get(x[key])} share a ${key}`); seen.set(x[key], id); }
 }
+
+// Links. The rules are in content/README.md under "Links".
+const linksIn = (x) => new Set([...JSON.stringify(x).matchAll(/\]\(\/guides\/([a-z0-9-]+)/g)].map((m) => m[1]).filter((id) => id !== x.id));
+const MIN_LINKS = 3;
+const incoming = new Map(guideIds.map((id) => [id, 0]));
+for (const [id, g] of guides) {
+  const out = linksIn(g), main = site.topics.find((t) => t.id === g.topic)?.main;
+  for (const to of out) incoming.set(to, (incoming.get(to) || 0) + 1);
+  if (out.size < MIN_LINKS) problems.push(`guides/${id}: its text links to ${out.size} other guides (${MIN_LINKS} at least)`);
+  if (main && main !== id && !out.has(main)) problems.push(`guides/${id}: its text doesn't link to the main guide of its topic, "${main}"`);
+  if (["buying", "compare", "vps"].includes(g.topic) && !JSON.stringify(g).includes("](/providers")) problems.push(`guides/${id}: about buying, but its text doesn't link to a /providers page`);
+}
+// Other guides have to be loaded to count these, so a check of a few guides skips it.
+if (!only.length) for (const [id, n] of incoming) if (guideSet.has(id) && n < MIN_LINKS) problems.push(`guides/${id}: linked from the text of ${n} other guides (${MIN_LINKS} at least)`);
+if (guideIds.length) for (const [name, table, known] of [["beforeBuying", site.beforeBuying, typeSet], ["toolGuides", site.toolGuides, toolSet]]) for (const [key, list] of Object.entries(table)) {
+  if (key && !known.has(key)) problems.push(`lib/reading.ts: ${name} has an unknown key "${key}"`);
+  for (const id of list) if (!guideSet.has(id)) problems.push(`lib/reading.ts: ${name}["${key}"]: no such guide "${id}"`);
+}
+for (const t of site.types) if (!site.beforeBuying[t.id]) problems.push(`lib/reading.ts: beforeBuying has no entry for "${t.id}"`);
 
 await rm(tmp, { recursive: true, force: true });
 if (only.length) for (const id of only) if (!guideSet.has(id) && !hostSet.has(id)) problems.push(`${id}: file not found`);

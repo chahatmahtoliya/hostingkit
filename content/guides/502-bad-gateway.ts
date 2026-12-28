@@ -59,7 +59,7 @@ const guide: Guide = {
       "If you are hitting limits every week, read [what unlimited plans really allow](/guides/unlimited-hosting-limits) before you pay for upgrade.",
     ] },
     { h: "When the 502 page has Cloudflare's name on it", body: [
-      "Cloudflare can show the error for you even when your own server made it. An error page with Cloudflare branding and a 520 to 526 number is different: 521 means your server refused the connection, 522 means it timed out. For 522 Cloudflare's own docs name one most common cause, which is a firewall on your server blocking Cloudflare's IP addresses.",
+      "Cloudflare can show the error for you even when your own server made it. An error page with Cloudflare branding and a 520 to 526 number is different: 521 means your server refused the connection, 522 means it timed out. For 522 Cloudflare's own docs name one most common cause, which is a firewall on your server blocking Cloudflare's IP addresses. 525 and 526 are about the [SSL certificate](/guides/ssl-certificate-errors) on your server.",
       "Quick way to know: set the DNS record to DNS only for a minute and load the site directly. Same error means your server. Error gone means the part between them.",
     ] },
   ],

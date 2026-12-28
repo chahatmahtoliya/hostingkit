@@ -15,7 +15,7 @@ export type Block =
   | { warn: string } // inline: data loss, downtime, lock-out, money
   | { tool: string; why: string }; // a tool id on this site, and what to look for in its result
 
-export type Source = { label: string; url: string };
+export type Source = { label: string; url: string; nofollow?: true }; // nofollow: a page we examined but don't vouch for
 
 export type Guide = {
   id: string;

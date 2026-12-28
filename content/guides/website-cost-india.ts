@@ -29,7 +29,7 @@ const guide: Guide = {
         ["Gmail address you already have", "₹0", "₹0"],
         ["**Total before tax**", "**₹549**", "**₹899**"],
       ], caption: "Domain prices from Hostinger India, December 2026." } },
-      "Want WordPress so you can edit easily? Hostinger's Premium plan is ₹7,152 for 48 months with a domain free for first year. With GST it's ₹8,439, paid at once. Later it renews at ₹449 a month. That jump is explained in [renewal prices](/guides/hosting-renewal-prices).",
+      "Want WordPress so you can edit easily? Hostinger's Premium plan is ₹7,152 for 48 months with a domain free for first year. With GST it's ₹8,439, paid at once. Later it renews at ₹449 a month. That jump is explained in [renewal prices](/guides/hosting-renewal-prices). Other hosts are compared in [best web hosting](/guides/best-web-hosting) and the [shared hosting list](/providers/shared).",
     ] },
     { h: "Online shop: WooCommerce or Shopify", body: [
       "Shopify India lists its first plan at ₹1,994 a month, or ₹1,499 when you pay yearly (December 2026). Hosting is inside that. WooCommerce plugin is free, but you pay for hosting and you look after it.",
@@ -62,7 +62,7 @@ const guide: Guide = {
   ],
   faq: [
     ["What does a website cost per month in India?", "For a small WordPress site, take the hosting renewal plus domain divided by 12. With Hostinger Premium and a .com it's roughly ₹449 + ₹125, so near ₹575 before GST."],
-    ["Can I make a website for free?", "Yes, with a free address like yourname.github.io or a builder's free plan. For your own name you must pay for the domain. See [free hosting](/guides/free-hosting)."],
+    ["Can I make a website for free?", "Yes, with a free address like yourname.github.io or a builder's free plan. For your own name you must pay for the domain. See [free hosting](/guides/free-hosting). The steps are in [how to put a website online](/guides/put-a-website-online)."],
     ["Is a freelancer or agency better?", "Under about 15 pages, a good freelancer. For a shop with many products and people to train, agency makes more sense."],
   ],
   tools: ["hosting-true-cost", "gst-calculator", "domain-availability", "whois"],

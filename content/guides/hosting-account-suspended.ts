@@ -27,7 +27,7 @@ const guide: Guide = {
       ] } },
     ] },
     { h: "Check it's really the hosting", body: [
-      "An expired domain can also show a parking page that looks similar. If the page has adverts or \"this domain is for sale\", the hosting is fine and the domain is the trouble.",
+      "An expired domain can also show a parking page that looks similar. If the page has adverts or \"this domain is for sale\", the hosting is fine and the domain is the trouble. See [what happens after a domain expires](/guides/domain-renewal-cost).",
       { tool: "domain-expiry", why: "A date in the past means you need to renew the domain, not fight with the hosting company." },
     ] },
     { h: "What to write to support", body: [
@@ -47,7 +47,7 @@ const guide: Guide = {
       { warn: "Don't restore the backup and stop there. If the old hole is still open, same thing happens in a week, and a second suspension is harder to undo. Hostinger's terms say repeat spam can mean the account is closed." },
     ] },
     { h: "Can they really do this? What the terms say", body: [
-      "Yes. Hostinger's terms let it suspend or terminate an account at its sole discretion, and its refund policy says services suspended for abuse are not refunded. GoDaddy's agreement caps Linux hosting accounts at 2,50,000 files and folders, and 100 GB of disk, even on plans called unlimited. Other hosts have similar lines. (Read December 2026.)",
+      "Yes. Hostinger's terms let it suspend or terminate an account at its sole discretion, and its refund policy says services suspended for abuse are not refunded. GoDaddy's agreement caps Linux hosting accounts at 2,50,000 files and folders, and 100 GB of disk, even on [plans called unlimited](/guides/unlimited-hosting-limits). Other hosts have similar lines. (Read December 2026.)",
       "So don't argue that it's unfair. Ask what they need, do it, and then move if you don't like them. How to do that without downtime is [here](/guides/move-website-no-downtime).",
     ] },
     { h: "So it doesn't happen again", body: [
@@ -61,7 +61,7 @@ const guide: Guide = {
   ],
   faq: [
     ["How long before a suspended account is deleted?", "It differs by host, some weeks in many cases, and it's written in their terms. Don't assume. Ask on the ticket, and pay or download before that date."],
-    ["Will my email stop too?", "If email runs on the same hosting, yes. This is one good reason to keep business email separate."],
+    ["Will my email stop too?", "If email runs on the same hosting, yes. This is one good reason to keep [business email](/guides/business-email) separate."],
     ["Does suspension harm my Google ranking?", "A day or two rarely does. For weeks, pages start dropping, because Google can't open them."],
   ],
   tools: ["domain-expiry", "blacklist", "safe-browsing", "website-down"],

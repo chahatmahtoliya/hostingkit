@@ -40,7 +40,7 @@ const guide: Guide = {
       { code: "define( 'WP_HOME', 'https://example.com' );\ndefine( 'WP_SITEURL', 'https://example.com' );", label: "wp-config.php" },
       "Behind a proxy or load balancer, WordPress may not know the visitor is already on HTTPS. This tells it:",
       { code: "if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https' ) {\n  $_SERVER['HTTPS'] = 'on';\n}", label: "wp-config.php, above the stop editing line" },
-      "Then plugins. An SSL plugin, a redirect plugin and an SEO plugin can each force HTTPS. You want just one of them doing it. Or none, if your host already does.",
+      "Then plugins. An SSL plugin, a redirect plugin and an SEO plugin can each force HTTPS. You want just one of them doing it. Or none, if your host already does. Loop began right after changing host? Old redirect rules came along with the files, so go through [the moving steps](/guides/move-website-no-downtime) again.",
     ] },
     { h: "One clean rule for Apache or nginx", body: [
       "Delete the other redirect rules and keep a single one. For Apache:",

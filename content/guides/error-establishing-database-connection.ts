@@ -28,7 +28,7 @@ const guide: Guide = {
         "Check that the user is attached to that database with all privileges. In cPanel it's a separate step, easy to miss.",
         "`DB_HOST` is mostly `localhost`, but not at every host. Some give a different server name. Copy theirs.",
       ] },
-      { warn: "Download a copy of wp-config.php before you edit it. One missing quote mark turns this error into a white page." },
+      { warn: "Download a copy of wp-config.php before you edit it. One missing quote mark turns this error into a white page or a [500 internal server error](/guides/500-internal-server-error)." },
       "After you moved hosts this is the cause nearly every time, because old details came along with the files. The [moving guide](/guides/move-website-no-downtime) has the full order of steps.",
     ] },
     { h: "Prove whether the details work", body: [

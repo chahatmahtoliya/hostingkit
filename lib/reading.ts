@@ -1,0 +1,50 @@
+// Hand-picked guide links for pages that aren't guides. Checked by scripts/content.mjs: a wrong id fails the build.
+
+/** What to read before choosing each kind of hosting. "" is the page with every provider. */
+export const beforeBuying: Record<string, string[]> = {
+  "": ["start-here", "best-web-hosting", "hosting-renewal-prices", "hosting-refund-policy", "shared-vs-vps", "hosting-reviews"],
+  domain: ["domain-renewal-cost", "connect-domain-to-hosting", "transfer-domain", "dns-probe-finished-nxdomain"],
+  static: ["free-hosting", "vercel-vs-netlify-vs-cloudflare", "deploy-nextjs", "put-a-website-online"],
+  shared: ["best-web-hosting", "hosting-renewal-prices", "unlimited-hosting-limits", "hostinger-vs-bluehost", "hosting-refund-policy", "shared-vs-vps"],
+  wordpress: ["wordpress-hosting", "woocommerce-hosting", "slow-website", "move-website-no-downtime"],
+  platform: ["free-backend-hosting", "deploy-nextjs", "vercel-vs-netlify-vs-cloudflare", "choose-a-vps"],
+  vps: ["choose-a-vps", "vps-in-india", "shared-vs-vps", "secure-linux-server"],
+  cloud: ["vps-in-india", "choose-a-vps", "hosting-for-traffic", "secure-linux-server"],
+  dedicated: ["dedicated-hosting", "hosting-for-traffic", "shared-vs-vps", "secure-linux-server"],
+  colocation: ["dedicated-hosting", "secure-linux-server"],
+};
+
+/** Guides that help with a tool's result but don't list the tool themselves. No good match? Leave the tool out. */
+export const toolGuides: Record<string, string[]> = {
+  "reverse-dns": ["email-going-to-spam"],
+  "txt-check": ["spf-dkim-dmarc", "connect-domain-to-hosting"],
+  dnssec: ["dns-probe-finished-nxdomain", "connect-domain-to-hosting"],
+  "ds-lookup": ["dns-probe-finished-nxdomain"],
+  "dnskey-lookup": ["dns-probe-finished-nxdomain"],
+  "ns-health": ["connect-domain-to-hosting", "dns-probe-finished-nxdomain"],
+  "soa-lookup": ["connect-domain-to-hosting"],
+  "bulk-dns": ["move-website-no-downtime"],
+  "a-lookup": ["connect-domain-to-hosting", "dns-probe-finished-nxdomain"],
+  "aaaa-lookup": ["connect-domain-to-hosting"],
+  ping: ["vps-in-india"],
+  traceroute: ["vps-in-india"],
+  "reverse-ip": ["shared-vs-vps"],
+  "server-headers": ["too-many-redirects", "502-bad-gateway"],
+  cookies: ["too-many-redirects"],
+  "password-strength": ["secure-linux-server"],
+  "email-validator": ["email-going-to-spam"],
+  "microsoft-sender": ["email-going-to-spam", "spf-dkim-dmarc"],
+  bimi: ["spf-dkim-dmarc"],
+  "mta-sts": ["spf-dkim-dmarc"],
+  "tls-rpt": ["spf-dkim-dmarc"],
+  "google-index": ["put-a-website-online", "move-website-no-downtime"],
+  "sitemap-generator": ["put-a-website-online"],
+  "robots-txt-generator": ["put-a-website-online"],
+  "seo-audit": ["put-a-website-online", "slow-website"],
+  "link-analyzer": ["move-website-no-downtime"],
+  "mobile-friendly": ["slow-website"],
+  "wp-theme": ["wordpress-hosting", "slow-website"],
+  "http-code-meaning": ["500-internal-server-error", "502-bad-gateway"],
+  "port-meaning": ["secure-linux-server"],
+  sizer: ["choose-a-vps", "hosting-for-traffic"],
+};

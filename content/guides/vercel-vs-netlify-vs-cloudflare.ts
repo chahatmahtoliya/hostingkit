@@ -44,7 +44,7 @@ const guide: Guide = {
         "**Static site with a contact form, no code:** Netlify.",
         "**WordPress:** none of these. See [shared vs VPS](/guides/shared-vs-vps).",
       ] },
-      "Don't think too much, though. Moving a static site between them takes under an hour, since your code is in GitHub anyway. Keep your DNS with a separate company and it's even easier.",
+      "Don't think too much, though. Moving a static site between them takes under an hour, since your code is in GitHub anyway. Keep your DNS with a separate company and it's even easier. Want WordPress instead? None of these three is for that, so see [hosting for each situation](/guides/best-web-hosting). Similar companies are under [static hosting providers](/providers/static).",
     ] },
     { h: "Before you move", body: [
       "Check three things: environment variables copied, redirects rewritten in the new format, and image optimisation, because that part works differently on each. Then change DNS like in [connecting a domain](/guides/connect-domain-to-hosting).",

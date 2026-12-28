@@ -48,12 +48,12 @@ const guide: Guide = {
     ] },
     { h: "Check that all three work", body: [
       { tool: "email-health", why: "All records on one page. Green on each means DNS is right, then send one real mail to Gmail and see Show original." },
-      "Don't have email on the domain at all? Still protect it: SPF `v=spf1 -all` and DMARC `p=reject`. Then nobody can send as you.",
+      "Don't have email on the domain at all? Still protect it: SPF `v=spf1 -all` and DMARC `p=reject`. Then nobody can send as you. Adding mailboxes later? [Business email on your domain](/guides/business-email) has the three ways.",
     ] },
   ],
   faq: [
     ["Do I need all three for a small business?", "Gmail's minimum is SPF or DKIM. But put all three, it's 20 minutes once, and otherwise you may be reading [why emails go to spam](/guides/email-going-to-spam) next month."],
-    ["Where do I add these records?", "At the company where your nameservers point, not always where you bought the domain. [NS check](/tools/ns-check) tells you."],
+    ["Where do I add these records?", "At the company where your nameservers point, not always where you bought the domain. [Connecting a domain](/guides/connect-domain-to-hosting) explains the difference. [NS check](/tools/ns-check) tells you."],
     ["How long till they work?", "Mostly an hour or so. Google says DKIM may need up to 48 hours."],
   ],
   tools: ["email-health", "spf", "dkim", "dmarc", "spf-generator", "dmarc-generator", "spf-lookups", "dmarc-report"],

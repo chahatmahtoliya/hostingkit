@@ -8,6 +8,7 @@ import { guideById, guides } from "@/lib/guides";
 import { topics } from "@/lib/topics";
 import { toolById } from "@/lib/catalog";
 import { siteUrl } from "@/lib/site";
+import { aboutPages } from "@/lib/author";
 import "./globals.css";
 
 const anek = Anek_Latin({ subsets: ["latin"], variable: "--font-anek", display: "swap" });
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <div><h2>Tools</h2><ul>{FOOT_TOOLS.map((id) => <li key={id}><Link href={`/tools/${id}`} prefetch={false}>{toolById(id)!.name}</Link></li>)}<li><Link href="/tools">All tools</Link></li></ul></div>
               <div><h2>Learn</h2><ul>{topics.filter((t) => guides.some((g) => g.topic === t.id)).map((t) => <li key={t.id}><Link href={`/guides#${t.id}`}>{t.name}</Link></li>)}<li><Link href="/guides#glossary">Glossary</Link></li></ul></div>
               {guides.length > 0 && <div><h2>Guides</h2><ul>{FOOT_GUIDES.map(guideById).map((g) => g && <li key={g.id}><Link href={`/guides/${g.id}`} prefetch={false}>{g.title}</Link></li>)}<li><Link href="/guides">All guides</Link></li><li><Link href="/site-map">Site map</Link></li></ul></div>}
+              <div><h2>About</h2><ul>{aboutPages.map(([href, name]) => <li key={href}><Link href={href} prefetch={false}>{name}</Link></li>)}</ul></div>
             </div>
             <div className="wrap foot-note">
               <p>We don&apos;t sell hosting. Buying happens on the provider&apos;s own site; confirm prices, locations and terms there. Some links, marked as affiliate links, may earn us a commission at no extra cost to you, and those providers are listed first.</p>

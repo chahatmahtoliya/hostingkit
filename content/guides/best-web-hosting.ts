@@ -66,11 +66,11 @@ const guide: Guide = {
       { warn: "Keep the domain and hosting in two accounts if you can. If one company fails or [suspends your account](/guides/hosting-account-suspended), you can still point the domain to a new host." },
     ] },
     { h: "Not sure of the type yet?", body: [
-      "Then don't compare companies now. First decide the type. [VPS vs shared hosting](/guides/shared-vs-vps) covers the usual confusion, [WordPress hosting](/guides/wordpress-hosting) explains shared and managed, and [dedicated hosting](/guides/dedicated-hosting) is for the few who really need a full machine. For running a Minecraft or other game world, normal web hosting is wrong thing, look at [game server hosting](/guides/game-server-hosting).",
+      "Then don't compare companies now. First decide the type, or browse [every provider by type](/providers). [VPS vs shared hosting](/guides/shared-vs-vps) covers the usual confusion, [WordPress hosting](/guides/wordpress-hosting) explains shared and managed, and [dedicated hosting](/guides/dedicated-hosting) is for the few who really need a full machine. For running a Minecraft or other game world, normal web hosting is wrong thing, look at [game server hosting](/guides/game-server-hosting).",
     ] },
   ],
   faq: [
-    ["Which web hosting company is best for a small business in India?", "For a simple site, Hostinger Premium on price and India location. If the site has bookings or orders, take a plan with daily backups, which at Hostinger starts from Unlimited."],
+    ["Which web hosting company is best for a small business in India?", "For a simple site, Hostinger Premium on price and India location. If the site has bookings or orders, take a plan with daily backups, which at Hostinger starts from Unlimited. Deciding between two common names? See [Hostinger and Bluehost over five years](/guides/hostinger-vs-bluehost)."],
     ["Is free web hosting good enough?", "For static pages, yes, really. For WordPress or a business with email, no. [Free hosting](/guides/free-hosting) tells where the line is."],
     ["Should I buy hosting for one year or four?", "Four is the cheaper per month, if you're sure. For a new idea take the shortest term you can bear, because most refunds end at 30 days."],
   ],

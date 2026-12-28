@@ -54,7 +54,7 @@ const guide: Guide = {
     ] },
   ],
   faq: [
-    ["Will my website go down during transfer?", "No, if nameservers stay the same and keep answering. It goes down only when the old company was also your DNS and it stops. That's why step 2 is there."],
+    ["Will my website go down during transfer?", "No, if nameservers stay the same and keep answering. It goes down only when the old company was also your DNS and it stops. That's why step 2 is there. Visitors would then see [DNS_PROBE_FINISHED_NXDOMAIN](/guides/dns-probe-finished-nxdomain) or a similar message."],
     ["Do I lose the remaining time on my domain?", "For .com and most others no, one year gets added to what is left. Few country domains work differently, so read the checkout page."],
     ["Can I transfer an expired domain?", "Sometimes yes, but not once it's in redemption. Renew it first at old place, simpler. See [domain renewal cost](/guides/domain-renewal-cost)."],
   ],

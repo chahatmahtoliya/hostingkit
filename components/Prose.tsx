@@ -57,7 +57,7 @@ export function Sources({ items, checked }: { items: Source[]; checked: string }
     <section className="sources" id="sources">
       <h2>Where this comes from</h2>
       <p>Checked on {checked}. Prices and limits change, so confirm them on the linked page before you pay.</p>
-      <ul>{items.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a></li>)}</ul>
+      <ul>{items.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel={s.nofollow ? "noopener nofollow" : "noopener"}>{s.label}</a></li>)}</ul>
     </section>
   );
 }

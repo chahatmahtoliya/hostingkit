@@ -4,6 +4,7 @@ import { providers, types } from "@/lib/data";
 import { cats, tools } from "@/lib/catalog";
 import { guides, hosts } from "@/lib/guides";
 import { topics } from "@/lib/topics";
+import { aboutPages } from "@/lib/author";
 
 export const metadata = {
   title: "Site map: every page in one list",
@@ -27,7 +28,7 @@ export default function Page() {
     <>
       <PageHead art="seo" title="Site map" lede={`Every page in one list: ${guides.length} guides, ${tools.length} tools and ${types.length} kinds of hosting.`} />
       <div className="wrap page">
-        <nav className="tabs" aria-label="Sections"><a href="#guides">Guides</a><a href="#hosting">Hosting</a><a href="#tools">Tools</a></nav>
+        <nav className="tabs" aria-label="Sections"><a href="#guides">Guides</a><a href="#hosting">Hosting</a><a href="#tools">Tools</a><a href="#about">About</a></nav>
         <section id="guides" className="group">
           <h2><Link href="/guides">Guides</Link></h2>
           <div className="map-cols">
@@ -50,6 +51,10 @@ export default function Page() {
               <Group key={id} name={name} items={tools.filter((t) => t.cat === id).map((t) => [`/tools/${t.id}`, t.name])} />
             ))}
           </div>
+        </section>
+        <section id="about" className="group">
+          <h2>About</h2>
+          <div className="map-cols"><Group name="About this site" items={aboutPages} /></div>
         </section>
       </div>
     </>

@@ -53,7 +53,7 @@ const guide: Guide = {
       { warn: "Before deleting any backup, download one good copy to your computer and open it to see it's not broken." },
     ] },
     { h: "When is it worth to pay for bigger", body: [
-      "After cleaning and caching, if you're still over the line, then yes. Compare next shared plan's **renewal** price with a small VPS. Hostinger's Pro plan renews at ₹1,599 a month while its KVM 1 VPS renews at ₹999, with 4 GB memory. VPS wants your time though. [Shared vs VPS](/guides/shared-vs-vps) helps to decide.",
+      "After cleaning and caching, if you're still over the line, then yes. Compare next shared plan's **renewal** price with a small VPS. Hostinger's Pro plan renews at ₹1,599 a month while its KVM 1 VPS renews at ₹999, with 4 GB memory. VPS wants your time though. [Shared vs VPS](/guides/shared-vs-vps) helps to decide. Prefer to change company? See [which host suits which site](/guides/best-web-hosting) and the other [shared hosting providers](/providers/shared).",
     ] },
   ],
   faq: [

@@ -64,7 +64,7 @@ const guide: Guide = {
         "**Pay longer elsewhere.** Hostinger's Premium is $143.52 for 48 months. It's an affiliate partner of this site, and the drawback is clear: you pay four years at once, and it renews at $10.99 a month.",
         "**Pay nothing.** A static site can live on [free hosting](/guides/free-hosting).",
       ] },
-      "Put a reminder 20 days before renewal, whichever you pick. The [renewal price guide](/guides/hosting-renewal-prices) shows how to work out the full cost.",
+      "Put a reminder 20 days before renewal, whichever you pick. The [renewal price guide](/guides/hosting-renewal-prices) shows how to work out the full cost. Not tied to this company? Compare our [pick for each situation](/guides/best-web-hosting) and other [shared hosting providers](/providers/shared) before you renew.",
     ] },
   ],
   faq: [

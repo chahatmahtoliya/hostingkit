@@ -55,7 +55,7 @@ const guide: Guide = {
   faq: [
     ["Is DNS_PROBE_FINISHED_NXDOMAIN dangerous?", "No. It's a failed lookup, nothing was downloaded. Just be careful the misspelled address isn't someone's copy of a bank site."],
     ["Why does the site open on mobile data but not on Wi-Fi?", "Your router or internet provider has an old or blocked answer. Change DNS in the router to 1.1.1.1 and it's fixed for each device in the house."],
-    ["Does it mean the website is deleted?", "Not by itself. The files can be sitting safely on the server while the name is not pointing to it."],
+    ["Does it mean the website is deleted?", "Not by itself. The files can be sitting safely on the server while the name is not pointing to it. If a page does open and says suspended, that's [the hosting account](/guides/hosting-account-suspended), not DNS."],
   ],
   tools: ["dns-lookup", "whois", "domain-expiry", "dns-propagation", "ns-check"],
   related: ["connect-domain-to-hosting", "domain-renewal-cost", "ssl-certificate-errors", "transfer-domain"],

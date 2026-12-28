@@ -38,7 +38,7 @@ const guide: Guide = {
         "Deploy. You get an address with https already on.",
         "Add your own domain under Custom domains.",
       ] },
-      "From now every push to GitHub updates the site. No FTP, no uploading by hand.",
+      "From now every push to GitHub updates the site. No FTP, no uploading by hand. The other two names people compare it with are in [Vercel vs Netlify vs Cloudflare](/guides/vercel-vs-netlify-vs-cloudflare).",
     ] },
     { h: "Use your own domain with GitHub Pages", body: [
       "In the repository open Settings, Pages, type your domain and save. Then add these at your DNS provider:",

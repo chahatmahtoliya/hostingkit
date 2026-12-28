@@ -6,7 +6,9 @@ import Rows from "@/components/Rows";
 import ToolRunner from "@/components/ToolRunner";
 import { why } from "@/lib/why";
 import { tools, toolById, cats } from "@/lib/catalog";
-import { guideById, guides } from "@/lib/guides";
+import { crumbLd, guideById, guides } from "@/lib/guides";
+import { JsonLd } from "@/components/Prose";
+import { toolGuides } from "@/lib/reading";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -26,8 +28,10 @@ const GUIDE_LINKS: Record<string, [string, string][]> = {
 export default async function Page({ params }: Props) {
   const t = toolById((await params).id);
   if (!t) notFound();
-  const more = tools.filter((x) => x.cat === t.cat && x.id !== t.id).slice(0, 6);
-  const help = guides.filter((g) => g.tools.includes(t.id) || g.sections.some((s) => s.body.some((b) => typeof b === "object" && "tool" in b && b.tool === t.id))).slice(0, 6);
+  // The next six in the subject, going round to the start, so every tool is linked from others.
+  const group = tools.filter((x) => x.cat === t.cat), at = group.indexOf(t);
+  const more = [...group.slice(at + 1), ...group.slice(0, at)].slice(0, 6);
+  const help = guides.filter((g) => g.tools.includes(t.id) || toolGuides[t.id]?.includes(g.id) || g.sections.some((s) => s.body.some((b) => typeof b === "object" && "tool" in b && b.tool === t.id))).slice(0, 6);
   return (
     <>
       <PageHead art={t.cat} title={t.name} lede={t.what} before={<nav className="crumbs" aria-label="Breadcrumb"><Link href="/tools">All tools</Link> / <Link href={`/tools#${t.cat}`}>{cats[t.cat]}</Link></nav>} />
@@ -48,6 +52,7 @@ export default async function Page({ params }: Props) {
         <Rows items={more.map((x) => ({ href: `/tools/${x.id}`, name: x.name }))} />
       </aside>
       </div>
+      <JsonLd data={crumbLd([["Tools", "/tools"], [t.name, `/tools/${t.id}`]])} />
     </>
   );
 }

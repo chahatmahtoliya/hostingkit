@@ -54,7 +54,7 @@ const guide: Guide = {
     { h: "Middle options people forget", body: [
       "**Managed VPS** is a VPS where the host does updates and monitoring. DreamHost's starts at $13.75 a month for the first year and renews at $31.99, for 2 cores and 2 GB (December 2026). You pay more for a smaller machine, and what you buy is the person.",
       "**[Managed WordPress](/guides/wordpress-hosting)** takes away server work if WordPress is all you run. **App platforms** like Render or Railway run your code from GitHub and you never see Linux. **A VPS with a panel** is easier than plain one, but updates are still yours.",
-      "All seven types are side by side in [types of web hosting](/guides/start-here). If your reason for VPS is only \"I heard it's faster\", one of these fits you better. And above VPS there is [dedicated hosting](/guides/dedicated-hosting), a full machine, which very few sites need.",
+      "All seven types are side by side in [types of web hosting](/guides/start-here). If your reason for VPS is only \"I heard it's faster\", one of these fits you better. And above VPS there is [dedicated hosting](/guides/dedicated-hosting), a full machine, which very few sites need. Know the type already? Take [our pick for your situation](/guides/best-web-hosting), or filter [shared hosts](/providers/shared) and [VPS hosts](/providers/vps) by location.",
     ] },
     { h: "If you decide on a VPS", body: [
       { steps: [

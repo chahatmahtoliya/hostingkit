@@ -25,7 +25,7 @@ const guide: Guide = {
     ] },
     { h: "How to count RAM yourself", body: [
       "Add it up. Linux and small services take near 300 to 400 MB. MySQL or Postgres, give 500 MB. Then PHP: each worker can use 60 to 100 MB on a WordPress with usual plugins. Ten workers is up to 1 GB.",
-      "So 0.4 + 0.5 + 1 = 1.9 GB. That's where 2 GB comes from, and why 1 GB feels okay on Monday and dies on sale day.",
+      "So 0.4 + 0.5 + 1 = 1.9 GB. That's where 2 GB comes from, and why 1 GB feels okay on Monday and dies on sale day. Linux usually kills MySQL first, and visitors see a [database connection error](/guides/error-establishing-database-connection).",
       "WooCommerce asks for a 256 MB PHP memory limit. It's the max for one request, not the normal use, but plan for some of them together.",
     ] },
     { h: "Read the plan page like this", body: [
@@ -55,7 +55,7 @@ const guide: Guide = {
       { warn: "Use `tee -a`, with the -a. Without it you overwrite /etc/fstab and the server may not boot." },
     ] },
     { h: "Do you want a VPS at all?", body: [
-      "If this page made you tired, that's useful information. Someone must do updates each month and answer when it stops. [Shared hosting](/guides/shared-vs-vps) or an [app platform](/guides/free-backend-hosting) takes that away. If you enjoyed it, buy a small one, and do [the first hour of security](/guides/secure-linux-server) straight.",
+      "If this page made you tired, that's useful information. Someone must do updates each month and answer when it stops. [Shared hosting](/guides/shared-vs-vps) or an [app platform](/guides/free-backend-hosting) takes that away. If you enjoyed it, buy a small one from any of the [VPS providers](/providers/vps), and do [the first hour of security](/guides/secure-linux-server) straight.",
     ] },
   ],
   faq: [

@@ -47,7 +47,7 @@ const guide: Guide = {
     ] },
     { h: "After you buy", body: [
       "New server gets login attempts within minutes, from bots. Not personal. Do the [first hour of security](/guides/secure-linux-server) before you install anything. And don't plan to send email from it: DigitalOcean blocks ports 25, 465 and 587 on Droplets by default. Use an email service.",
-      "Not sure on size? 1 GB is tight for WordPress with a database. 2 GB is a comfortable start. The sums are in [choose a VPS](/guides/choose-a-vps).",
+      "Not sure on size? 1 GB is tight for WordPress with a database. 2 GB is a comfortable start. The sums are in [choose a VPS](/guides/choose-a-vps). More companies are in the [VPS provider list](/providers/vps), which you can filter by server location.",
     ] },
   ],
   faq: [

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Byline from "@/components/Byline";
 import Rows from "@/components/Rows";
 import { Contents, Faq, Inline, JsonLd, Sections, Sources } from "@/components/Prose";
 import { articleLd, crumbLd, guideById, guides, hostById, longDate, pageTitle } from "@/lib/guides";
@@ -32,7 +33,7 @@ export default async function Page({ params }: Props) {
       <article className="article">
         <nav className="crumbs" aria-label="Breadcrumb"><Link href="/guides">All guides</Link> / <Link href={`/guides#${topic.id}`}>{topic.name}</Link></nav>
         <h1>{g.title}</h1>
-        <p className="checked">Updated {longDate(g.updated)}</p>
+        <Byline label="Updated" date={longDate(g.updated)} />
         <p className="short-answer"><Inline text={g.answer} /></p>
         <Contents fold sections={g.sections} faq={g.faq.length > 0} />
         <Sections sections={g.sections} />

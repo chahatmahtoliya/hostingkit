@@ -409,6 +409,7 @@ dialog::backdrop { background: rgba(42, 24, 48, .6); }
 .article :is(h1, h2, h3, p, ul, ol, details, .pairs, .fit) { max-width: 640px; }
 .article li > *, .article td > * { max-width: none; }
 .article h2 { margin-top: 48px; }
+.article > section:first-child > h2 { margin-top: 0; }
 .article h3 { margin-top: 28px; }
 .article ul:not(.links), .article ol { margin: 0 0 16px; padding-left: 22px; }
 .article section ul, .fit ul { list-style: disc; } .article ol { list-style: decimal; }
@@ -445,7 +446,7 @@ caption span { position: sticky; left: 0; display: inline-block; max-width: calc
 
 /* footer */
 #foot { padding: 40px 0 28px; background: var(--ink); color: #fff; font-size: 14px; line-height: 21px; }
-.foot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; }
+.foot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 32px; }
 .foot-grid h2 { margin-bottom: 8px; color: #fff; font-size: 14px; line-height: 21px; }
 #foot :focus-visible { outline-color: var(--gold); }
 .foot-grid a { display: inline-block; padding: 3px 0; color: #dccfe2; text-decoration: none; }

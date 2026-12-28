@@ -21,7 +21,7 @@ const guide: Guide = {
     ] },
     { h: "Why the price jumps", body: [
       "Hosting companies pay a lot to win a new customer. The first term is a discount to bring you in. Renewal is the actual price. And moving a site feels scary, so most people just pay.",
-      "It isn't so scary, by the way. [Moving without downtime](/guides/move-website-no-downtime) takes an evening. Where to go is in [our pick for each situation](/guides/best-web-hosting).",
+      "It isn't so scary, by the way. [Moving without downtime](/guides/move-website-no-downtime) takes an evening. Where to go is in [our pick for each situation](/guides/best-web-hosting), or in the full list of [shared hosting providers](/providers/shared).",
     ] },
     { h: "What GoDaddy's page shows, and what it doesn't", body: [
       "GoDaddy India lists Starter at ₹89, Economy at ₹219, Deluxe at ₹329 and Ultimate at ₹399 a month, all \"for first 3-yr term\". Beside them are crossed-out prices of ₹299, ₹599, ₹849 and ₹1,099. The page I read does not clearly say that the crossed-out price is the renewal price, so check the cart before paying. (December 2026.)",
@@ -54,7 +54,7 @@ const guide: Guide = {
   ],
   faq: [
     ["Is a refund possible after renewal?", "At Hostinger yes, within 30 days of the renewal charge, because their policy counts renewal as a transaction. See [refund rules](/guides/hosting-refund-policy)."],
-    ["Can I cancel and buy again as new customer?", "People do it with a new account and move the site over. It's work, and some offers need a new domain too. Compare with simply moving to another host."],
+    ["Can I cancel and buy again as new customer?", "People do it with a new account and move the site over. It's work, and some offers need a new domain too. Compare with simply moving to another host. A promo code won't always help either: [this A2 Hosting coupon sum](/guides/a2-hosting-coupon) shows a discount that ends with the first term."],
     ["Is monthly billing better?", "For testing a project, yes. You pay more per month but can stop any time."],
   ],
   tools: ["hosting-true-cost", "gst-calculator", "discount-calculator", "domain-expiry"],

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Byline from "@/components/Byline";
 import ProviderLogo from "@/components/ProviderLogo";
 import Rows from "@/components/Rows";
 import { Contents, DataTable, Faq, Inline, JsonLd, Sections, Sources } from "@/components/Prose";
@@ -36,7 +37,7 @@ export default async function Page({ params }: Props) {
         <nav className="crumbs" aria-label="Breadcrumb"><Link href="/providers">Hosting</Link> / {p.name}</nav>
         <ProviderLogo id={p.id} name={p.name} />
         <h1>{p.name}: prices, limits and what to check first</h1>
-        <p className="checked">Facts checked {longDate(h.checked)}</p>
+        <Byline label="Facts checked" date={longDate(h.checked)} />
         <p className="short-answer"><Inline text={h.verdict} /></p>
         <Contents fold sections={contents} faq={h.faq.length > 0} />
         <div className="fit">
@@ -52,7 +53,7 @@ export default async function Page({ params }: Props) {
         )}
         <section id="facts">
           <h2>The terms that matter</h2>
-          <dl className="pairs">{h.facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd><Inline text={f.value} />{f.url && <> <a href={f.url} target="_blank" rel="noopener nofollow">Source<span className="sr-only"> for {f.label}</span></a></>}</dd></div>)}</dl>
+          <dl className="pairs">{h.facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd><Inline text={f.value} />{f.url && <> <a href={f.url} target="_blank" rel="noopener">Source<span className="sr-only"> for {f.label}</span></a></>}</dd></div>)}</dl>
         </section>
         <Sections sections={h.sections} />
         <Faq items={h.faq} />

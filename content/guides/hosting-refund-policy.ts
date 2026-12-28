@@ -47,7 +47,7 @@ const guide: Guide = {
       "A card dispute with your bank is the last door. Use it only for true wrong charges. Hosts often lock the account when a dispute comes, and your domain can be sitting in there.",
     ] },
     { h: "Before you buy the next one", body: [
-      "Still choosing? [Hostinger vs Bluehost](/guides/hostinger-vs-bluehost) has both priced over five years. Test hard in the first two weeks, not in fourth. Move a copy of your real site, open it from phone, write one question to support at night and see who answers. That tells more than most [hosting reviews](/guides/hosting-reviews). And read what the [renewal price](/guides/hosting-renewal-prices) is, because refund regret is usually about that.",
+      "Still choosing? Start with [the host that fits your case](/guides/best-web-hosting) or the [shared hosting list](/providers/shared). [Hostinger vs Bluehost](/guides/hostinger-vs-bluehost) has both priced over five years. Test hard in the first two weeks, not in fourth. Move a copy of your real site, open it from phone, write one question to support at night and see who answers. That tells more than most [hosting reviews](/guides/hosting-reviews). And read what the [renewal price](/guides/hosting-renewal-prices) is, because refund regret is usually about that.",
     ] },
   ],
   faq: [

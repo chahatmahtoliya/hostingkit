@@ -57,7 +57,7 @@ const guide: Guide = {
   faq: [
     ["Do I need all this for a test server?", "Keys and firewall, yes. A hacked test server sends spam in your name and the provider [suspends you](/guides/hosting-account-suspended)."],
     ["I lost my SSH key, what now?", "Use the web console in the provider's panel, log in there and add a new key. That's why you check for it on day one."],
-    ["How do I know if I'm already hacked?", "High CPU with no visitors, unknown processes in `top`, unknown keys in `authorized_keys`. Don't clean it. Take the data, make a new server."],
+    ["How do I know if I'm already hacked?", "High CPU with no visitors, unknown processes in `top`, unknown keys in `authorized_keys`. Don't clean it. Take the data, make a new server. Before buying it, check [how much VPS you need](/guides/choose-a-vps) and compare [VPS providers](/providers/vps)."],
   ],
   tools: ["open-ports", "port-check", "security-headers", "password-generator"],
   related: ["choose-a-vps", "vps-in-india", "deploy-nextjs", "shared-vs-vps"],

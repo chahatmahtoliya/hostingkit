@@ -81,10 +81,20 @@ Short words like "web hosting" are held by very big companies. A new site will n
 
 ## Linking rules
 
-- Every spoke links to its pillar where the reader needs it, and the pillar links back.
+Updated 28 December 2026. `npm run content` checks the first three.
+
+- Every guide links in its text to the main guide of its topic (`main` in `lib/topics.ts`), and to at least 3 guides in all. This replaces the "Pillar" labels in the tables above.
+- At least 3 other guides link to every guide from their text.
+- Guides about buying, comparing or VPS link to a `/providers` page.
+- Error guides have no main guide. Each links to the error or fix a reader meets next.
 - Links between clusters only when the reader's next problem lives there.
 - Link words describe the page. No "click here", and not the same exact phrase each time.
-- Tool pages list the guides that use them, and guides point to tools. Both come from the `tools` field.
+- Tool pages list the guides that use them (the `tools` field), plus the hand-picked ones in `lib/reading.ts`. Social and writing tools have none, because no guide fits.
+- "Related tools" shows the next six in the subject, going round, so every tool gets links.
+
+## Trust pages
+
+`/about`, `/how-we-check`, `/contact` and `/privacy`. Author name and contact address are in `lib/author.ts`. Every guide and host page shows the author, the date and how facts are checked. Keep `/how-we-check` true: if the way of working changes, change the page.
 
 ## Next pages, only if they can add something real
 

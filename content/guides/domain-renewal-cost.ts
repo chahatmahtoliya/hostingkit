@@ -57,7 +57,7 @@ const guide: Guide = {
         "Registrars have to send reminders about a month and a week before. They go to spam a lot.",
         "Don't click on renewal letters from companies you never bought from. That is a known scam.",
       ] },
-      "Paying too much every year? [Transfer the domain](/guides/transfer-domain) before next renewal. Give it three weeks.",
+      "Paying too much every year? [Transfer the domain](/guides/transfer-domain) before next renewal. Give it three weeks. Only changing your web host? You don't need a transfer, [pointing the domain](/guides/connect-domain-to-hosting) is enough.",
     ] },
   ],
   faq: [

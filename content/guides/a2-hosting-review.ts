@@ -79,7 +79,7 @@ const guide: Guide = {
         "You can pay for long and want cheap. Hostinger's Premium is $143.52 for 48 months and renews at $10.99 a month. Drawbacks: four years' money upfront, 3 sites, weekly backups only. Hostinger is an affiliate partner of this site, so weigh that line as you like.",
         "Independent tests matter to you. CNET ran a site there in autumn 2025, measured about five minutes of downtime in one week and a 2.85 second average load, and did not recommend it.",
       ] },
-      "More names are compared in [best web hosting](/guides/best-web-hosting). If the site is static, [free hosting](/guides/free-hosting) will do.",
+      "More names are compared in [best web hosting](/guides/best-web-hosting), and [shared hosting providers](/providers/shared) can be filtered by server location. If the site is static, [free hosting](/guides/free-hosting) will do.",
     ] },
     { h: "Already on an old A2 plan? Do these four things", body: [
       { steps: [

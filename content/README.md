@@ -39,4 +39,8 @@ Most guides land between 700 and 1600 words. Stop when the question is answered.
 
 - One page per question. Check the other ids before writing so two pages don't compete.
 - `seoTitle` up to 60 characters, starting with the words people type. `description` 110 to 158 characters.
+- Links: every guide links in its text to the main guide of its topic (`main` in `lib/topics.ts`) and at least 3 guides in all. At least 3 other guides link to it. Guides about buying, comparing or VPS also link to a `/providers` page. `npm run content` fails otherwise.
+- `lib/reading.ts` holds the guides shown on provider pages and extra guides for tool pages.
+- A link-only edit does not change `updated`.
+- Sources are followed links. Add `nofollow: true` to a source you examined but don't vouch for.
 - Link to other guides, hosts (`/hosts/<id>`) and tools (`/tools/<id>`) where the reader would want them next, using descriptive link text.

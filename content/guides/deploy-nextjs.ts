@@ -43,7 +43,7 @@ const guide: Guide = {
     ] },
     { h: "Static export, for sites without a server", body: [
       { code: "import type { NextConfig } from 'next';\n\nconst nextConfig: NextConfig = { output: 'export' };\nexport default nextConfig;", label: "next.config.ts" },
-      "After the build you get an `out` folder. Upload it anywhere, even shared hosting. You lose things that need a server: server actions, cookies, on-demand revalidation, default image optimisation.",
+      "After the build you get an `out` folder. Upload it anywhere, even shared hosting, the same way as [any other website](/guides/put-a-website-online). You lose things that need a server: server actions, cookies, on-demand revalidation, default image optimisation.",
     ] },
     { h: "Errors on the first deploy", body: [
       { list: [

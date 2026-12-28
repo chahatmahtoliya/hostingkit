@@ -23,7 +23,7 @@ const guide: Guide = {
       { tool: "dns-cutover-planner", why: "Put your TTL and switch time. It says when it's safe to turn off the old server." },
     ] },
     { h: "Copy it: the easy way", body: [
-      "Ask your new host first. Many do it free, Hostinger advertises unlimited free migrations. Give them access, then test the result yourself. Testing is the part nobody does for you.",
+      "Not picked the new host yet? Compare [WordPress hosting](/guides/wordpress-hosting) first. Then ask the new host. Many do it free, Hostinger advertises unlimited free migrations. Give them access, then test the result yourself. Testing is the part nobody does for you.",
       "Or use a plugin like Duplicator, All-in-One WP Migration or UpdraftPlus. Good for small sites. On big ones they stop at an upload limit, and then by hand is quicker.",
     ] },
     { h: "Copy it: by hand", body: [
