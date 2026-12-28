@@ -34,7 +34,7 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 function tally(all: Shown[]) {
   const n = (s: Shown) => all.filter((x) => x === s).length;
   return [
-    n("bad") && plural(n("bad"), "problem", "problems"), n("warn") && `${n("warn")} to look at`, n("good") && `${n("good")} good`,
+    n("bad") && plural(n("bad"), "problem", "problems"), n("warn") && `${n("warn")} to improve`, n("good") && `${n("good")} good`,
     n("info") && `${n("info")} for information`, n("failed") && `${n("failed")} couldn't be checked`,
   ].filter(Boolean).join(", ");
 }
@@ -233,7 +233,7 @@ export default function CheckAnything({ children }: { children: React.ReactNode 
                     <div className="row-more">
                       {o?.error && <p>This does not mean your site has a fault. The check itself did not finish.</p>}
                       {o?.data && headline(o) !== o.data.summary && <p>{o.data.summary}</p>}
-                      {o?.data && <ResultView data={o.data} bare />}
+                      {o?.data && <ResultView data={o.data} tool={id} bare />}
                       <p className="row-why"><b>Why this matters.</b> {why[id]}</p>
                       <div className="row-act">
                         {o?.error && <button type="button" className="btn light" aria-busy={retrying === id} onClick={() => retry(c)}>{retrying === id ? "Checking..." : "Try again"}</button>}

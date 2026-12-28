@@ -3,6 +3,7 @@
 import { connect, isIP } from "node:net";
 import { domainToASCII } from "node:url";
 import { UserError } from "../result";
+import { notice } from "./setup";
 
 const v4 = (ip: string) => ip.split(".").reduce((a, o) => a * 256 + Number(o), 0);
 const BLOCKED4: [string, number][] = [["0.0.0.0", 8], ["10.0.0.0", 8], ["100.64.0.0", 10], ["127.0.0.0", 8], ["169.254.0.0", 16], ["172.16.0.0", 12], ["192.0.0.0", 24], ["192.0.2.0", 24], ["192.88.99.0", 24], ["192.168.0.0", 16], ["198.18.0.0", 15], ["198.51.100.0", 24], ["203.0.113.0", 24], ["224.0.0.0", 3]];
@@ -157,6 +158,7 @@ export async function get(input: unknown, { method = "GET", maxBytes = 1_500_000
     let body = { text: "", size: 0, truncated: false };
     if (method === "HEAD" || !maxBytes) await res.body?.cancel();
     else body = await readBody(res, maxBytes);
+    notice(res.headers, body.text);
     return { url: u.href, status: res.status, statusText: res.statusText, headers: res.headers, cookies: res.headers.getSetCookie?.() ?? [], chain, firstByte, total: Date.now() - t0, ...body };
   }
   throw new UserError("Too many redirects.");

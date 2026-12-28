@@ -6,7 +6,7 @@ const server = (cat: string, id: string, name: string, what: string, when: strin
 
 export const mailPack: Pack[] = [
   server("email", "email-health", "Email Health Report", "Checks receiving, sender proof, block lists and extras for a domain in one report.", "When email isn't arriving, goes to spam, or after changing provider.",
-    "Work through “Fix these first”, then the warnings. It reads DNS and block lists; it doesn't send a test email.", "Email problems usually have several small causes. Seeing them together stops you fixing one and missing the rest."),
+    "Start with the first item under “What to fix” and work down. It reads DNS and block lists; it doesn't send a test email.", "Email problems usually have several small causes. Seeing them together stops you fixing one and missing the rest."),
   server("email", "microsoft-sender", "Microsoft Sender Requirements Checker", "Checks the DNS rules Outlook, Hotmail and Live set for bulk senders.", "Before sending newsletters or many automated emails.",
     "DNS can only show part of it, so also read the list of things to check yourself.", "Mail from high-volume senders that fails these rules can be refused outright."),
   server("domain", "a-lookup", "A Record Lookup", "Shows the IPv4 addresses a name points to.", "After pointing a domain at a server.",

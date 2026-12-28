@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import SearchBox from "./SearchBox";
 import Logo from "./Logo";
 import Icon from "./Icon";
+import Motion from "./Motion";
 import Sidebar, { NAV, isCurrent } from "./Sidebar";
 import { cats, tools } from "@/lib/catalog";
 
@@ -49,6 +50,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
   const toggle = (p: "search" | "menu") => setPanel((now) => (now === p ? "" : p));
   return (
     <div className="shell">
+      <Motion />
       <Sidebar path={path} />
       <div className="column">
       <header id="top" ref={head} className={panel}>

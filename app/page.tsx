@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CheckAnything from "@/components/CheckAnything";
+import { Mark, MarkerText } from "@/components/kokonutui/marker-text";
 import Finder from "@/components/Finder";
 import CardArt, { TONE } from "@/components/CardArt";
 import Cards from "@/components/Cards";
@@ -61,7 +62,7 @@ export default function Home() {
   return (
     <div className="home">
       <CheckAnything>
-        <h1>Check your website before your visitors do.</h1>
+        <MarkerText as="h1">Check your website <Mark type="underline" color="var(--gold)" strokeWidth={4}>before your visitors do.</Mark></MarkerText>
         <p className="lede">Domains, servers, email and hosting, explained in plain words. Free, no account needed.</p>
       </CheckAnything>
 

@@ -182,10 +182,10 @@ export const moreTools: Handlers = {
     });
     const ok = tried.filter((t) => t.status && t.status < 400);
     if (!ok.length) throw new UserError(tried[0].why || `None of the addresses for ${bare} loaded.`);
-    const ends = new Set(ok.map((t) => new URL(t.end).origin));
+    const ends = new Set(ok.map((t) => new URL(t.end).hostname));
     const list_: CheckInput[] = [
       [ok.length === tried.length ? true : false, ok.length === tried.length ? "Every form of the address loads" : `${tried.length - ok.length} form${tried.length - ok.length === 1 ? "" : "s"} of the address fail`],
-      [ends.size === 1 ? true : false, ends.size === 1 ? `All end at ${[...ends][0]}` : `They end at ${ends.size} different addresses`, ends.size === 1 ? "" : "Pick one address and redirect the others to it."],
+      [ends.size === 1 ? true : false, ends.size === 1 ? `All end at ${[...ends][0]}` : `They end at ${ends.size} different addresses`, ends.size === 1 ? "" : [...ends].join(" and ")],
       [ok.every((t) => t.end.startsWith("https:")) ? true : false, ok.every((t) => t.end.startsWith("https:")) ? "All end on the secure version" : "Some stay on the insecure version"],
       ok.some((t) => t.hops > 1) ? ["warn", "Some take more than one redirect"] : null,
     ];

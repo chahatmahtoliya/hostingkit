@@ -16,7 +16,7 @@ const ipInput = (ip: unknown) => {
   if (!isIP(a) || !isPublicIp(a)) throw new UserError("Enter a public IP address such as 8.8.8.8.");
   return a;
 };
-async function ipInfo(ip: string) {
+export async function ipInfo(ip: string) {
   const j = await apiJson(`https://ipwho.is/${encodeURIComponent(ip)}`);
   if (!j.success) throw new UserError(j.message || "No information is available for that address.");
   return j;

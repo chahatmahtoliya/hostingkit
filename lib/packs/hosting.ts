@@ -47,11 +47,11 @@ export const hostingPack: Pack[] = [
       return result("info", `Buy ${size} GB of RAM. Your software needs about ${gb(used)}.`,
         table(["Part", "Memory"], [...parts.map(([p, mb]) => [p, gb(mb)]), ["Total in normal use", gb(used)], ["With 25% spare", gb(used * 1.25)], ...(building ? [["Peak while building code", gb(peak)]] : [])], "Where the memory goes"),
         checks([
-          [size * 1024 >= target * 1.15 ? true : "warn", "Room to grow", `${gb(size * 1024 - used)} left over in normal use.`],
+          [size * 1024 >= target * 1.15 ? true : "warn", size * 1024 >= target * 1.15 ? "Room to grow" : "Little room to grow", `${gb(size * 1024 - used)} left over in normal use.`],
           building && size <= 4 && ["warn", "Builds can be killed", "Add a swap file, or build in GitHub Actions and copy the result over. That can save you a plan size."],
           PANELS[v.panel] === 2048 && size <= 4 && ["warn", "The panel uses a large share", "On a small server a lighter panel, or none, leaves more for your site."],
         ]),
-        links([["How to choose a VPS", "/guides/choose-a-vps"], ["Fix a server that runs out of memory", "/guides/vps-out-of-memory"], ["See VPS providers", "/providers/vps"]], "Next"));
+        links([["How to choose a VPS", "/guides/choose-a-vps"], ["See VPS providers", "/providers/vps"]], "Next"));
     }),
 
   t("dns-cutover-planner", "Website Move Planner",

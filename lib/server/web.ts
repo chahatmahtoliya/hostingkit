@@ -152,7 +152,7 @@ export const webTools: Handlers = {
       ["permissions-policy", "Limits camera, location and other features", Boolean(h("permissions-policy"))],
     ];
     const have = want.filter((w) => w[2]).length;
-    return result(have >= 5 ? "good" : "warn", `${have} of ${want.length} protections are set.`, checks(want.map(([k, why, ok]) => [ok ? true : "warn", k, ok ? h(k) || "Covered by content-security-policy" : why])), rows([["Page checked", r.url]]));
+    return result(have >= 5 ? "good" : "warn", `${have} of ${want.length} protections are set.`, checks(want.map(([k, why, ok]) => [ok ? true : "warn", ok ? k : `${k} is missing`, ok ? h(k) || "Covered by content-security-policy" : why])), rows([["Page checked", r.url]]));
   },
   "safe-browsing": async ({ url }, env) => {
     const u = cleanUrl(url).href;

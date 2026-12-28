@@ -1,5 +1,6 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { handlers } from "@/lib/server";
+import { watch } from "@/lib/server/setup";
 import { UserError } from "@/lib/result";
 import type { Env, Input } from "@/lib/server/types";
 
@@ -45,7 +46,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   }
 
   try {
-    return reply(await handlers[id](input, env));
+    const [data, setup] = await watch(() => handlers[id](input, env));
+    return reply({ ...data, setup });
   } catch (e) {
     if (e instanceof UserError) return reply({ error: e.message }, 422);
     console.error(id, e);

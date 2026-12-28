@@ -9,6 +9,7 @@ import { topics } from "@/lib/topics";
 import { toolById } from "@/lib/catalog";
 import { siteUrl } from "@/lib/site";
 import { aboutPages } from "@/lib/author";
+import "./kokonut.css";
 import "./globals.css";
 
 const anek = Anek_Latin({ subsets: ["latin"], variable: "--font-anek", display: "swap" });

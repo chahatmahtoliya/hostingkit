@@ -3,11 +3,18 @@ import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // The default corner covers a sidebar button in development.
+  devIndicators: { position: "bottom-right" },
   // Without this, "next dev" blocks 127.0.0.1 and pages opened there never become interactive.
   allowedDevOrigins: ["127.0.0.1"],
   turbopack: { root: __dirname },
   async redirects() {
-    return [{ source: "/tools/renewal-cost-calculator", destination: "/tools/hosting-true-cost", permanent: true }];
+    return [
+      // One address for the whole site, without www. Moving http to https is left to Cloudflare's "Always Use HTTPS":
+      // a rule here answered with an http address in local tests, which would be a loop.
+      { source: "/:path*", has: [{ type: "host", value: "www.hostingkit.site" }], destination: "https://hostingkit.site/:path*", permanent: true },
+      { source: "/tools/renewal-cost-calculator", destination: "/tools/hosting-true-cost", permanent: true },
+    ];
   },
   async headers() {
     return [{ source: "/(.*)", headers: [

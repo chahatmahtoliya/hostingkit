@@ -1,0 +1,8 @@
+/* Tailwind, for the KokonutUI components only. The rest of the site uses globals.css.
+   Tailwind's base reset (preflight) is left out on purpose: it would restyle every page and the sidebar.
+   Utilities are not in a layer, because plain rules in globals.css would beat them there. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" source(none);
+@source "../components/kokonutui";
+/* The site has one light theme, so "dark:" must not follow the visitor's system setting. */
+@custom-variant dark (&:where(.dark, .dark *));

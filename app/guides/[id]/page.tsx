@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Byline from "@/components/Byline";
+import ScrollIndex from "@/components/kokonutui/scroll-index";
 import Rows from "@/components/Rows";
 import { Contents, Faq, Inline, JsonLd, Sections, Sources } from "@/components/Prose";
 import { articleLd, crumbLd, guideById, guides, hostById, longDate, pageTitle } from "@/lib/guides";
@@ -30,6 +31,7 @@ export default async function Page({ params }: Props) {
   const path = `/guides/${g.id}`;
   return (
     <div className="wrap page reading">
+      <ScrollIndex scroller="window" selector=".article h2">
       <article className="article">
         <nav className="crumbs" aria-label="Breadcrumb"><Link href="/guides">All guides</Link> / <Link href={`/guides#${topic.id}`}>{topic.name}</Link></nav>
         <h1>{g.title}</h1>
@@ -40,6 +42,7 @@ export default async function Page({ params }: Props) {
         <Faq items={g.faq} />
         <Sources items={g.sources} checked={longDate(g.updated)} />
       </article>
+      </ScrollIndex>
       <aside className="rail">
         <Contents sections={g.sections} faq={g.faq.length > 0} />
         {g.tools.length > 0 && <><h2>Check it now</h2><Rows items={g.tools.map((id) => toolById(id)!).map((t) => ({ href: `/tools/${t.id}`, name: t.name, text: t.what }))} /></>}

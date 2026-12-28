@@ -1,5 +1,5 @@
 // Combined email reports and the two plain address lookups.
-import { result, rows, table, checks, list, pre, worst, type CheckInput } from "../result";
+import { result, rows, table, checks, list, pre, worst, unanswered, type CheckInput } from "../result";
 import { cleanDomain, query } from "./net";
 import { mailHosts, spfChecks, dmarcChecks, dkimFind, dnsbl, reverseName } from "./domain";
 import type { Handlers } from "./types";
@@ -47,11 +47,10 @@ export const mailTools: Handlers = {
     // Extras are optional, so their absence never counts as a fault.
     const extras = [["MTA-STS (insists on encrypted delivery)", sts], ["TLS-RPT (reports failed encrypted delivery)", rpt], ["BIMI (brand logo beside your mail)", bimi]].map(([what, on]) => [String(what), on ? "Set up" : "Not set up"]);
     const all = [...receive, ...sending, ...reputation];
-    const count = (state: false | "warn") => all.filter((i) => i && i[0] === state).length;
+    const count = (state: false | "warn") => all.filter((i) => i && i[0] === state && !unanswered(i[1])).length;
     const bad = count(false), warn = count("warn");
-    const todo = all.flatMap((i) => (i && i[0] === false ? [`${i[1]}${i[2] ? `: ${i[2]}` : ""}`] : []));
     return result(worst(all), bad ? `${bad} problem${bad === 1 ? "" : "s"} and ${warn} warning${warn === 1 ? "" : "s"} for ${n}.` : warn ? `No failures for ${n}, with ${warn} warning${warn === 1 ? "" : "s"}.` : `Email for ${n} looks healthy.`,
-      list(todo, "Fix these first"), checks(receive, "Receiving mail"), checks(sending, "Proving mail is yours"), reputation.length ? checks(reputation, "Block lists (main mail server)") : null,
+      checks(receive, "Receiving mail"), checks(sending, "Proving mail is yours"), reputation.length ? checks(reputation, "Block lists (main mail server)") : null,
       table(["Mail server", "Address", "Reverse name"], servers, "Servers"), table(["Optional extra", "State"], extras, "Optional extras"));
   },
 

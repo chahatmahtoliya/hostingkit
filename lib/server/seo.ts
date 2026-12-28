@@ -57,7 +57,7 @@ export const seoTools: Handlers = {
     });
     if (!found.length) return result("warn", "No ordinary links were found in the page's HTML.");
     const empty = found.filter((l) => !l.text).length, vague = found.filter((l) => /^(click here|here|read more|more|link)$/i.test(l.text)).length;
-    const c: CheckInput[] = [[found.some((l) => l.inside) ? true : "warn", "Links to your own pages"], [empty ? "warn" : true, empty ? `${empty} links have no readable words` : "Every link has words"], [vague ? "warn" : true, vague ? `${vague} links use vague words such as “read more”` : "No vague link words"]];
+    const c: CheckInput[] = [found.some((l) => l.inside) ? [true, "Links to your own pages"] : ["warn", "No links to your own pages"], [empty ? "warn" : true, empty ? `${empty} links have no readable words` : "Every link has words"], [vague ? "warn" : true, vague ? `${vague} links use vague words such as “read more”` : "No vague link words"]];
     const show = (inside: boolean) => table(["Link words", "Goes to"], found.filter((l) => l.inside === inside).slice(0, 60).map((l) => [l.text.slice(0, 80) || "(none)", `${l.to.slice(0, 140)}${l.nofollow ? " (nofollow)" : ""}`]), inside ? "Within this site" : "To other sites");
     return result(worst(c), `${found.filter((l) => l.inside).length} links within the site and ${found.filter((l) => !l.inside).length} to other sites.`, checks(c), show(true), show(false));
   },
@@ -72,15 +72,15 @@ export const seoTools: Handlers = {
     const images = tags(strip(html), "img"), missing = noAlt(strip(html)).length;
     const words = textOf(strip(html.replace(/<head[\s\S]*?<\/head>/i, ""))).split(" ").filter(Boolean).length;
     const c: CheckInput[] = [
-      [!/noindex/.test(robots), "Search engines are allowed to list it", /noindex/.test(robots) ? "Remove the noindex setting if you want this page found." : ""],
-      [page.url.startsWith("https:"), "Uses a secure (https) address"],
+      /noindex/.test(robots) ? [false, "Search engines are told not to list it", "The page has a noindex setting"] : [true, "Search engines are allowed to list it"],
+      page.url.startsWith("https:") ? [true, "Uses a secure (https) address"] : [false, "Uses an insecure (http) address"],
       [title ? (title.length >= 15 && title.length <= 65 ? true : "warn") : false, title ? `Title (${title.length} characters)` : "No title", title.slice(0, 120)],
       [description ? (description.length >= 70 && description.length <= 165 ? true : "warn") : "warn", description ? `Description (${description.length} characters)` : "No meta description", description.slice(0, 180)],
       ...headingChecks(headings(html)),
       [m("viewport") ? true : false, m("viewport") ? "Set up for phone screens" : "No viewport tag for phone screens"],
       [rel(html, "canonical").length ? true : "warn", rel(html, "canonical").length ? "Names its preferred address (canonical)" : "No canonical address"],
-      [tags(html, "html")[0]?.lang ? true : "warn", "Says which language it is in"],
-      [m("og:title") && m("og:image") ? true : "warn", "Preview set for social sharing"],
+      tags(html, "html")[0]?.lang ? [true, "Says which language it is in"] : ["warn", "Doesn't say which language it is in"],
+      m("og:title") && m("og:image") ? [true, "Preview set for social sharing"] : ["warn", "No preview image or title for social sharing"],
       [missing ? "warn" : true, missing ? `${missing} of ${images.length} images lack descriptions` : "Images have descriptions"],
       [words >= 200 ? true : "warn", `About ${words} words of text`, words >= 200 ? "" : "Thin pages often struggle. Pages built by JavaScript may show less here."],
     ];
