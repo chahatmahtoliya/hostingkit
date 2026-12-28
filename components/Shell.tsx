@@ -51,12 +51,10 @@ export default function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="shell">
       <Motion />
-      <Sidebar path={path} />
-      <div className="column">
       <header id="top" ref={head} className={panel}>
         <div className="top-row">
+          <div className="top-logo"><Logo /></div>
           <button type="button" className="icon-btn side-btn" aria-label={side ? "Hide sidebar" : "Show sidebar"} title={side ? "Hide sidebar" : "Show sidebar"} aria-expanded={side} aria-controls="side" onClick={toggleSide}><Icon name="sidebar" /></button>
-          <Logo />
           {searching && <div id="search-panel" onClick={(e) => { if ((e.target as HTMLElement).closest("a")) setPanel(""); }}><SearchBox /></div>}
           <nav className="top-nav" aria-label="Header">
             <ul>{NAV.filter((n) => n.href !== "/").map(({ href, label, under }) => <li key={href}><Link href={href} aria-current={isCurrent(path, href, under)}>{label}</Link></li>)}</ul>
@@ -73,7 +71,9 @@ export default function Shell({ children }: { children: React.ReactNode }) {
           <ul>{Object.entries(cats).map(([k, v]) => <li key={k}><Link href={`/tools#${k}`}>{v}<span>{tools.filter((t) => t.cat === k).length}</span></Link></li>)}</ul>
         </nav>
       </header>
-      <div inert={panel === "menu"}>{children}</div>
+      <div className="frame">
+        <Sidebar path={path} />
+        <div className="column" inert={panel === "menu"}>{children}</div>
       </div>
     </div>
   );

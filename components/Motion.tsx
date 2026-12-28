@@ -11,7 +11,7 @@ export default function Motion() {
   useEffect(() => {
     // Wait for a quiet moment. Safari has no requestIdleCallback.
     if (!("requestIdleCallback" in window)) { const t = setTimeout(loadMotion, 600); return () => clearTimeout(t); }
-    const t = requestIdleCallback(loadMotion, { timeout: 2000 });
+    const t = requestIdleCallback(() => loadMotion(), { timeout: 2000 });
     return () => cancelIdleCallback(t);
   }, []);
 

@@ -1,6 +1,5 @@
 "use client";
 import Link from "next/link";
-import Logo from "./Logo";
 import Icon from "./Icon";
 import index from "@/lib/index";
 import { tools, toolById, cats } from "@/lib/catalog";
@@ -16,11 +15,10 @@ export const NAV: { href: string; label: string; icon: string; under?: string[] 
 export const isCurrent = (path: string, href: string, under?: string[]) => (path === href ? "page" as const : under?.some((u) => path.startsWith(u)) ? "true" as const : undefined);
 
 export default function Sidebar({ path }: { path: string }) {
-  // The frame on a wide screen. Small screens use the menu in the header.
+  // Sits under the header on a wide screen. Small screens use the menu in the header.
   const current = path.startsWith("/tools/") ? toolById(path.slice(7).replace(/\/$/, ""))?.cat : undefined;
   return (
     <aside id="side">
-      <Logo />
       <nav aria-label="Main">
         <ul>{NAV.map(({ href, label, icon, under }) => (
           <li key={href}><Link href={href} aria-current={isCurrent(path, href, under)}><Icon name={icon} />{label}</Link></li>

@@ -25,7 +25,7 @@ async function load(code, name) {
 
 const problems = [];
 const warnings = [];
-const site = await load(`export { tools } from "./lib/catalog"; export { providers, types } from "./lib/data"; export { topics } from "./lib/topics"; export { beforeBuying, toolGuides } from "./lib/reading";`, "site");
+const site = await load(`export { tools } from "./lib/catalog"; export { providers, types } from "./lib/data"; export { topics } from "./lib/topics"; export { beforeBuying, guideChecks, toolGuides } from "./lib/reading";`, "site");
 const toolSet = new Set(site.tools.map((t) => t.id));
 const providerSet = new Set(site.providers.map((p) => p.id));
 const typeSet = new Set(site.types.map((t) => t.id));
@@ -127,6 +127,16 @@ if (guideIds.length) for (const [name, table, known] of [["beforeBuying", site.b
   if (key && !known.has(key)) problems.push(`lib/reading.ts: ${name} has an unknown key "${key}"`);
   for (const id of list) if (!guideSet.has(id)) problems.push(`lib/reading.ts: ${name}["${key}"]: no such guide "${id}"`);
 }
+// The checker in the middle of each guide.
+for (const [id, g] of guides) {
+  const c = site.guideChecks[id], bad = (m) => problems.push(`lib/reading.ts: guideChecks["${id}"]: ${m}`);
+  if (!c) { bad("missing"); continue; }
+  if (!site.tools.some((t) => t.id === c.tool && t.run !== "guide")) bad(`"${c.tool}" is not a tool that runs here`);
+  if (!(c.after > 0 && c.after < g.sections.length)) bad(`after is ${c.after}, but the guide has ${g.sections.length} sections`);
+  if (!c.text) bad("has no text");
+  for (const re of BANNED) if (re.test(c.text)) bad(`banned wording ${re}`);
+}
+for (const id of Object.keys(site.guideChecks)) if (!guideSet.has(id)) problems.push(`lib/reading.ts: guideChecks has an unknown guide "${id}"`);
 for (const t of site.types) if (!site.beforeBuying[t.id]) problems.push(`lib/reading.ts: beforeBuying has no entry for "${t.id}"`);
 
 await rm(tmp, { recursive: true, force: true });

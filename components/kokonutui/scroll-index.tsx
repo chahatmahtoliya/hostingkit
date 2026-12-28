@@ -8,7 +8,8 @@
  * @license: MIT
  * @website: https://kokonutui.com
  * @github: https://github.com/kokonut-labs/kokonutui
- * Changed here: brand colours, room for the sticky header, hidden on narrow screens, no sample article.
+ * Changed here: brand colours, room for the sticky header, hidden on narrow screens, no sample article,
+ * and the section name shows on hover only, because it covered the page while scrolling.
  */
 
 import {
@@ -80,8 +81,6 @@ const SWELL = 1.6;
 const REACH = 26;
 // A drag let go this close to a tick (after its momentum) settles on it.
 const SNAP = 18;
-// How long the flashed section name stays up after scrolling into it.
-const FLASH = 900;
 
 function easeInOut(t: number) {
   return t < 0.5 ? 8 * t ** 4 : 1 - (-2 * t + 2) ** 4 / 2;
@@ -137,7 +136,6 @@ export default function ScrollIndex({
     let height = RAIL;
     let raf = 0;
     let tween = 0;
-    let flashTimer = 0;
     let painted = false;
     let hover: number | null = null;
     let drag: {
@@ -244,16 +242,6 @@ export default function ScrollIndex({
       if (now !== active) {
         active = now;
         markTicks(tickRefs.current, active);
-        // Scrolling into a new section names it briefly.
-        if (painted && hover === null && !drag && active >= 0) {
-          placeLabel(active, true);
-          window.clearTimeout(flashTimer);
-          flashTimer = window.setTimeout(() => {
-            if (hover === null && !drag) {
-              label.style.opacity = "0";
-            }
-          }, FLASH);
-        }
       }
       // Ticks ease toward their swell, so the magnification follows the
       // pointer smoothly instead of jumping.
@@ -437,7 +425,6 @@ export default function ScrollIndex({
     return () => {
       cancelAnimationFrame(raf);
       stopTween();
-      window.clearTimeout(flashTimer);
       resize.disconnect();
       scrollTarget.removeEventListener("scroll", onScroll);
       scrollTarget.removeEventListener("wheel", onInput);

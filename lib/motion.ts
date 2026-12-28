@@ -4,5 +4,6 @@ import type { gsap as Gsap } from "gsap";
 
 let lib: typeof Gsap | undefined;
 const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-export const loadMotion = () => { if (!lib && !calm()) import("gsap").then((m) => { lib = m.gsap; }, () => {}); };
+/** Resolves to the library, or to nothing when it can't load or the visitor asks for less motion. */
+export const loadMotion = async () => { if (!lib && !calm()) try { lib = (await import("gsap")).gsap; } catch { /* the page works without it */ } return motion(); };
 export const motion = () => (calm() ? undefined : lib);

@@ -1,6 +1,11 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
 import { toolById } from "@/lib/catalog";
 import { STOPS, STOP_OF, type Check } from "@/lib/recognise";
+import { act, journey } from "@/lib/journey";
+import { loadMotion, motion } from "@/lib/motion";
 import { Glyph, WORD, type Shown } from "./State";
+import StopArt from "./StopArt";
 
 const WORST: Shown[] = ["run", "wait", "bad", "warn", "failed", "good", "info"];
 const short = (id: string) => toolById(id)!.name.replace(/ Checker$/, "");
@@ -14,11 +19,51 @@ export default function Route({ checks, states, running, fresh, onPick }: { chec
   const main = branched ? stops.filter((s) => s.id !== "email") : stops;
   const email = branched ? stops.find((s) => s.id === "email") : undefined;
 
-  const parts = ({ name, ids }: (typeof stops)[number]) => {
+  const route = useRef<HTMLOListElement>(null);
+  const trip = useRef<ReturnType<typeof journey>>(undefined);
+  const [moving, setMoving] = useState(false); // there is a trip to pause
+  const [paused, setPaused] = useState(false);
+  const held = useRef(false);
+  const idle = !states, key = checks.map((c) => c.id).join();
+
+  // Before a check: the trip plays while the route is on screen, and is laid out again when its size changes.
+  useEffect(() => {
+    const el = route.current;
+    if (!idle || !el || el.querySelectorAll(":scope > .stop").length < 2) return;
+    let ctx: { revert: () => void } | undefined, gone = false, seen = false, width = 0, timer = 0;
+    const play = () => { if (seen && !held.current) trip.current?.play(); else trip.current?.pause(); };
+    const build = () => {
+      const g = motion();
+      if (!g || gone) return;
+      ctx?.revert();
+      ctx = g.context(() => { trip.current = journey(g, el); });
+      play();
+    };
+    const size = new ResizeObserver(([x]) => { if (Math.abs(x.contentRect.width - width) < 1) return; width = x.contentRect.width; clearTimeout(timer); timer = window.setTimeout(build, 150); });
+    const eye = new IntersectionObserver(([x]) => { seen = x.isIntersecting; play(); }, { threshold: 0.2 });
+    loadMotion().then((g) => { if (!g || gone) return; setMoving(true); size.observe(el); eye.observe(el); });
+    return () => { gone = true; clearTimeout(timer); size.disconnect(); eye.disconnect(); ctx?.revert(); trip.current = undefined; setMoving(false); };
+  }, [idle, key]);
+
+  // During a check: a stop does its job at the moment its last result comes in.
+  const before = useRef<Set<string>>(new Set());
+  useEffect(() => {
+    const now = new Set<string>();
+    route.current?.querySelectorAll<HTMLElement>(".stop.done").forEach((el) => {
+      const id = el.dataset.stop!, g = motion();
+      now.add(id);
+      if (states && fresh && g && !before.current.has(id)) act(g, el);
+    });
+    before.current = states ? now : new Set();
+  }, [states, fresh]);
+
+  const toggle = () => { held.current = !paused; setPaused(!paused); if (paused) trip.current?.play(); else trip.current?.pause(); };
+
+  const parts = ({ id: stop, name, ids }: (typeof stops)[number]) => {
     const state = states && WORST.find((w) => ids.some((id) => (states[id] ?? "wait") === w))!;
     return { state, body: (
       <>
-        <span className={`dot ${state ?? "idle"}`}>{settled(state) && <Glyph s={state!} />}</span>
+        <span className={`node ${state ?? "idle"}`}><span className="halo" /><StopArt id={stop} />{settled(state) && <span className={`dot ${state}`}><Glyph s={state!} /></span>}</span>
         <div className="stop-body">
           <b>{name}{state && <span className="sr-only">: {WORD[state]}</span>}</b>
           <ul>{ids.map((id) => (
@@ -32,18 +77,22 @@ export default function Route({ checks, states, running, fresh, onPick }: { chec
   };
 
   return (
-    <ol className={`route${states ? " live" : " idle-run"}${fresh ? " fresh" : ""}`} style={{ "--stops": main.length } as React.CSSProperties}>
+    <>
+    <ol ref={route} className={`route${states ? " live" : " idle-run"}${fresh ? " fresh" : ""}`} style={{ "--cols": main.length > 1 ? `repeat(${main.length - 1}, minmax(0, 1fr)) minmax(0, var(--last))` : "1fr" } as React.CSSProperties}>
       {(running || !states) && main.length > 1 && <li className="packet" aria-hidden="true" />}
-      {main.map((s, i) => {
+      {!states && email && <li className="packet" aria-hidden="true" />}
+      {main.map((s) => {
         const { state, body } = parts(s);
         const e = s.id === "dns" && email ? parts(email) : undefined;
         return (
-          <li key={s.id} style={{ "--at": i / Math.max(1, main.length - 1) } as React.CSSProperties} className={`stop${settled(state) ? " done" : ""}${e ? " forks" : ""}`}>
+          <li key={s.id} data-stop={s.id} className={`stop${settled(state) ? " done" : ""}${e ? " forks" : ""}`}>
             {body}
-            {e && <div className={`stop branch${settled(e.state) ? " done" : ""}`}>{e.body}</div>}
+            {e && <div data-stop="email" className={`stop branch${settled(e.state) ? " done" : ""}`}>{e.body}</div>}
           </li>
         );
       })}
     </ol>
+    {moving && <button type="button" className="icon-btn map-pause" aria-label={paused ? "Play animation" : "Pause animation"} title={paused ? "Play animation" : "Pause animation"} onClick={toggle}><svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true"><path d={paused ? "M6 4l10 6-10 6z" : "M5 4h3.500v12H5zM11.500 4H15v12h-3.500z"} /></svg></button>}
+    </>
   );
 }

@@ -7,10 +7,10 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync } from 
 import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const NAME = "HostingKit", PLUM = "#6a1b52", INK = "#26152c", GOLD = "#ffc83d", WHITE = "#ffffff";
+const NAME = "HostingKit", PLUM = "#6a1b52", INK = "#26152c", GOLD = "#ffc83d", PINK = "#a8327f", WHITE = "#ffffff";
 
-// Two stops on the route: where you start, and a site that checks out. Same drawing as components/Logo.tsx, 40 by 24.
-const mark = (line, stop, tick) => `<path d="M11 12h9" stroke="${line}" stroke-width="3"/><circle cx="6" cy="12" r="4" fill="none" stroke="${line}" stroke-width="3"/><circle cx="28" cy="12" r="11" fill="${stop}"/><path d="M23 12.4l3.6 3.6 6.4-7.4" fill="none" stroke="${tick}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>`;
+// An H whose crossbar is a tick. Same drawing as components/Logo.tsx, 36 by 42.
+const mark = (line, tick) => `<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v34M32 4v34" stroke="${line}" stroke-width="8"/><path d="M4 22l9 9 19-20" stroke="${tick}" stroke-width="7"/></g>`;
 
 const require = createRequire(import.meta.url);
 const { default: openFont } = require("next/dist/compiled/@next/font/dist/fontkit");
@@ -24,26 +24,26 @@ const words = (text, px, fill) => {
   const d = run.glyphs.map((g, i) => { const s = g.path.scale(k, -k).translate(x, 0).toSVG(); x += run.positions[i].xAdvance * k + extra; return s; }).join("");
   return { width: x, path: `<path d="${d}" fill="${fill}" stroke="${fill}" stroke-width="${(px * .026).toFixed(2)}"/>` };
 };
-const wide = Math.ceil(51 + words(NAME, 22, INK).width);
+const wide = Math.ceil(32 + words(NAME, 22, INK).width);
 const svg = (box, body, extra = "") => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${box}"${extra}>${body}</svg>`;
-const logo = (line, stop, tick) => svg(`0 0 ${wide} 24`, `<title>${NAME}</title>${mark(line, stop, tick)}<g transform="translate(50 19)">${words(NAME, 22, line).path}</g>`);
+const logo = (line, tick) => svg(`0 0 ${wide} 24`, `<title>${NAME}</title><g transform="scale(${24 / 42})">${mark(line, tick)}</g><g transform="translate(31 19)">${words(NAME, 22, line).path}</g>`);
 // App icon: the mark on plum. inset leaves room for launchers that crop to a circle.
-const icon = (radius, inset) => { const k = (64 - inset * 2) / 40; return svg("0 0 64 64", `<rect width="64" height="64" rx="${radius}" fill="${PLUM}"/><g transform="translate(${inset} ${32 - 12 * k}) scale(${k})">${mark(WHITE, GOLD, INK)}</g>`); };
-// Browser tab: only the second stop, because the whole mark cannot be read at 16 pixels.
-const tab = svg("0 0 64 64", `<rect width="64" height="64" rx="14" fill="${PLUM}"/><circle cx="32" cy="32" r="23" fill="${GOLD}"/><path d="M21.500 33l7.500 7.500 13.500-15.500" fill="none" stroke="${INK}" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/>`);
+const icon = (radius, inset) => { const k = (64 - inset * 2) / 42; return svg("0 0 64 64", `<rect width="64" height="64" rx="${radius}" fill="${PLUM}"/><g transform="translate(${32 - 18 * k} ${inset}) scale(${k})">${mark(WHITE, GOLD)}</g>`); };
+// Browser tab: the same mark, larger in its square so it can be read at 16 pixels.
+const tab = icon(14, 9);
 
 const brand = `${root}public/brand/`; mkdirSync(brand, { recursive: true });
-const light = logo(INK, PLUM, WHITE), dark = logo(WHITE, GOLD, INK);
+const light = logo(INK, PINK), dark = logo(WHITE, GOLD);
 writeFileSync(`${brand}logo.svg`, light); writeFileSync(`${brand}logo-on-dark.svg`, dark);
-writeFileSync(`${brand}mark.svg`, svg("0 0 40 24", mark(INK, PLUM, WHITE))); writeFileSync(`${brand}mark-on-dark.svg`, svg("0 0 40 24", mark(WHITE, GOLD, INK)));
-writeFileSync(`${brand}icon.svg`, icon(14, 7)); writeFileSync(`${root}app/icon.svg`, tab);
+writeFileSync(`${brand}mark.svg`, svg("0 0 36 42", mark(INK, PINK))); writeFileSync(`${brand}mark-on-dark.svg`, svg("0 0 36 42", mark(WHITE, GOLD)));
+writeFileSync(`${brand}icon.svg`, icon(14, 13)); writeFileSync(`${root}app/icon.svg`, tab);
 
 const browser = await chromium.launch();
 const png = async (html, width, height) => { const p = await browser.newPage({ viewport: { width, height } }); await p.setContent(`<style>*{margin:0}body{background:transparent}svg,img{display:block}</style>${html}`, { waitUntil: "load" }); const b = await p.screenshot({ omitBackground: true }); await p.close(); return b; };
 const draw = (s, w, h = w) => png(s.replace("<svg ", `<svg width="${w}" height="${h}" `), w, h);
 try {
   const tall = Math.round((1200 * 24) / wide);
-  const [l, d, i192, i512, mask, apple, ...small] = await Promise.all([draw(light, 1200, tall), draw(dark, 1200, tall), draw(icon(14, 7), 192), draw(icon(14, 7), 512), draw(icon(0, 13), 512), draw(icon(0, 9), 180), ...[16, 32, 48].map((n) => draw(tab, n))]);
+  const [l, d, i192, i512, mask, apple, ...small] = await Promise.all([draw(light, 1200, tall), draw(dark, 1200, tall), draw(icon(14, 13), 192), draw(icon(14, 13), 512), draw(icon(0, 17), 512), draw(icon(0, 14), 180), ...[16, 32, 48].map((n) => draw(tab, n))]);
   writeFileSync(`${brand}logo.png`, l); writeFileSync(`${brand}logo-on-dark.png`, d); writeFileSync(`${brand}icon-192.png`, i192); writeFileSync(`${brand}icon-512.png`, i512); writeFileSync(`${brand}icon-maskable-512.png`, mask); writeFileSync(`${root}app/apple-icon.png`, apple);
   // favicon.ico: a short index followed by the three PNGs
   const head = Buffer.alloc(6 + 16 * small.length); head.writeUInt16LE(1, 2); head.writeUInt16LE(small.length, 4); let off = head.length;
@@ -54,6 +54,6 @@ try {
   const share = `<div style="position:relative;width:1200px;height:630px;overflow:hidden;background:#38163a"><div style="position:absolute;inset:auto 0 0;height:300px;background:#4a1c44;clip-path:ellipse(75% 100% at 62% 100%)"></div>${house}<svg style="position:absolute;inset:0" width="1200" height="630"><g transform="translate(72 72) scale(2.2)">${dark.replace(/^<svg[^>]*>|<\/svg>$|<title>.*?<\/title>/g, "")}</g><g transform="translate(72 250)">${words("Check your website", 60, WHITE).path}</g><g transform="translate(72 322)">${words("before your visitors do.", 60, WHITE).path}</g></svg></div>`;
   writeFileSync(`${root}app/opengraph-image.png`, await png(share, 1200, 630));
   writeFileSync(`${root}app/opengraph-image.alt.txt`, `${NAME}: check your website before your visitors do.`);
-  if (process.argv[2]) writeFileSync(process.argv[2], await png(`<div style="padding:24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;background:#fff">${light.replace("<svg ", '<svg width="300" ')}<div style="background:${INK};padding:16px">${dark.replace("<svg ", '<svg width="300" ')}</div>${[[icon(14, 7), 128], [icon(0, 13), 128], [tab, 48], [tab, 32], [tab, 16]].map(([s, n]) => s.replace("<svg ", `<svg width="${n}" `)).join("")}</div>`, 1000, 300));
+  if (process.argv[2]) writeFileSync(process.argv[2], await png(`<div style="padding:24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;background:#fff">${light.replace("<svg ", '<svg width="300" ')}<div style="background:${INK};padding:16px">${dark.replace("<svg ", '<svg width="300" ')}</div>${[[icon(14, 13), 128], [icon(0, 17), 128], [tab, 48], [tab, 32], [tab, 16]].map(([s, n]) => s.replace("<svg ", `<svg width="${n}" `)).join("")}</div>`, 1000, 300));
 } finally { await browser.close(); }
 console.log("Brand files written to public/brand and app.");
