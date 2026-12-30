@@ -49,6 +49,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <p>We don&apos;t sell hosting. Buying happens on the provider&apos;s own site; confirm prices, locations and terms there. Some links, marked as affiliate links, may earn us a commission at no extra cost to you, and those providers are listed first.</p>
               <p>To run a check, what you enter is sent to our server and, where needed, to public services such as DNS resolvers, registries, certificate logs, ipwho.is, HackerTarget, Google and the W3C validators. Only check sites you are allowed to test.</p>
               <p className="clarity-note">We use Microsoft Clarity, which uses cookies and records how pages are used, such as clicks and scrolling. What you type into tools and the results are hidden from it.</p>
+              <div className="foot-badges">
+                <a href="https://twelve.tools" target="_blank"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" width="148" height="40" loading="lazy" decoding="async" /></a>
+                <a href="https://fazier.com/launches/hostingkit.site" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&amp;theme=dark" alt="Fazier badge" width="120" height="51" loading="lazy" decoding="async" /></a>
+              </div>
             </div>
           </footer>
         </Shell>

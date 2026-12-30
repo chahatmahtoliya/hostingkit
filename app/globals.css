@@ -542,6 +542,7 @@ caption span { position: sticky; left: 0; display: inline-block; max-width: calc
 .foot-grid a:hover { text-decoration: underline; }
 .foot-note { margin-top: 40px; color: #dccfe2; font-size: 14px; line-height: 20px; }
 .foot-note p { max-width: 90ch; margin-bottom: 10px; }
+.foot-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 20px; } .foot-badges img { display: block; }
 
 @media (min-width: 861px) and (max-width: 1160px) { .hero-house { display: none; } }
 @media (max-width: 1240px) {
